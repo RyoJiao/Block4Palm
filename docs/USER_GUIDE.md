@@ -1,73 +1,73 @@
-# 操作说明
+# User guide
 
-## 新建与保存
+## Open and save a project
 
-完整解压 `Block4Palm-1.4.0-Windows-x64.zip` 后打开 `Block4Palm.exe`。本次 Windows 包提供 `kyoto` 本地账号，密码由发布者另行提供。原有本机账号和草稿仍保留。登录后从空白场景开始，不会自动载入示例；可打开已有 JSON，或从“恢复草稿”手动恢复最近一次编辑。
+Extract the entire `Block4Palm-1.4.0-Windows-x64.zip` archive and run `Block4Palm.exe`. This Windows package provides the local account `kyoto`; obtain its password from the distributor. Existing local accounts and drafts are preserved. Sign-in opens an empty scene. Examples load only when you choose them. Open a saved JSON project, or use **Recover draft** to restore the latest editing session.
 
-“新建”创建默认空场景。“清空”保留当前网格和运行参数，只移除对象。替换未保存的场景时会提示。手动保存 JSON 用于保留项目版本，草稿只保存最近一份，并且不包含底图图片。
+**New** creates a scene with the default settings. Clearing a scene removes its objects while retaining the current grid and run parameters. Replacing a scene with unsaved edits prompts for confirmation. Save JSON files to retain project versions. Automatic recovery keeps only the latest draft and does not include background images.
 
-原有账号和草稿默认仍位于 `%APPDATA%\AeroBlockStudio`。需要隔离测试时，可在启动进程前设置 `BLOCK4PALM_USER_DATA` 指向另一个目录；正常使用无需设置。
+Accounts and drafts use `%APPDATA%\AeroBlockStudio` by default. For isolated testing, set `BLOCK4PALM_USER_DATA` to another directory before launching the process. Normal use does not require this setting.
 
-![本地登录界面示意](screenshots/first-run.png)
+![Local sign-in screen](screenshots/first-run.png)
 
-截图来自 1.4.0 Windows 实际窗口。
+Screenshot captured from the 1.4.0 Windows application.
 
-## 建模
+## Build a scene
 
-先设置计算域长宽、水平网格、垂直网格和层数，再绘制对象。建筑和冠层可在三维视图或俯视图中绘制。选中对象后，拖动 X、Y 两端或顶部手柄，或者在右侧输入尺寸。
+Set the domain dimensions, horizontal grid spacing, vertical grid spacing and number of vertical layers before drawing objects. Buildings and canopy blocks can be drawn in either the 3D or top view. Select an object and drag its X, Y or top handles, or enter dimensions in the right panel.
 
-`base` 表示底部高程，`h` 表示顶部高程，实体厚度为 `h-base`。绘制高架桥时，可先把工作平面抬高再画桥面，回到地面画桥墩。
+`base` is the bottom elevation and `h` is the top elevation. The solid thickness is `h-base`. To draw an elevated bridge, raise the working plane, draw the deck, then return to ground level to draw the piers.
 
-| 操作 | 方法 |
+| Action | Control |
 | --- | --- |
-| 选择和移动 | 选择模式拖动对象 |
-| 整体升降 | 按住 Shift 开始拖动 |
-| 调整尺寸 | 拖 X−、X+、Y−、Y+、Z 手柄 |
-| 撤销 / 重做 | Ctrl+Z / Ctrl+Y |
-| 取消拖动 | Esc |
-| 旋转视角 | 右键拖动 |
-| 平移视角 | 中键或空格加拖动 |
-| 聚焦对象 | F |
+| Select or move | Drag an object in selection mode |
+| Raise or lower an entire object | Hold Shift when starting the drag |
+| Resize | Drag the X−, X+, Y−, Y+ or Z handle |
+| Undo / redo | Ctrl+Z / Ctrl+Y |
+| Cancel a drag | Esc |
+| Rotate the view | Right-button drag |
+| Pan the view | Middle-button drag, or Space + drag |
+| Focus on the selected object | F |
 
-建筑和冠层不能占用同一体素。接触但不重叠的对象可以相邻放置。无效编辑会显示红色预览，结束拖动后恢复。阵列复制会先整体校验，再一次应用，支持整次撤销。
+Buildings and canopy cannot occupy the same voxel. Objects may touch without overlapping. Invalid edits show a red preview and revert when the drag ends. Array copies are checked as a group, applied together and undone in one step.
 
-## 冠层、地表与污染源
+## Canopy, surfaces and sources
 
-冠层可使用均匀 LAD 或高度—LAD 表格。表格范围内线性插值，范围外为零。整体升降会平移剖面高度；拉高会拉伸剖面高度，但保留 LAD 数值。
+Canopy can use a uniform leaf area density (LAD) or a height–LAD table. Values are linearly interpolated within the table range and zero outside it. Moving the canopy vertically shifts its profile heights. Increasing its height stretches the profile while retaining the LAD values.
 
-铺装、植被、裸土和水面需要启用地表能量平衡模式。同一地表格只允许一种分类。道路、跑道和球场图案是显示辅助，物理分类以参数为准。
+Pavement, vegetation, bare soil and water require surface energy balance mode. Each ground cell can have only one classification. Road, track and sports-field markings are visual aids; the assigned parameters determine the physical classification.
 
-地面污染源绘制时自动锁定 X 或 Y 方向。设置宽度、物种标签和通量。一个场景仅有一个被动标量；更改标签不会转换通量，也不会启用化学。排放动画仅用于标明源的位置。
+Source lines automatically lock to the X or Y direction. Set their width, species label and flux. In passive-scalar mode, the scene contains one passive scalar. Changing its label neither converts the flux nor enables chemistry. The emission animation only marks source locations.
 
-需要化学模式时，在“化学设置”选择机制，填写相应气体和颗粒的初值，再设置每条源线的通量。勾选物种只决定输出，不删除机制中的反应物。气体和颗粒使用不同单位，不能混用；CBM4 还需要明确填写全部 9 个光解率。具体单位、文件和编译要求见[化学模式说明](CHEMISTRY.md)。原有被动通量保留，但不作为化学排放使用。
+For chemistry, open **Chemistry settings**, choose a mechanism and enter the gas and particle initial values. Set each source line's species fluxes separately. Species checkboxes control output; they do not remove reactants from the complete mechanism. Gas and particle units are separate. CBM4 also requires all nine photolysis rates. See [Chemistry mode](CHEMISTRY.md) for units, exported files and compilation requirements. Existing passive-scalar fluxes are retained but are not used as chemical emissions.
 
-当前地表和地面源不能落在建筑投影列内，包括架空桥面下方。不要用它表示桥下道路和桥顶的多层边界。
+Ground classifications and ground sources cannot lie within a building's projected column, including beneath an elevated bridge deck. The current model does not represent separate road-level and deck-level surface boundaries in the same column.
 
-## 网格检查
+## Inspect the grid
 
-进入 XY、XZ 或 YZ 剖面，逐层浏览并点击网格查看索引、实际坐标、建筑占据值、LAD 和地面排放。`null` 表示未赋值或缺测，0 是实际零值。
+Open an XY, XZ or YZ section, browse layers and click cells to inspect their indices, coordinates, building occupancy, LAD and ground emissions. `null` means unassigned or missing; zero is a numerical value.
 
-`x=(i+0.5)dx`，`y=(j+0.5)dy`。垂直 `z0=0`，`zk=(k-0.5)dz`（k≥1）。第零层是边界样本，没有实体厚度。
+Horizontal cell centres are `x=(i+0.5)dx` and `y=(j+0.5)dy`. Vertical coordinates are `z0=0` and `zk=(k-0.5)dz` for k≥1. Layer zero is a boundary sample with no physical thickness.
 
-统计中的建筑覆盖率包含架空结构投影。叶面积和源通量积分根据网格样本计算。显示的数组大小只涉及部分前处理数组，不能当作 PALM 求解器内存需求。
+Building coverage includes the projected footprint of elevated structures. Leaf area and integrated source flux are calculated from grid samples. The displayed array storage covers only part of the preprocessing data; it is not an estimate of PALM solver memory.
 
-## 参数与导出
+## Parameters and export
 
-P3D 页面可编辑运行时间、输出间隔、边界条件和支持的湍流入流设置。导入 P3D 只解析支持字段，不是完整 Fortran 解释器。导入后请再次查看运行模式、地理位置、日期和预览。
+The P3D page provides run duration, output intervals, boundary conditions and the supported turbulent inflow settings. P3D import reads a supported subset rather than interpreting all Fortran namelist syntax. After import, check the run mode, location, date and preview.
 
-默认热通量模式中的朝向热通量作用于全部相应朝向的建筑面。单栋建筑任意面的独立加热需要另外编写 PALM user code。
+In prescribed heat-flux mode, an orientation-specific heat flux applies to all building faces with that orientation. Independent heating of an arbitrary face on one building requires additional PALM user code.
 
-点击“导出”先查看检查提示，再单独保存文件，或选择“整套算例导出”。整套导出需要选择父文件夹，软件会新建算例子文件夹，不覆盖旧算例。
+Open **Export** to review the checks. Save individual files, or choose **Export complete case**. Complete export asks for a parent directory and creates a new case subdirectory without overwriting previous exports.
 
-![导出检查](screenshots/case-export.png)
+![Export review](screenshots/case-export.png)
 
-| 文件 | 用途 |
+| File | Purpose |
 | --- | --- |
-| `<case>.json` | 在软件中重新打开继续修改 |
-| `<case>_static` | NetCDF classic 静态驱动 |
+| `<case>.json` | Reopen the editable project |
+| `<case>_static` | NetCDF classic static driver |
 | `<case>_p3d` | PALM namelist |
-| `create_<case>.py` | 可修改的 Python 生成程序 |
-| `<case>_report.json` | 输入检查结果与提示 |
-| `manifest.json` | 文件字节数与 SHA-256 校验值 |
+| `create_<case>.py` | Editable Python generator |
+| `<case>_report.json` | Input checks and warnings |
+| `manifest.json` | File sizes and SHA-256 hashes |
 
-运行 Python 生成程序需要 `numpy`，并安装 `scipy` 或 `netCDF4`。软件直接导出 NC 时不需要 Python。输出只是模型输入，仍需按自己的 PALM 安装配置放置文件并测试求解。
+The static-driver Python generator requires `numpy` and either `scipy` or `netCDF4`. Direct NetCDF export from the application does not require Python. These files are model inputs. Place them according to your PALM installation and test the resulting simulation.

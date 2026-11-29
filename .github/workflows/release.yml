@@ -1,0 +1,56 @@
+name: Publish Windows release
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/release.yml]
+
+concurrency:
+  group: windows-release
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: windows-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - name: Build Windows portable app
+        run: npm run package:win
+      - name: Prepare download archives and checksums
+        shell: pwsh
+        run: |
+          $version = (Get-Content package.json | ConvertFrom-Json).version
+          $folder = "release/Block4Palm-$version-win-x64"
+          $windowsZip = "release/Block4Palm-$version-Windows-x64.zip"
+          $sourceZip = "release/Block4Palm-$version-Source.zip"
+          Compress-Archive -LiteralPath $folder -DestinationPath $windowsZip -CompressionLevel Optimal
+          git archive --format=zip --prefix=Block4Palm/ --output=$sourceZip HEAD
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          @($windowsZip, $sourceZip) | ForEach-Object {
+            $hash = (Get-FileHash -LiteralPath $_ -Algorithm SHA256).Hash.ToLowerInvariant()
+            "$hash  $(Split-Path -Leaf $_)"
+          } | Set-Content -LiteralPath release/SHA256SUMS.txt -Encoding ascii
+      - name: Publish GitHub Release with downloads
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $version = (Get-Content package.json | ConvertFrom-Json).version
+          gh release create "v$version" `
+            "release/Block4Palm-$version-Windows-x64.zip" `
+            "release/Block4Palm-$version-Source.zip" `
+            release/SHA256SUMS.txt `
+            --repo "$env:GITHUB_REPOSITORY" `
+            --target "$env:GITHUB_SHA" `
+            --title "Block4Palm $version" `
+            --notes-file docs/RELEASE_NOTES_1.4.0.md `
+            --latest

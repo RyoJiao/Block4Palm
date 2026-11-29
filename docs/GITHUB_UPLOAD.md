@@ -1,31 +1,47 @@
-# 上传和分享
+# Sharing and maintaining the GitHub project
 
-这份源码已经按 Git 仓库整理。运行包和源码分开放：仓库中放源码、说明和示例 JSON；Windows ZIP 放到 GitHub Release 的附件中。
+- Source repository: [RyoJiao/Block4Palm](https://github.com/RyoJiao/Block4Palm).
+- Entry point for published Windows downloads: [GitHub Releases](https://github.com/RyoJiao/Block4Palm/releases/latest).
+- Verified Windows/Linux CI run: [46218489854](https://github.com/RyoJiao/Block4Palm/actions/runs/46218489854), for commit `cdad3b8`.
 
-## 创建仓库
+Share the repository link for an overview, documentation, source code, and access to the download page. Share the Releases link when someone only needs the Windows application.
 
-登录自己的 GitHub 账号，新建 `Block4Palm` 仓库。希望任何人拿到链接都能下载时，选择公开仓库。仓库可以先保持为空，避免和本地已有 README 重复。
+## Using a Windows download
 
-目前没有指定开源许可证。公开仓库允许别人查看源码，但不等于授予开源许可。决定许可后，再把相应 LICENSE 文件加进仓库，并同步 package.json。
+1. Open the Releases page and choose the Windows x64 ZIP attached to the required version.
+2. Extract the complete archive.
+3. Run `Block4Palm.exe` from the extracted folder. Keep the adjacent files and `resources` directory together.
+4. Check the accompanying SHA-256 file when verifying a downloaded archive.
 
-## 上传源码
+Editing and direct input export in the portable application do not require a separate Node.js, Python, or PALM installation. Running exported Python generators and performing a PALM simulation require their own environments.
 
-在这份源码目录中打开终端。把下面的 `YOUR_ACCOUNT` 换成自己的 GitHub 用户名。
+## Maintaining the source repository
+
+Work in a clone of the existing repository:
 
 ```bash
-git add .
-git commit -m "Prepare Block4Palm 1.4.0"
-git branch -M main
-git remote add origin https://github.com/YOUR_ACCOUNT/Block4Palm.git
-git push -u origin main
+git clone https://github.com/RyoJiao/Block4Palm.git
+cd Block4Palm
+npm ci
+npm test
 ```
 
-若文件夹尚未初始化 Git，先运行 `git init -b main`。如果已经存在 origin，先检查 `git remote -v`，不要直接添加第二个或推到不认识的仓库。
+Before pushing changes, inspect `git status --short` and `git remote -v`. Commit source files, documentation, and editable example JSON files. Keep local account stores, recovery drafts, credentials, `node_modules`, and generated Windows executables out of Git; the repository includes ignore rules for these files.
 
-上传前可运行 `git status --short` 查看内容。不要提交本机账号、草稿、node_modules 或 Windows EXE；这些路径已加入忽略规则。
+Keep mechanism definitions, their matching Fortran modules, source manifests, and license notices together. Review [the third-party notices](../THIRD_PARTY_NOTICES.md) when changing bundled PALM/KPP assets. The frontend's `UNLICENSED` designation does not replace the third-party GPL terms.
 
-## 发布运行包
+## Publishing the Windows package
 
-源码上传后，可在 GitHub 的 Releases 中创建 `v1.4.0` 发布，附上 `Block4Palm-1.4.0-Windows-x64.zip`、校验值文件和更新说明。不要将 Windows 运行包作为普通源码文件提交。首次登录使用分发时提供的账号；密码不放入公开仓库说明。
+Use a GitHub Release for the public Windows download. CI artifacts remain available from their workflow run as build outputs.
 
-给别人分享仓库主页即可。README 介绍软件，Releases 提供可以直接打开的 Windows 包；有开发需要的人再下载源码。
+For version 1.4.0:
+
+1. Verify the intended application commit and run the required local checks.
+2. Open the repository's Releases section and prepare a release tagged `v1.4.0` against the intended commit.
+3. Attach the complete Windows x64 ZIP, the source archive if provided, and a SHA-256 checksum file.
+4. Add an English description of the changes, usage instructions, validation scope, and remaining limitations.
+5. Publish the release and verify that its attachments can be downloaded from the public page.
+
+After publication, the [latest-release link](https://github.com/RyoJiao/Block4Palm/releases/latest) provides the GitHub download entry point. The repository README should point readers there. Check that the release description and attachments match the version being shared; a green workflow alone does not record a Release upload.
+
+The software generates PALM inputs. Release notes should preserve the distinction between application checks and actual PALM solver validation.

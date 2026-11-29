@@ -1,91 +1,93 @@
-# 多机制化学模式
+# Chemistry mode
 
-1.4 按机制配置污染物，生成相互匹配的 P3D、排放驱动和化学代码。官方 PALM 25.04 的 12 套机制原始文件均已保留，当前可配置其中 8 套。Windows 便携包可在解压后登录使用。
+Version 1.4 configures pollutants by mechanism and exports matching P3D parameters, emission drivers and chemistry code. The original files for all 12 PALM 25.04 mechanisms are retained; eight currently support case configuration. Extract the Windows portable package before signing in.
 
-## 可配置的机制
+## Configurable mechanisms
 
-| 机制 | 可变物种 | 非占位反应数 | 说明 |
+| Mechanism | Prognostic species | Non-placeholder reactions | Description |
 | --- | --- | --- | --- |
-| `phstat` | 3 种气体 | 2 | NO、NO2、O3 光稳态反应 |
-| `phstatp` | 3 种气体＋PM10 | 2 | 同上，另含被动 PM10 |
-| `simple` | 9 种气体 | 7 | 简化光化学，另有固定水汽分量 |
-| `simplep` | 9 种气体＋PM10 | 7 | 简化光化学与被动 PM10 |
-| `smog` | 13 种气体 | 12 | 光化学烟雾，含 CO 和简化有机物分量 |
-| `cbm4` | 32 种气体 | 81 | 碳键机制，含 CO 和多种 VOC 分量 |
-| `passive` | PM10、PM25 | 0 | 两类颗粒的被动输运 |
-| `passive1` | PM10 | 0 | 单类颗粒的被动输运 |
+| `phstat` | 3 gases | 2 | NO–NO₂–O₃ photostationary chemistry |
+| `phstatp` | 3 gases + PM10 | 2 | The same chemistry with passive PM10 |
+| `simple` | 9 gases | 7 | Reduced photochemistry with fixed water vapour |
+| `simplep` | 9 gases + PM10 | 7 | Reduced photochemistry with passive PM10 |
+| `smog` | 13 gases | 12 | Photochemical smog, including CO and reduced organic species |
+| `cbm4` | 32 gases | 81 | Carbon-bond mechanism with CO and VOC species |
+| `passive` | PM10, PM25 | 0 | Passive transport of two particle species |
+| `passive1` | PM10 | 0 | Passive transport of one particle species |
 
-这里的反应数排除了 `PM10 = PM10` 等自等式占位项；KPP 源码中的方程总数可能更大。PM25 沿用 PALM 机制中的物种名，对应其 PM2.5 分量。
+Reaction counts exclude identity placeholders such as `PM10 = PM10`; the total number of equations in the KPP files may therefore be larger. `PM25` is the PALM mechanism's species name for its PM2.5 component.
 
-`empol1.0`、`salsa+phstat`、`salsa+simple`、`salsagas` 在机制列表中显示，但当前不可用于完整算例导出。前者需要花粉相关配置，后三者需要 SALSA 额外模块。保留原始源码不等于这些额外过程已经接入。
+The catalog also lists `empol1.0`, `salsa+phstat`, `salsa+simple` and `salsagas`, but they cannot currently generate complete cases. The first requires pollen configuration; the other three require the additional SALSA module. Retaining their original source files does not integrate those processes into Block4Palm.
 
-## 初值、输出和源
+## Initial values, output and sources
 
-1. 打开左侧或 P3D 页的“化学设置”，启用化学模式并选择机制。
-2. 勾选要输出的物种。选择只影响输出，不删除完整机制中的其他反应物。
-3. 分别填写气体和颗粒初始浓度。界面随机制列出可变物种，固定物种由原始机制代码处理。
-4. 画一条源线，或选中已有源，按物种填写通量。没有资料时保持零，不从原被动标量通量猜算。
-5. 根据机制检查光解设置，再点击“导出”，选择“导出整套算例”。
+1. Open **Chemistry settings** from the left panel or P3D page. Enable chemistry and choose a mechanism.
+2. Select output species. This controls output only; the complete mechanism retains its other reactants.
+3. Enter gas and particle initial concentrations in their respective units. The interface lists prognostic species; fixed species are handled by the upstream mechanism code.
+4. Draw a source line or select an existing one, then enter its species fluxes. Leave unknown fluxes at zero rather than estimating them from the saved passive-scalar flux.
+5. Check the photolysis settings, open **Export** and choose **Export complete case**.
 
-| 参数 | 界面单位 | PALM 导出值 |
+| Parameter | Interface units | PALM export |
 | --- | --- | --- |
-| 气体初始浓度 | ppb | 除以 1000，写为 ppm |
-| 气体源通量 | µmol m⁻² s⁻¹ | 乘 `10⁻⁶/dz`，写为 mol m⁻³ s⁻¹ |
-| PM 初始浓度 | µg m⁻³ | 乘 `10⁻⁹`，写为 kg m⁻³ |
-| PM 源通量 | µg m⁻² s⁻¹ | 乘 `10⁻⁹/dz`，写为 kg m⁻³ s⁻¹ |
+| Initial gas mixing ratio | ppb | Divide by 1000; write as ppm |
+| Gas source flux | µmol m⁻² s⁻¹ | Multiply by `10⁻⁶/dz`; write as mol m⁻³ s⁻¹ |
+| Initial particle concentration | µg m⁻³ | Multiply by `10⁻⁹`; write as kg m⁻³ |
+| Particle source flux | µg m⁻² s⁻¹ | Multiply by `10⁻⁹/dz`; write as kg m⁻³ s⁻¹ |
 
-源通量按第一流体层的厚度分配到格内。软件分别保存气体摩尔通量和颗粒质量通量，不在两者之间自动换算。原被动标量通量仍保留在工程中，化学模式不使用它。切换机制后请检查保留的共同物种及新增加的参数。
+Area fluxes are distributed through the thickness of the first fluid layer. Gas molar fluxes and particle mass fluxes are stored separately and are not automatically converted into one another. The original passive-scalar flux remains in the project but is inactive in chemistry mode. After changing mechanisms, review the shared species and newly added settings.
 
-固定水汽以及 smog 中的固定 O2、CO2 由原始 KPP 初始化代码处理，不作为普通可排放物种。当前 PM 分量是被动输运，没有因此启用颗粒复杂化学、沉降或 SALSA。
+Fixed species, including water vapour and the fixed O₂ and CO₂ in `smog`, are handled by the upstream KPP code. They are not offered as ordinary emitting species. The current PM components undergo passive transport; their presence does not enable aerosol chemistry, deposition or SALSA.
 
-## 光解设置
+## Photolysis
 
-普通机制默认沿用 PALM 25.04 原有的 constant 光解。例如，phstat/phstatp 的默认 J(NO2)=0.006223 s⁻¹。它不是根据当前地点、日期或建筑阴影实时计算的光解率。
+Standard presets default to PALM 25.04's original `constant` photolysis scheme. For example, the default phstat/phstatp J(NO₂) is 0.006223 s⁻¹. These fixed values do not respond to the scene's location, date or building shadows.
 
-CBM4 的 9 个光解名称并未全部受到 PALM 原有 constant 光解方案的覆盖；PALM 的 simple 光解方案也存在两条 NO3 光解名称不匹配。因此，当前 CBM4 要求使用**自定义常量光解**，明确填写以下全部 9 项实际 J 值，单位为 **s⁻¹**：
+Chemical mechanisms and photolysis schemes are separate choices. The mechanisms named `simple` and `simplep` do not imply use of PALM's photolysis scheme named `simple`.
 
-`J_NO2`、`J_O33P`、`J_O31D`、`J_NO3O`、`J_NO3O2`、`J_HONO`、`J_H2O2`、`J_HCHO_B`、`J_HCHO_A`。
+PALM's original `constant` scheme does not cover all nine CBM4 photolysis names. Its `simple` photolysis scheme also has mismatched names for two NO₃ photolysis channels. Block4Palm therefore requires **custom constant photolysis** for CBM4, with explicit values for all nine J entries in **s⁻¹**:
 
-每项都必须为有限、非负数；确定为零时也要明确填写零。缺项时拒绝导出。所填数值直接作为实际光解率使用，**不再乘 PALM 原设置中的 cosz**。这些输入不会自动代表实测条件，也不会随昼夜变化。
+`J_NO2`, `J_O33P`, `J_O31D`, `J_NO3O`, `J_NO3O2`, `J_HONO`, `J_H2O2`, `J_HCHO_B`, `J_HCHO_A`.
 
-导出程序基于已核对的 PALM 25.04 原始光解模块，替换其中的常量光解子程序，并附修改说明和原始版权。生成的 `chem_photolysis_mod.f90` 必须与对应的 `chem_gasphase_mod.f90` 一起编译。其他机制若选择自定义常量光解，同样需要补齐该机制声明的全部 J。
+Every value must be finite and nonnegative. Enter zero explicitly when a channel is inactive. Missing values block export. Entered values are used directly as the actual photolysis rates, **without multiplying by PALM's original cosz factor**. They do not automatically represent observed conditions or vary through the day.
 
-## 导出内容
+The exporter starts from the reviewed PALM 25.04 photolysis module, replaces its constant-photolysis routine and retains the upstream copyright with a modification notice. P3D still selects `photolysis_scheme='constant'`; the matching exported module supplies the entered rates. Compile the generated `chem_photolysis_mod.f90` together with the matching `chem_gasphase_mod.f90`. Other mechanisms also require every declared J value when custom constant photolysis is selected.
 
-| 文件 | 用途 |
+## Exported files
+
+| File | Purpose |
 | --- | --- |
-| `<case>.json` | 保存机制、参数、三维场景和源线 |
-| `<case>_p3d` | 机制名称、初值、光解方案、输出和排放开关 |
-| `<case>_static` | 建筑、冠层等静态输入；化学模式下被动标量 ssws 为零 |
-| `<case>_emis_generic` | 有非零化学排放时生成，保存分物种排放 |
-| `create_<case>_emissions.py` | 重新生成相同的排放驱动 |
-| `chem_gasphase_mod.f90` | 与所选机制匹配的原始 PALM 25.04 模块 |
-| `chem_photolysis_mod.f90` | 自定义光解时生成的修改版光解模块 |
-| `.spc` / `.eqn` / `.kpp` / `UserRateLaws.f90` | 所选机制的原始定义和速率函数 |
-| `PALM_CHEMISTRY_LICENSE.txt` / `PALM_CHEMISTRY_PROVENANCE.txt` | 第三方许可与来源说明 |
-| `manifest.json` | 本次导出文件的字节数和 SHA-256 |
+| `<case>.json` | Mechanism, parameters, 3D scene and source lines |
+| `<case>_p3d` | Mechanism name, initial values, photolysis scheme, outputs and emission switches |
+| `<case>_static` | Buildings, canopy and other static input; passive-scalar `ssws` is zero in chemistry mode |
+| `<case>_emis_generic` | Species emissions, generated when any chemical source is nonzero |
+| `create_<case>_emissions.py` | Regenerate the same emission driver |
+| `chem_gasphase_mod.f90` | Original PALM 25.04 module for the selected mechanism |
+| `chem_photolysis_mod.f90` | Modified photolysis module, generated for custom photolysis |
+| `.spc` / `.eqn` / `.kpp` / `UserRateLaws.f90` | Original mechanism definitions and rate functions |
+| `PALM_CHEMISTRY_LICENSE.txt` / `PALM_CHEMISTRY_PROVENANCE.txt` | Third-party license and provenance |
+| `manifest.json` | Exported file sizes and SHA-256 hashes |
 
-没有非零化学源时，不生成排放驱动，也不启用 generic 排放。完整机制仍保留，勾选输出物种不会关闭其他物种的排放或反应。
+With no nonzero chemical sources, the exporter omits the emission driver and leaves generic emissions disabled. The complete mechanism is retained. Deselecting an output species does not disable its emissions or reactions.
 
-软件附带已由上游生成的 Fortran 模块，**没有附带完整 KPP 编译器**，也不在浏览器中编译 PALM。修改反应方程后，需要使用匹配的完整 KPP/kpp4palm 环境重新生成代码。
+The application includes upstream-generated Fortran modules, **not a complete KPP compiler**, and does not compile PALM in the browser. After editing reaction equations, regenerate the code with a matching full KPP/kpp4palm installation.
 
-## 在 PALM 中使用
+## Use with PALM
 
-把 P3D、static 和存在时的 emis_generic 放入对应案例的 INPUT。按目标 PALM 25.04 安装使用的用户源码流程编译化学模块；自定义光解时还要编译光解模块。确认 P3D 中的机制名称和程序实际编译的机制一致。**仅修改 P3D 名称不会替换已编译的化学机制。**
+Place the P3D, static driver and, when present, emis_generic driver in the case's INPUT directory. Compile the chemistry module through the user-source workflow for the target PALM 25.04 installation. Custom photolysis also requires compiling the photolysis module. Confirm that the P3D mechanism name matches the mechanism actually compiled into the executable. **Changing the name in P3D does not replace compiled chemistry code.**
 
-## 文件和物理约定
+## File and physical conventions
 
-- 化学模式使用本版本支持的非中性热力配置；启用时关闭 neutral。
-- 化学排放采用 generic LOD 2 独立驱动，包含数值型全局属性 `lod=2`、64 字符物种名和一个无限时间记录。
-- 当前源线进入地形顶部以上首个流体格。现有平地、建筑投影禁源条件下为 `k=1`；i/j 为零起点。
-- 排放在整个运行过程中保持常量。驱动使用 UTC `+00` 时间串。
-- 只接受整小时时区。`+08:00`、`+0800` 可规范为 `+08`，半小时时区不能直接导出。
-- 当前不支持桥下独立源、地形起伏、空中源、随时间变化的排放，以及额外的沉降、花粉和 SALSA 模块。
+- Chemistry uses the non-neutral thermodynamic setup supported by this version. Enabling it sets `neutral=false`.
+- Chemical emissions use a separate generic LOD 2 driver with a numeric global attribute `lod=2`, 64-character species names and one unlimited time record.
+- Source lines emit into the first fluid cell above the terrain. Under the current flat-ground and building-column restrictions, this is `k=1`; i and j are zero-based.
+- Emissions remain constant throughout the run. Driver timestamps use UTC `+00`.
+- Only whole-hour time-zone offsets are supported. `+08:00` and `+0800` can be normalized to `+08`; half-hour offsets cannot be exported directly.
+- Independent sources beneath bridges, terrain variation, elevated sources, time-varying emissions and additional deposition, pollen or SALSA modules are not supported.
 
-## 验证范围
+## Verification scope
 
-本轮完成了输入自动化检查、静态驱动的独立 Python 比对、各可配置机制排放驱动的独立 SciPy 比对和原生窗口检查，具体记录见 [验证说明](VALIDATION.md)。**本轮没有运行新的 PALM 求解。**
+This update passed input checks, independent Python comparisons of static drivers, independent SciPy comparisons of emission drivers for the configurable mechanisms, and native-window checks. See the [verification record](VALIDATION.md). **No new PALM solver runs were performed for this update.**
 
-此前 phstatp 箱式核验只验证了简单机制的求解与调用一致性。它不能替代 CBM4、smog 等其他机制或新城市排放算例的运行验证，也不能当作观测或风洞验证。自定义光解代码仍需在目标 PALM 环境中编译并运行检查。
+The earlier phstatp box check verified integration of that simple mechanism with PALM. It does not validate CBM4, smog, other mechanisms or new urban emission cases, and is not an observational or wind-tunnel validation. Custom photolysis code still requires compilation and a test run in the target PALM environment.
 
-参考：[PALM 25.04 化学参数](https://docs.palm-model.org/25.04/Reference/LES_Model/Modules/Chemistry/)、[generic LOD 2 输入格式](https://docs.palm-model.org/25.04/Guide/LES_Model/Modules/Chemistry/EMISSIONS_LOD2_spec/)、[原始机制目录与哈希](../third_party/palm25.04/SOURCE_MANIFEST.json)、[第三方来源与许可](../third_party/palm25.04/PROVENANCE.md)。本版以该版本源码实际支持的字段为准。
+References: [PALM 25.04 chemistry parameters](https://docs.palm-model.org/25.04/Reference/LES_Model/Modules/Chemistry/), [generic LOD 2 input format](https://docs.palm-model.org/25.04/Guide/LES_Model/Modules/Chemistry/EMISSIONS_LOD2_spec/), [original mechanism catalog and hashes](../third_party/palm25.04/SOURCE_MANIFEST.json), and [third-party provenance and license](../third_party/palm25.04/PROVENANCE.md). Supported fields follow the source code of that PALM version.

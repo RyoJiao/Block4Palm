@@ -1,36 +1,35 @@
-# 更新记录
+# Changelog
 
 ## 1.4.0 — 2026-11-29
 
-- 精简登录界面，取消自动开场展示。预设 kyoto 本地账号，首次登录后从空白地形开始，示例只在用户主动打开时加载。
-- 预设账号只在缺失时添加，不覆盖已有账号或用户修改后的密码。
-
-- 保留官方 PALM 25.04 全部 12 套机制的原始文件，并接入 cbm4、passive、passive1、phstat、phstatp、simple、simplep、smog 这 8 套配置与配套导出。
-- 花粉和 SALSA 相关的另外 4 套只列入目录，标明额外模块未接入，不提供完整算例导出。
-- 根据所选机制显示可变物种，保留完整反应体系和固定物种。气体使用 ppb 初值、µmol m⁻² s⁻¹ 源通量；PM 使用 µg m⁻³ 初值、µg m⁻² s⁻¹ 源通量，分别保存和换算。
-- CBM4 要求明确填写全部 9 个实际 J 值。导出基于原始模块修改的常量光解代码，不再乘 stock cosz，必须与匹配化学模块一起编译。
-- 按机制导出原始定义、匹配的 Fortran、适用的 generic LOD 2 排放驱动、Python 程序及许可来源。显示的真实反应数量排除自等式占位项。
-- 已完成本轮自动化、独立 Python/SciPy 比对和原生窗口检查，并准备 Windows 便携包；没有新增 PALM 求解验证。
+- Simplified the sign-in screen, removed the automatic startup animation, and made each new session start with an empty scene.
+- Added an offline starter account without replacing existing account records or previously changed credentials.
+- Retained all 12 official PALM 25.04 mechanism definitions and connected eight configurable mechanisms: cbm4, passive, passive1, phstat, phstatp, simple, simplep and smog.
+- Listed the other four pollen/SALSA definitions with their additional-module requirements. Complete case export remains unavailable for those definitions.
+- Showed variable species for the selected mechanism while retaining its full reaction system and fixed species. Gas inputs use ppb and µmol m⁻² s⁻¹; PM inputs use µg m⁻³ and µg m⁻² s⁻¹, with separate storage and conversions.
+- Required all nine actual J values for CBM4. Exported custom constant-photolysis code uses these values directly, without the stock cosine multiplier, and must be compiled with the matching chemistry module.
+- Exported matched mechanism definitions, Fortran modules, applicable generic LOD 2 emission drivers, Python generators, and third-party notices. Displayed chemical reaction counts exclude identity equations.
+- Completed local automated checks, independent Python/SciPy comparisons, and native-window integration checks, then prepared the portable Windows package. No new PALM solver validation was performed.
 
 ## 1.3.0 — 2026-11-26
 
-- 新增 phstatp NO–NO₂–O₃ 化学模式：选择输出物种，设置三种气体的 ppb 初值和各源线的独立通量。
-- 导出配套 chemistry_parameters、原始机制定义、匹配的 Fortran 模块及第三方许可。
-- 有非零化学排放时生成 generic LOD 2 驱动及 Python 重建程序，包含单位换算、UTC 时间和文件校验。
-- 化学与被动标量输入保持独立，检查报告、逐格取样、统计及 CSV 按物种显示通量。
-- 本轮先提供交互试用，正式保存和发布待用户试用后决定。
+- Added a phstatp NO–NO₂–O₃ mode with species output selection, initial gas concentrations in ppb, and separate source fluxes for each species.
+- Exported matching chemistry parameters, original mechanism definitions, a generated Fortran module, and third-party license texts.
+- Generated a generic LOD 2 driver and Python reconstruction script for nonzero chemical emissions, including unit conversion, UTC timestamps, and file checksums.
+- Kept chemical inputs separate from the passive scalar. Reports, cell inspection, statistics, and CSV output showed species-specific fluxes.
+- Provided an interactive preview for review before preparing a formal distribution.
 
 ## 1.2.0 — 2026-11-26
 
-- 修复小数网格下架空建筑在垂直边界处漏层的问题，并同步 Python 生成程序。
-- 修复 P3D 导入时地理参数和运行模式不能正确保留的问题。
-- 新增整套算例导出：同一场景生成工程、NC、P3D、Python、检查报告和 SHA-256 清单。
-- 单文件保存先写临时文件，完成后再替换旧文件；整套导出失败会清理未完成文件夹。
-- 首次运行创建自己的本地账号，分发包不再携带个人默认账号。原有账号和草稿继续沿用。
-- 整理源码目录、锁定依赖、增加 GitHub Actions 检查和 Windows 构建，统一界面与打包版本。
+- Fixed missing and extra vertical samples at elevated-building boundaries on decimal grids, with the same correction in the Python generator.
+- Fixed P3D imports that did not retain geographic settings or surface-mode changes.
+- Added complete case export from one scene snapshot: project, NetCDF static driver, P3D, Python generator, validation report, and SHA-256 manifest.
+- Protected existing files by writing complete temporary replacements first. Failed complete-case exports clean up their unfinished directories.
+- Added personal local-account setup for new installations while preserving existing accounts and drafts.
+- Organized the source repository, locked dependencies, added GitHub Actions checks and Windows builds, and unified application and package versions.
 
-本次验证范围和结果见 [验证记录](docs/VALIDATION.md)。
+See the [validation record](docs/VALIDATION.md) for the scope and results of the checks.
 
 ## 1.0 — 2026-09-15
 
-本机保留的旧版，已有三向网格剖面、场景统计、阵列复制、按账号恢复草稿、六语言界面，以及静态驱动、P3D 和 Python 单独导出。
+The earlier local version included grid sections in three orientations, scene statistics, array duplication, per-account recovery drafts, six interface languages, and separate static-driver, P3D, and Python exports.
