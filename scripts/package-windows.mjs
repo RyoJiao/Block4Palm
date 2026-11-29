@@ -23,7 +23,7 @@ export function packageWindows({ root = projectRoot, runtime, target } = {}) {
 
   const exe = path.join(runtime, "electron.exe");
   if (!fs.existsSync(exe))
-    throw new Error("A Windows x64 Electron distribution is required. On Windows, run npm ci first.");
+    throw new Error("A Windows x64 Electron distribution is required. On Windows, run npm run install:runtime first.");
   const bytes = fs.readFileSync(exe);
   const pe = bytes.length >= 64 ? bytes.readUInt32LE(0x3c) : -1;
   if (pe < 64 || pe > bytes.length - 6 || bytes.toString("ascii", 0, 2) !== "MZ" ||
