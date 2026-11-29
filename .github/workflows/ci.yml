@@ -33,7 +33,17 @@ jobs:
       - run: npm run test:python
       - name: Package Windows portable app
         if: runner.os == 'Windows'
-        run: npm run package:win
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Continue'
+          $packagingOutput = & npm run package:win 2>&1
+          $packagingStatus = $LASTEXITCODE
+          $packagingOutput | ForEach-Object { Write-Output "$_" }
+          if ($packagingStatus -ne 0) {
+            $message = ($packagingOutput -join "`n").Replace('%', '%25').Replace("`r", '%0D').Replace("`n", '%0A')
+            Write-Output "::error title=Windows packaging::$message"
+            exit $packagingStatus
+          }
       - name: Upload Windows portable app
         if: runner.os == 'Windows'
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
