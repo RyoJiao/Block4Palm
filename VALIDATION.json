@@ -1,0 +1,70 @@
+{
+  "version": "1.4.0",
+  "verified_on": "2026-11-29",
+  "platform": "Windows x64",
+  "automated_tests": {
+    "passed": 124,
+    "failed": 0,
+    "skipped": 0
+  },
+  "python_javascript_parity": {
+    "cases": [
+      "empty",
+      "street_3",
+      "decimal_elevated_building_and_lad",
+      "showcase_campus",
+      "chemical_cbm4",
+      "chemical_passive",
+      "chemical_passive1",
+      "chemical_phstat",
+      "chemical_phstatp",
+      "chemical_simple",
+      "chemical_simplep",
+      "chemical_smog"
+    ],
+    "compared": "Every variable, dimension, storage type and attribute; generation-time history excluded",
+    "passed": true
+  },
+  "native_electron_smoke": {
+    "electron": "44.3.0",
+    "passed": 17,
+    "failed": 0,
+    "isolated_test_profile": true,
+    "real_renderer": true,
+    "real_ipc_and_disk_writes": true,
+    "native_file_choosers_stubbed": true,
+    "startup": {
+      "preset_login": true,
+      "initial_scene_objects": 0,
+      "automatic_intro": false
+    }
+  },
+  "packaging": {
+    "runtime": "Electron 44.3.0 Windows x64",
+    "local_data_excluded": true
+  },
+  "palm_execution_tested": false,
+  "scope": "Input correctness and application regression checks; no claim of solver validation or grid independence.",
+  "chemical_emission_driver_parity": {
+    "passed": true,
+    "checks": [
+      "independent SciPy read",
+      "one unlimited record",
+      "lod=2",
+      "UTC timestamp",
+      "all variables and storage types",
+      "molar conservation",
+      "separate molar and particle mass conservation"
+    ],
+    "mechanisms": [
+      "cbm4",
+      "passive",
+      "passive1",
+      "phstat",
+      "phstatp",
+      "simple",
+      "simplep",
+      "smog"
+    ]
+  }
+}

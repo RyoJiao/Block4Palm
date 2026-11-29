@@ -1,0 +1,20 @@
+{
+  "app": "Block4Palm",
+  "version": "1.4.0",
+  "display_version": "V1.4.0",
+  "author": "Han Jiao (焦涵)",
+  "copyright": "©Han Jiao",
+  "prepared_on": "2026-11-29",
+  "platform": "Windows x64",
+  "electron_version": "44.3.0",
+  "scene_schema": 6,
+  "language_count": 6,
+  "account_directory": "%APPDATA%/AeroBlockStudio",
+  "default_account_seed": true,
+  "default_account_username": "kyoto",
+  "initial_scene": "empty",
+  "palm_execution_tested": false,
+  "validation": "VALIDATION.json",
+  "status": "portable_release",
+  "chemistry": "PALM25.04: 12 catalog entries; 8 configurable mechanisms; separate gas/particle units; explicit CBM4 photolysis; generic LOD2 ground emissions"
+}

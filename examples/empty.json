@@ -1,0 +1,75 @@
+{
+  "version": 6,
+  "name": "Untitled",
+  "caseName": "block4palm",
+  "domain": {
+    "lx": 60,
+    "ly": 20,
+    "dx": 0.25,
+    "dy": 0.25,
+    "dz": 0.25,
+    "nz": 160,
+    "origin_lat": 52.50965,
+    "origin_lon": 13.3139,
+    "origin_x": 3455249,
+    "origin_y": 5424815,
+    "origin_z": 0,
+    "rotation_angle": 0,
+    "origin_time": "2019-03-06 10:00:00 +00"
+  },
+  "species": "CO",
+  "run": {
+    "end_time": 4800,
+    "dt_data_output": 6,
+    "dt_run_control": 6,
+    "dt_dots": 6,
+    "roughness_length": 0.1,
+    "omega": 0,
+    "neutral": true,
+    "psolver": "multigrid",
+    "mg_cycles": 2,
+    "bc_lr": "dirichlet/radiation",
+    "bc_ns": "cyclic",
+    "bc_uv_t": "neumann",
+    "bc_uv_b": "dirichlet",
+    "inflow": true,
+    "recycling_width": 59.5,
+    "inflow_damping_height": 30,
+    "canopy_drag_coeff": 0.15,
+    "cthf": 0.005,
+    "surface_mode": "default",
+    "surface_heatflux": 0,
+    "wall_heatflux_0": 0,
+    "wall_heatflux_1": 0,
+    "wall_heatflux_2": 0,
+    "wall_heatflux_3": 0,
+    "wall_heatflux_4": 0,
+    "wall_heatflux_5": 0,
+    "pt_surface": 300,
+    "q_surface": 0.008,
+    "soil_temperature": 300,
+    "soil_moisture": 0.2
+  },
+  "objects": [],
+  "chemistry": {
+    "enabled": false,
+    "mechanism": "phstatp",
+    "selectedSpecies": [
+      "NO",
+      "NO2",
+      "O3"
+    ],
+    "initialPpb": {
+      "NO": 40,
+      "NO2": 10,
+      "O3": 50
+    },
+    "initialMassUgM3": {
+      "PM10": 0
+    },
+    "gasphaseOn": true,
+    "photolysisScheme": "constant",
+    "photolysisRates": {}
+  },
+  "p3dExtra": ""
+}

@@ -1,0 +1,1068 @@
+[
+  {
+    "id": "cbm4",
+    "label": "碳键化学机制 · cbm4",
+    "species": [
+      {
+        "name": "O1D_CB4",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "H2O2",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "PAN",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "CRO",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "TOL",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "N2O5",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "XYL",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "XO2N",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "HONO",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "PNA",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "TO2",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "HNO3",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "ROR",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "CRES",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "MGLY",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "CO",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "ETH",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "XO2",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "OPEN",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "PAR",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "HCHO",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "ISOP",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "OLE",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "ALD2",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "O3",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "NO2",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "HO",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "HO2",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "O",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "NO3",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "NO",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "C2O3",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "H2O",
+        "kind": "gas",
+        "prognostic": false
+      }
+    ],
+    "nvar": 32,
+    "nspec": 33,
+    "reactionCount": 81,
+    "activeReactionCount": 81,
+    "photolysisNames": [
+      "J_NO2",
+      "J_O33P",
+      "J_O31D",
+      "J_NO3O",
+      "J_NO3O2",
+      "J_HONO",
+      "J_H2O2",
+      "J_HCHO_B",
+      "J_HCHO_A"
+    ],
+    "defaultPhotolysis": "custom_constant",
+    "missingConstantPhotolysis": [
+      "J_NO3O",
+      "J_NO3O2",
+      "J_HONO",
+      "J_H2O2",
+      "J_HCHO_B",
+      "J_HCHO_A"
+    ],
+    "requiresExtraModules": false,
+    "available": true,
+    "description": "32个可变物种的碳键化学机制。需填写全部9个光解率，并使用随算例生成的自定义常量光解代码。",
+    "status": "需设置全部9个光解率，目标PALM计算待验证",
+    "files": [
+      {
+        "name": "cbm4.eqn",
+        "path": "third_party/palm25.04/mechanisms/def_cbm4/cbm4.eqn"
+      },
+      {
+        "name": "cbm4.spc",
+        "path": "third_party/palm25.04/mechanisms/def_cbm4/cbm4.spc"
+      },
+      {
+        "name": "chem_gasphase_mod.f90",
+        "path": "third_party/palm25.04/mechanisms/def_cbm4/chem_gasphase_mod.f90"
+      },
+      {
+        "name": "chem_gasphase_mod.kpp",
+        "path": "third_party/palm25.04/mechanisms/def_cbm4/chem_gasphase_mod.kpp"
+      },
+      {
+        "name": "UserRateLaws.f90",
+        "path": "third_party/palm25.04/mechanisms/def_cbm4/UserRateLaws.f90"
+      }
+    ]
+  },
+  {
+    "id": "empol1.0",
+    "label": "花粉 · empol1.0",
+    "species": [
+      {
+        "name": "POL_BETU",
+        "kind": "particle",
+        "prognostic": true
+      },
+      {
+        "name": "POL_AMBR",
+        "kind": "particle",
+        "prognostic": true
+      },
+      {
+        "name": "POL_POAC",
+        "kind": "particle",
+        "prognostic": true
+      },
+      {
+        "name": "POL_ALNU",
+        "kind": "particle",
+        "prognostic": true
+      }
+    ],
+    "nvar": 4,
+    "nspec": 4,
+    "reactionCount": 4,
+    "activeReactionCount": 0,
+    "photolysisNames": [
+      "J_NO2"
+    ],
+    "defaultPhotolysis": "constant",
+    "missingConstantPhotolysis": [],
+    "requiresExtraModules": true,
+    "available": false,
+    "description": "4种花粉的被动输运定义；需要花粉模块配置，当前只提供目录与原始源码，未接入完整算例。",
+    "status": "额外模块未接入，仅列机制目录",
+    "files": [
+      {
+        "name": "chem_gasphase_mod.f90",
+        "path": "third_party/palm25.04/mechanisms/def_empol1.0/chem_gasphase_mod.f90"
+      },
+      {
+        "name": "chem_gasphase_mod.kpp",
+        "path": "third_party/palm25.04/mechanisms/def_empol1.0/chem_gasphase_mod.kpp"
+      },
+      {
+        "name": "empol1.0.eqn",
+        "path": "third_party/palm25.04/mechanisms/def_empol1.0/empol1.0.eqn"
+      },
+      {
+        "name": "empol1.0.spc",
+        "path": "third_party/palm25.04/mechanisms/def_empol1.0/empol1.0.spc"
+      },
+      {
+        "name": "UserRateLaws.f90",
+        "path": "third_party/palm25.04/mechanisms/def_empol1.0/UserRateLaws.f90"
+      }
+    ]
+  },
+  {
+    "id": "passive",
+    "label": "PM10 / PM25 被动颗粒 · passive",
+    "species": [
+      {
+        "name": "PM10",
+        "kind": "particle",
+        "prognostic": true
+      },
+      {
+        "name": "PM25",
+        "kind": "particle",
+        "prognostic": true
+      }
+    ],
+    "nvar": 2,
+    "nspec": 2,
+    "reactionCount": 2,
+    "activeReactionCount": 0,
+    "photolysisNames": [
+      "J_NO2"
+    ],
+    "defaultPhotolysis": "constant",
+    "missingConstantPhotolysis": [],
+    "requiresExtraModules": false,
+    "available": true,
+    "description": "PM10和PM25被动颗粒输运，无气相化学反应；浓度和排放采用质量单位。",
+    "status": "可试用输入生成，目标PALM计算待验证",
+    "files": [
+      {
+        "name": "chem_gasphase_mod.f90",
+        "path": "third_party/palm25.04/mechanisms/def_passive/chem_gasphase_mod.f90"
+      },
+      {
+        "name": "chem_gasphase_mod.kpp",
+        "path": "third_party/palm25.04/mechanisms/def_passive/chem_gasphase_mod.kpp"
+      },
+      {
+        "name": "passive.eqn",
+        "path": "third_party/palm25.04/mechanisms/def_passive/passive.eqn"
+      },
+      {
+        "name": "passive.spc",
+        "path": "third_party/palm25.04/mechanisms/def_passive/passive.spc"
+      },
+      {
+        "name": "UserRateLaws.f90",
+        "path": "third_party/palm25.04/mechanisms/def_passive/UserRateLaws.f90"
+      }
+    ]
+  },
+  {
+    "id": "passive1",
+    "label": "PM10 被动颗粒 · passive1",
+    "species": [
+      {
+        "name": "PM10",
+        "kind": "particle",
+        "prognostic": true
+      }
+    ],
+    "nvar": 1,
+    "nspec": 1,
+    "reactionCount": 1,
+    "activeReactionCount": 0,
+    "photolysisNames": [
+      "J_NO2"
+    ],
+    "defaultPhotolysis": "constant",
+    "missingConstantPhotolysis": [],
+    "requiresExtraModules": false,
+    "available": true,
+    "description": "PM10被动颗粒输运，无气相化学反应；浓度和排放采用质量单位。",
+    "status": "可试用输入生成，目标PALM计算待验证",
+    "files": [
+      {
+        "name": "chem_gasphase_mod.f90",
+        "path": "third_party/palm25.04/mechanisms/def_passive1/chem_gasphase_mod.f90"
+      },
+      {
+        "name": "chem_gasphase_mod.kpp",
+        "path": "third_party/palm25.04/mechanisms/def_passive1/chem_gasphase_mod.kpp"
+      },
+      {
+        "name": "passive1.eqn",
+        "path": "third_party/palm25.04/mechanisms/def_passive1/passive1.eqn"
+      },
+      {
+        "name": "passive1.spc",
+        "path": "third_party/palm25.04/mechanisms/def_passive1/passive1.spc"
+      },
+      {
+        "name": "UserRateLaws.f90",
+        "path": "third_party/palm25.04/mechanisms/def_passive1/UserRateLaws.f90"
+      }
+    ]
+  },
+  {
+    "id": "phstat",
+    "label": "NO–NO₂–O₃ · phstat",
+    "species": [
+      {
+        "name": "O3",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "NO",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "NO2",
+        "kind": "gas",
+        "prognostic": true
+      }
+    ],
+    "nvar": 3,
+    "nspec": 3,
+    "reactionCount": 2,
+    "activeReactionCount": 2,
+    "photolysisNames": [
+      "J_NO2"
+    ],
+    "defaultPhotolysis": "constant",
+    "missingConstantPhotolysis": [],
+    "requiresExtraModules": false,
+    "available": true,
+    "description": "NO、NO2、O3的两反应光稳态机制。",
+    "status": "可试用输入生成，目标PALM计算待验证",
+    "files": [
+      {
+        "name": "chem_gasphase_mod.f90",
+        "path": "third_party/palm25.04/mechanisms/def_phstat/chem_gasphase_mod.f90"
+      },
+      {
+        "name": "chem_gasphase_mod.kpp",
+        "path": "third_party/palm25.04/mechanisms/def_phstat/chem_gasphase_mod.kpp"
+      },
+      {
+        "name": "phstat.eqn",
+        "path": "third_party/palm25.04/mechanisms/def_phstat/phstat.eqn"
+      },
+      {
+        "name": "phstat.spc",
+        "path": "third_party/palm25.04/mechanisms/def_phstat/phstat.spc"
+      },
+      {
+        "name": "UserRateLaws.f90",
+        "path": "third_party/palm25.04/mechanisms/def_phstat/UserRateLaws.f90"
+      }
+    ]
+  },
+  {
+    "id": "phstatp",
+    "label": "NO–NO₂–O₃ 与 PM10 · phstatp",
+    "species": [
+      {
+        "name": "PM10",
+        "kind": "particle",
+        "prognostic": true
+      },
+      {
+        "name": "NO",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "NO2",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "O3",
+        "kind": "gas",
+        "prognostic": true
+      }
+    ],
+    "nvar": 4,
+    "nspec": 4,
+    "reactionCount": 3,
+    "activeReactionCount": 2,
+    "photolysisNames": [
+      "J_NO2"
+    ],
+    "defaultPhotolysis": "constant",
+    "missingConstantPhotolysis": [],
+    "requiresExtraModules": false,
+    "available": true,
+    "description": "NO、NO2、O3的两反应光稳态机制，附带被动PM10。",
+    "status": "已有简单箱式核验，城市场景仍需验证",
+    "files": [
+      {
+        "name": "chem_gasphase_mod.f90",
+        "path": "third_party/palm25.04/mechanisms/def_phstatp/chem_gasphase_mod.f90"
+      },
+      {
+        "name": "chem_gasphase_mod.kpp",
+        "path": "third_party/palm25.04/mechanisms/def_phstatp/chem_gasphase_mod.kpp"
+      },
+      {
+        "name": "phstatp.eqn",
+        "path": "third_party/palm25.04/mechanisms/def_phstatp/phstatp.eqn"
+      },
+      {
+        "name": "phstatp.spc",
+        "path": "third_party/palm25.04/mechanisms/def_phstatp/phstatp.spc"
+      },
+      {
+        "name": "UserRateLaws.f90",
+        "path": "third_party/palm25.04/mechanisms/def_phstatp/UserRateLaws.f90"
+      }
+    ]
+  },
+  {
+    "id": "salsa+phstat",
+    "label": "SALSA 前体与 NOx · salsa+phstat",
+    "species": [
+      {
+        "name": "HNO3",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "H2SO4",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "NH3",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "OCNV",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "OCSV",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "NO2",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "O3",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "NO",
+        "kind": "gas",
+        "prognostic": true
+      }
+    ],
+    "nvar": 8,
+    "nspec": 8,
+    "reactionCount": 7,
+    "activeReactionCount": 2,
+    "photolysisNames": [
+      "J_NO2"
+    ],
+    "defaultPhotolysis": "constant",
+    "missingConstantPhotolysis": [],
+    "requiresExtraModules": true,
+    "available": false,
+    "description": "SALSA前体气体与NO–NO2–O3机制；SALSA气溶胶模块尚未接入，当前只提供目录与原始源码。",
+    "status": "额外模块未接入，仅列机制目录",
+    "files": [
+      {
+        "name": "chem_gasphase_mod.f90",
+        "path": "third_party/palm25.04/mechanisms/def_salsa+phstat/chem_gasphase_mod.f90"
+      },
+      {
+        "name": "chem_gasphase_mod.kpp",
+        "path": "third_party/palm25.04/mechanisms/def_salsa+phstat/chem_gasphase_mod.kpp"
+      },
+      {
+        "name": "salsa+phstat.eqn",
+        "path": "third_party/palm25.04/mechanisms/def_salsa+phstat/salsa+phstat.eqn"
+      },
+      {
+        "name": "salsa+phstat.spc",
+        "path": "third_party/palm25.04/mechanisms/def_salsa+phstat/salsa+phstat.spc"
+      },
+      {
+        "name": "UserRateLaws.f90",
+        "path": "third_party/palm25.04/mechanisms/def_salsa+phstat/UserRateLaws.f90"
+      }
+    ]
+  },
+  {
+    "id": "salsa+simple",
+    "label": "SALSA 前体与简化光化学 · salsa+simple",
+    "species": [
+      {
+        "name": "H2SO4",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "NH3",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "OCNV",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "OCSV",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "HNO3",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "RCHO",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "RH",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "O3",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "OH",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "NO2",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "NO",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "HO2",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "RO2",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "H2O",
+        "kind": "gas",
+        "prognostic": false
+      }
+    ],
+    "nvar": 13,
+    "nspec": 14,
+    "reactionCount": 11,
+    "activeReactionCount": 7,
+    "photolysisNames": [
+      "J_NO2",
+      "J_O31D"
+    ],
+    "defaultPhotolysis": "constant",
+    "missingConstantPhotolysis": [],
+    "requiresExtraModules": true,
+    "available": false,
+    "description": "SALSA前体气体与简化光化学机制；SALSA气溶胶模块尚未接入，当前只提供目录与原始源码。",
+    "status": "额外模块未接入，仅列机制目录",
+    "files": [
+      {
+        "name": "chem_gasphase_mod.f90",
+        "path": "third_party/palm25.04/mechanisms/def_salsa+simple/chem_gasphase_mod.f90"
+      },
+      {
+        "name": "chem_gasphase_mod.kpp",
+        "path": "third_party/palm25.04/mechanisms/def_salsa+simple/chem_gasphase_mod.kpp"
+      },
+      {
+        "name": "salsa+simple.eqn",
+        "path": "third_party/palm25.04/mechanisms/def_salsa+simple/salsa+simple.eqn"
+      },
+      {
+        "name": "salsa+simple.spc",
+        "path": "third_party/palm25.04/mechanisms/def_salsa+simple/salsa+simple.spc"
+      },
+      {
+        "name": "UserRateLaws.f90",
+        "path": "third_party/palm25.04/mechanisms/def_salsa+simple/UserRateLaws.f90"
+      }
+    ]
+  },
+  {
+    "id": "salsagas",
+    "label": "SALSA 前体气体 · salsagas",
+    "species": [
+      {
+        "name": "HNO3",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "H2SO4",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "NH3",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "OCNV",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "OCSV",
+        "kind": "gas",
+        "prognostic": true
+      }
+    ],
+    "nvar": 5,
+    "nspec": 5,
+    "reactionCount": 5,
+    "activeReactionCount": 0,
+    "photolysisNames": [
+      "J_NO2"
+    ],
+    "defaultPhotolysis": "constant",
+    "missingConstantPhotolysis": [],
+    "requiresExtraModules": true,
+    "available": false,
+    "description": "5种SALSA前体气体的被动定义；SALSA气溶胶模块尚未接入，当前只提供目录与原始源码。",
+    "status": "额外模块未接入，仅列机制目录",
+    "files": [
+      {
+        "name": "chem_gasphase_mod.f90",
+        "path": "third_party/palm25.04/mechanisms/def_salsagas/chem_gasphase_mod.f90"
+      },
+      {
+        "name": "chem_gasphase_mod.kpp",
+        "path": "third_party/palm25.04/mechanisms/def_salsagas/chem_gasphase_mod.kpp"
+      },
+      {
+        "name": "salsagas.eqn",
+        "path": "third_party/palm25.04/mechanisms/def_salsagas/salsagas.eqn"
+      },
+      {
+        "name": "salsagas.spc",
+        "path": "third_party/palm25.04/mechanisms/def_salsagas/salsagas.spc"
+      },
+      {
+        "name": "UserRateLaws.f90",
+        "path": "third_party/palm25.04/mechanisms/def_salsagas/UserRateLaws.f90"
+      }
+    ]
+  },
+  {
+    "id": "simple",
+    "label": "简化光化学 · simple",
+    "species": [
+      {
+        "name": "HNO3",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "RCHO",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "RH",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "HO2",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "RO2",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "OH",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "NO2",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "O3",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "NO",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "H2O",
+        "kind": "gas",
+        "prognostic": false
+      }
+    ],
+    "nvar": 9,
+    "nspec": 10,
+    "reactionCount": 7,
+    "activeReactionCount": 7,
+    "photolysisNames": [
+      "J_NO2",
+      "J_O31D"
+    ],
+    "defaultPhotolysis": "constant",
+    "missingConstantPhotolysis": [],
+    "requiresExtraModules": false,
+    "available": true,
+    "description": "9个可变物种的简化光化学机制，包含水汽固定物种。",
+    "status": "可试用输入生成，目标PALM计算待验证",
+    "files": [
+      {
+        "name": "chem_gasphase_mod.f90",
+        "path": "third_party/palm25.04/mechanisms/def_simple/chem_gasphase_mod.f90"
+      },
+      {
+        "name": "chem_gasphase_mod.kpp",
+        "path": "third_party/palm25.04/mechanisms/def_simple/chem_gasphase_mod.kpp"
+      },
+      {
+        "name": "simple.eqn",
+        "path": "third_party/palm25.04/mechanisms/def_simple/simple.eqn"
+      },
+      {
+        "name": "simple.spc",
+        "path": "third_party/palm25.04/mechanisms/def_simple/simple.spc"
+      },
+      {
+        "name": "UserRateLaws.f90",
+        "path": "third_party/palm25.04/mechanisms/def_simple/UserRateLaws.f90"
+      }
+    ]
+  },
+  {
+    "id": "simplep",
+    "label": "简化光化学与 PM10 · simplep",
+    "species": [
+      {
+        "name": "PM10",
+        "kind": "particle",
+        "prognostic": true
+      },
+      {
+        "name": "HNO3",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "RCHO",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "RH",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "HO2",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "O3",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "OH",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "RO2",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "NO",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "NO2",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "H2O",
+        "kind": "gas",
+        "prognostic": false
+      }
+    ],
+    "nvar": 10,
+    "nspec": 11,
+    "reactionCount": 8,
+    "activeReactionCount": 7,
+    "photolysisNames": [
+      "J_NO2",
+      "J_O31D"
+    ],
+    "defaultPhotolysis": "constant",
+    "missingConstantPhotolysis": [],
+    "requiresExtraModules": false,
+    "available": true,
+    "description": "简化光化学机制加被动PM10，包含水汽固定物种。",
+    "status": "可试用输入生成，目标PALM计算待验证",
+    "files": [
+      {
+        "name": "chem_gasphase_mod.f90",
+        "path": "third_party/palm25.04/mechanisms/def_simplep/chem_gasphase_mod.f90"
+      },
+      {
+        "name": "chem_gasphase_mod.kpp",
+        "path": "third_party/palm25.04/mechanisms/def_simplep/chem_gasphase_mod.kpp"
+      },
+      {
+        "name": "simplep.eqn",
+        "path": "third_party/palm25.04/mechanisms/def_simplep/simplep.eqn"
+      },
+      {
+        "name": "simplep.spc",
+        "path": "third_party/palm25.04/mechanisms/def_simplep/simplep.spc"
+      },
+      {
+        "name": "UserRateLaws.f90",
+        "path": "third_party/palm25.04/mechanisms/def_simplep/UserRateLaws.f90"
+      }
+    ]
+  },
+  {
+    "id": "smog",
+    "label": "光化学烟雾 · smog",
+    "species": [
+      {
+        "name": "HNO3",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "CO",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "O",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "RH",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "RCOO2NO2",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "O3",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "HO2",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "RCOO2",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "RCHO",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "RO2",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "OH",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "NO",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "NO2",
+        "kind": "gas",
+        "prognostic": true
+      },
+      {
+        "name": "H2O",
+        "kind": "gas",
+        "prognostic": false
+      },
+      {
+        "name": "O2",
+        "kind": "gas",
+        "prognostic": false
+      },
+      {
+        "name": "CO2",
+        "kind": "gas",
+        "prognostic": false
+      }
+    ],
+    "nvar": 13,
+    "nspec": 16,
+    "reactionCount": 12,
+    "activeReactionCount": 12,
+    "photolysisNames": [
+      "J_NO2",
+      "J_RCHO"
+    ],
+    "defaultPhotolysis": "constant",
+    "missingConstantPhotolysis": [],
+    "requiresExtraModules": false,
+    "available": true,
+    "description": "13个可变物种的光化学烟雾机制；水汽、氧气和二氧化碳由原始KPP代码固定初始化。",
+    "status": "可试用输入生成，目标PALM计算待验证",
+    "files": [
+      {
+        "name": "chem_gasphase_mod.f90",
+        "path": "third_party/palm25.04/mechanisms/def_smog/chem_gasphase_mod.f90"
+      },
+      {
+        "name": "chem_gasphase_mod.kpp",
+        "path": "third_party/palm25.04/mechanisms/def_smog/chem_gasphase_mod.kpp"
+      },
+      {
+        "name": "smog.eqn",
+        "path": "third_party/palm25.04/mechanisms/def_smog/smog.eqn"
+      },
+      {
+        "name": "smog.spc",
+        "path": "third_party/palm25.04/mechanisms/def_smog/smog.spc"
+      },
+      {
+        "name": "UserRateLaws.f90",
+        "path": "third_party/palm25.04/mechanisms/def_smog/UserRateLaws.f90"
+      }
+    ]
+  }
+]

@@ -1,0 +1,203 @@
+{
+  "version": 6,
+  "name": "Elevated bridge",
+  "caseName": "bridge",
+  "domain": {
+    "lx": 40,
+    "ly": 24,
+    "dx": 0.5,
+    "dy": 0.5,
+    "dz": 0.5,
+    "nz": 80,
+    "origin_lat": 52.50965,
+    "origin_lon": 13.3139,
+    "origin_x": 3455249,
+    "origin_y": 5424815,
+    "origin_z": 0,
+    "rotation_angle": 0,
+    "origin_time": "2019-03-06 10:00:00 +00"
+  },
+  "species": "CO",
+  "run": {
+    "end_time": 4800,
+    "dt_data_output": 6,
+    "dt_run_control": 6,
+    "dt_dots": 6,
+    "roughness_length": 0.1,
+    "omega": 0,
+    "neutral": true,
+    "psolver": "multigrid",
+    "mg_cycles": 2,
+    "bc_lr": "dirichlet/radiation",
+    "bc_ns": "cyclic",
+    "bc_uv_t": "neumann",
+    "bc_uv_b": "dirichlet",
+    "inflow": true,
+    "recycling_width": 39,
+    "inflow_damping_height": 30,
+    "canopy_drag_coeff": 0.15,
+    "cthf": 0.005,
+    "surface_mode": "default",
+    "surface_heatflux": 0,
+    "wall_heatflux_0": 0,
+    "wall_heatflux_1": 0,
+    "wall_heatflux_2": 0,
+    "wall_heatflux_3": 0,
+    "wall_heatflux_4": 0,
+    "wall_heatflux_5": 0,
+    "pt_surface": 300,
+    "q_surface": 0.008,
+    "soil_temperature": 300,
+    "soil_moisture": 0.2
+  },
+  "objects": [
+    {
+      "id": 1,
+      "type": "building",
+      "name": "Bridge deck",
+      "x": 4,
+      "y": 10,
+      "w": 32,
+      "d": 4,
+      "h": 7,
+      "base": 6,
+      "lad": 0.8,
+      "group": 1,
+      "building_type": 1,
+      "z0_wall": 0.01,
+      "z0_roof": 0.01,
+      "z0h_wall": 0.001,
+      "z0h_roof": 0.001,
+      "emissivity_wall": 0.9,
+      "emissivity_roof": 0.9
+    },
+    {
+      "id": 2,
+      "type": "building",
+      "name": "Pier 1",
+      "x": 8,
+      "y": 11,
+      "w": 2,
+      "d": 2,
+      "h": 6,
+      "base": 0,
+      "lad": 0.8,
+      "group": 1,
+      "building_type": 1,
+      "z0_wall": 0.01,
+      "z0_roof": 0.01,
+      "z0h_wall": 0.001,
+      "z0h_roof": 0.001,
+      "emissivity_wall": 0.9,
+      "emissivity_roof": 0.9
+    },
+    {
+      "id": 3,
+      "type": "building",
+      "name": "Pier 2",
+      "x": 20,
+      "y": 11,
+      "w": 2,
+      "d": 2,
+      "h": 6,
+      "base": 0,
+      "lad": 0.8,
+      "group": 1,
+      "building_type": 1,
+      "z0_wall": 0.01,
+      "z0_roof": 0.01,
+      "z0h_wall": 0.001,
+      "z0h_roof": 0.001,
+      "emissivity_wall": 0.9,
+      "emissivity_roof": 0.9
+    },
+    {
+      "id": 4,
+      "type": "building",
+      "name": "Pier 3",
+      "x": 32,
+      "y": 11,
+      "w": 2,
+      "d": 2,
+      "h": 6,
+      "base": 0,
+      "lad": 0.8,
+      "group": 1,
+      "building_type": 1,
+      "z0_wall": 0.01,
+      "z0_roof": 0.01,
+      "z0h_wall": 0.001,
+      "z0h_roof": 0.001,
+      "emissivity_wall": 0.9,
+      "emissivity_roof": 0.9
+    },
+    {
+      "id": 5,
+      "type": "hedge",
+      "name": "Canopy",
+      "x": 4,
+      "y": 3,
+      "w": 12,
+      "d": 3,
+      "h": 4,
+      "base": 0,
+      "lad": 0.6,
+      "group": 5,
+      "profile": [
+        [
+          0,
+          0.2
+        ],
+        [
+          1,
+          0.4
+        ],
+        [
+          2,
+          0.8
+        ],
+        [
+          3,
+          0.5
+        ],
+        [
+          4,
+          0
+        ]
+      ]
+    },
+    {
+      "id": 6,
+      "type": "source",
+      "name": "CO",
+      "x": 4.25,
+      "y": 17.25,
+      "axis": "x",
+      "x2": 35.75,
+      "y2": 17.25,
+      "width": 0.5,
+      "flux": 11.456
+    }
+  ],
+  "chemistry": {
+    "enabled": false,
+    "mechanism": "phstatp",
+    "selectedSpecies": [
+      "NO",
+      "NO2",
+      "O3"
+    ],
+    "initialPpb": {
+      "NO": 40,
+      "NO2": 10,
+      "O3": 50
+    },
+    "initialMassUgM3": {
+      "PM10": 0
+    },
+    "gasphaseOn": true,
+    "photolysisScheme": "constant",
+    "photolysisRates": {}
+  },
+  "p3dExtra": ""
+}

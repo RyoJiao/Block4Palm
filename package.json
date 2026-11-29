@@ -1,0 +1,27 @@
+{
+  "name": "block4palm",
+  "productName": "Block4Palm",
+  "version": "1.4.0",
+  "description": "Block4Palm三维城市环境建模软件",
+  "private": true,
+  "license": "UNLICENSED",
+  "main": "main.cjs",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "preexamples": "node scripts/build.mjs",
+    "examples": "node scripts/generate-examples.mjs",
+    "start": "npm run build && electron .",
+    "package:win": "npm run examples && node scripts/package-windows.mjs",
+    "pretest": "node scripts/build.mjs",
+    "test": "node --test tests/*.test.cjs tests/*.test.mjs",
+    "test:python": "node scripts/build.mjs && node tests/python-parity.mjs && node tests/python-chemistry-parity.mjs",
+    "test:native": "npm run build && electron tests/native-smoke.cjs"
+  },
+  "engines": {
+    "node": ">=24.15.0"
+  },
+  "devDependencies": {
+    "electron": "44.3.0"
+  },
+  "author": "Han Jiao (焦涵)"
+}

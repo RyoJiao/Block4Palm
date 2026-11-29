@@ -1,0 +1,559 @@
+{
+  "repository": "https://gitlab.palm-model.org/releases/palm_model_system",
+  "commit": "cf4162a9527a467028afd9c8d828b9459cc410a9",
+  "tag": "v25.04",
+  "files": [
+    {
+      "path": "def_cbm4/UserRateLaws.f90",
+      "repository_path": "packages/chemistry/kpp4palm/mechanisms/def_cbm4/UserRateLaws.f90",
+      "bytes": 1446,
+      "sha256": "0dc22c03e427e2457137bbe2a264c973eece4d46cdef446626222e43249e4cff",
+      "git_blob_sha1": "632fd4d8cbcc4c3e1321ce146d05f0c2757e8df6",
+      "git_blob_matches_tree": true,
+      "raw_url": "https://gitlab.palm-model.org/api/v4/projects/releases%2Fpalm_model_system/repository/files/packages%2Fchemistry%2Fkpp4palm%2Fmechanisms%2Fdef_cbm4%2FUserRateLaws.f90/raw?ref=cf4162a9527a467028afd9c8d828b9459cc410a9"
+    },
+    {
+      "path": "def_cbm4/cbm4.eqn",
+      "repository_path": "packages/chemistry/kpp4palm/mechanisms/def_cbm4/cbm4.eqn",
+      "bytes": 7034,
+      "sha256": "162bbf1bfa3f5da4e4015fce3aa1eaac7091b2a1f548a12f7516ef53949188ff",
+      "git_blob_sha1": "8962959451a2c050e1fec2286436e318bf1036a2",
+      "git_blob_matches_tree": true,
+      "raw_url": "https://gitlab.palm-model.org/api/v4/projects/releases%2Fpalm_model_system/repository/files/packages%2Fchemistry%2Fkpp4palm%2Fmechanisms%2Fdef_cbm4%2Fcbm4.eqn/raw?ref=cf4162a9527a467028afd9c8d828b9459cc410a9"
+    },
+    {
+      "path": "def_cbm4/cbm4.spc",
+      "repository_path": "packages/chemistry/kpp4palm/mechanisms/def_cbm4/cbm4.spc",
+      "bytes": 1778,
+      "sha256": "e17123ee2fda82cef56c9391d591a9820090af479f9912ed5faf5af39fb65aff",
+      "git_blob_sha1": "63d78ef679d45ff768b1370996cf0a070fa9a3f7",
+      "git_blob_matches_tree": true,
+      "raw_url": "https://gitlab.palm-model.org/api/v4/projects/releases%2Fpalm_model_system/repository/files/packages%2Fchemistry%2Fkpp4palm%2Fmechanisms%2Fdef_cbm4%2Fcbm4.spc/raw?ref=cf4162a9527a467028afd9c8d828b9459cc410a9"
+    },
+    {
+      "path": "def_cbm4/chem_gasphase_mod.f90",
+      "repository_path": "packages/chemistry/kpp4palm/mechanisms/def_cbm4/chem_gasphase_mod.f90",
+      "bytes": 159225,
+      "sha256": "fa20442eb3c8bce913123cbf029bfa2e217879e6ca776f77de28f21f9a9b4cab",
+      "git_blob_sha1": "2206560d4a9b7e6cdd914b1690d814c49cbbd2d6",
+      "git_blob_matches_tree": true,
+      "raw_url": "https://gitlab.palm-model.org/api/v4/projects/releases%2Fpalm_model_system/repository/files/packages%2Fchemistry%2Fkpp4palm%2Fmechanisms%2Fdef_cbm4%2Fchem_gasphase_mod.f90/raw?ref=cf4162a9527a467028afd9c8d828b9459cc410a9"
+    },
+    {
+      "path": "def_cbm4/chem_gasphase_mod.kpp",
+      "repository_path": "packages/chemistry/kpp4palm/mechanisms/def_cbm4/chem_gasphase_mod.kpp",
+      "bytes": 1884,
+      "sha256": "8b81af72fc899a782a06a1de79fc53f260bc482ef51f116fd809f7ffeccbbdd9",
+      "git_blob_sha1": "bfd8a62a6cf72a72a5d51b208c88685567c1f725",
+      "git_blob_matches_tree": true,
+      "raw_url": "https://gitlab.palm-model.org/api/v4/projects/releases%2Fpalm_model_system/repository/files/packages%2Fchemistry%2Fkpp4palm%2Fmechanisms%2Fdef_cbm4%2Fchem_gasphase_mod.kpp/raw?ref=cf4162a9527a467028afd9c8d828b9459cc410a9"
+    },
+    {
+      "path": "def_empol1.0/UserRateLaws.f90",
+      "repository_path": "packages/chemistry/kpp4palm/mechanisms/def_empol1.0/UserRateLaws.f90",
+      "bytes": 1446,
+      "sha256": "0dc22c03e427e2457137bbe2a264c973eece4d46cdef446626222e43249e4cff",
+      "git_blob_sha1": "632fd4d8cbcc4c3e1321ce146d05f0c2757e8df6",
+      "git_blob_matches_tree": true,
+      "raw_url": "https://gitlab.palm-model.org/api/v4/projects/releases%2Fpalm_model_system/repository/files/packages%2Fchemistry%2Fkpp4palm%2Fmechanisms%2Fdef_empol1.0%2FUserRateLaws.f90/raw?ref=cf4162a9527a467028afd9c8d828b9459cc410a9"
+    },
+    {
+      "path": "def_empol1.0/chem_gasphase_mod.f90",
+      "repository_path": "packages/chemistry/kpp4palm/mechanisms/def_empol1.0/chem_gasphase_mod.f90",
+      "bytes": 81179,
+      "sha256": "0f29345991690797cccb0a7111dbf71ee4f8b585a9327f0cdef56fa7242d9123",
+      "git_blob_sha1": "997b2e3e9e74feb4d6ebfc98b253277c4e09a766",
+      "git_blob_matches_tree": true,
+      "raw_url": "https://gitlab.palm-model.org/api/v4/projects/releases%2Fpalm_model_system/repository/files/packages%2Fchemistry%2Fkpp4palm%2Fmechanisms%2Fdef_empol1.0%2Fchem_gasphase_mod.f90/raw?ref=cf4162a9527a467028afd9c8d828b9459cc410a9"
+    },
+    {
+      "path": "def_empol1.0/chem_gasphase_mod.kpp",
+      "repository_path": "packages/chemistry/kpp4palm/mechanisms/def_empol1.0/chem_gasphase_mod.kpp",
+      "bytes": 1321,
+      "sha256": "ea8fd7a7a6640582fbb9731a9ea0dcbc644d61d768d72600b39fc4c8c7180f34",
+      "git_blob_sha1": "0ee22e1c34691b0202d640c695ee3d88c736d72a",
+      "git_blob_matches_tree": true,
+      "raw_url": "https://gitlab.palm-model.org/api/v4/projects/releases%2Fpalm_model_system/repository/files/packages%2Fchemistry%2Fkpp4palm%2Fmechanisms%2Fdef_empol1.0%2Fchem_gasphase_mod.kpp/raw?ref=cf4162a9527a467028afd9c8d828b9459cc410a9"
+    },
+    {
+      "path": "def_empol1.0/empol1.0.eqn",
+      "repository_path": "packages/chemistry/kpp4palm/mechanisms/def_empol1.0/empol1.0.eqn",
+      "bytes": 259,
+      "sha256": "24eb44ec3414aa56a4afab1b31355d52baad32e16c52b94300d5be44824aa9c8",
+      "git_blob_sha1": "0310883a16a815308c7a8bd83daa0675f90466d3",
+      "git_blob_matches_tree": true,
+      "raw_url": "https://gitlab.palm-model.org/api/v4/projects/releases%2Fpalm_model_system/repository/files/packages%2Fchemistry%2Fkpp4palm%2Fmechanisms%2Fdef_empol1.0%2Fempol1.0.eqn/raw?ref=cf4162a9527a467028afd9c8d828b9459cc410a9"
+    },
+    {
+      "path": "def_empol1.0/empol1.0.spc",
+      "repository_path": "packages/chemistry/kpp4palm/mechanisms/def_empol1.0/empol1.0.spc",
+      "bytes": 475,
+      "sha256": "5da17544c8f437a26f3eff6111db761aa78143e382ff4e64a54332f066335694",
+      "git_blob_sha1": "038fb18d51e47363264cba16073cbcfe88742e63",
+      "git_blob_matches_tree": true,
+      "raw_url": "https://gitlab.palm-model.org/api/v4/projects/releases%2Fpalm_model_system/repository/files/packages%2Fchemistry%2Fkpp4palm%2Fmechanisms%2Fdef_empol1.0%2Fempol1.0.spc/raw?ref=cf4162a9527a467028afd9c8d828b9459cc410a9"
+    },
+    {
+      "path": "def_passive/UserRateLaws.f90",
+      "repository_path": "packages/chemistry/kpp4palm/mechanisms/def_passive/UserRateLaws.f90",
+      "bytes": 1446,
+      "sha256": "0dc22c03e427e2457137bbe2a264c973eece4d46cdef446626222e43249e4cff",
+      "git_blob_sha1": "632fd4d8cbcc4c3e1321ce146d05f0c2757e8df6",
+      "git_blob_matches_tree": true,
+      "raw_url": "https://gitlab.palm-model.org/api/v4/projects/releases%2Fpalm_model_system/repository/files/packages%2Fchemistry%2Fkpp4palm%2Fmechanisms%2Fdef_passive%2FUserRateLaws.f90/raw?ref=cf4162a9527a467028afd9c8d828b9459cc410a9"
+    },
+    {
+      "path": "def_passive/chem_gasphase_mod.f90",
+      "repository_path": "packages/chemistry/kpp4palm/mechanisms/def_passive/chem_gasphase_mod.f90",
+      "bytes": 80492,
+      "sha256": "4a1e919604cf06c158230b5f67bbb0e74f610740185b5c65857852c810d90b68",
+      "git_blob_sha1": "b0fd35d7a19bc18c1a58571ce168008e9e160460",
+      "git_blob_matches_tree": true,
+      "raw_url": "https://gitlab.palm-model.org/api/v4/projects/releases%2Fpalm_model_system/repository/files/packages%2Fchemistry%2Fkpp4palm%2Fmechanisms%2Fdef_passive%2Fchem_gasphase_mod.f90/raw?ref=cf4162a9527a467028afd9c8d828b9459cc410a9"
+    },
+    {
+      "path": "def_passive/chem_gasphase_mod.kpp",
+      "repository_path": "packages/chemistry/kpp4palm/mechanisms/def_passive/chem_gasphase_mod.kpp",
+      "bytes": 1319,
+      "sha256": "05b99b1f54b138b174efc7b210466bd1973256f376965b3a65d507f141b960fd",
+      "git_blob_sha1": "f83e926df363e21648dc2961c5d193faa5c1c24e",
+      "git_blob_matches_tree": true,
+      "raw_url": "https://gitlab.palm-model.org/api/v4/projects/releases%2Fpalm_model_system/repository/files/packages%2Fchemistry%2Fkpp4palm%2Fmechanisms%2Fdef_passive%2Fchem_gasphase_mod.kpp/raw?ref=cf4162a9527a467028afd9c8d828b9459cc410a9"
+    },
+    {
+      "path": "def_passive/passive.eqn",
+      "repository_path": "packages/chemistry/kpp4palm/mechanisms/def_passive/passive.eqn",
+      "bytes": 195,
+      "sha256": "f8ad40896a05d70a69ee23f954e238a4f8e13a734979b3c2b9d094e65192ea4b",
+      "git_blob_sha1": "b71a4625b6669f072c4bf82f047a655ad3e25df5",
+      "git_blob_matches_tree": true,
+      "raw_url": "https://gitlab.palm-model.org/api/v4/projects/releases%2Fpalm_model_system/repository/files/packages%2Fchemistry%2Fkpp4palm%2Fmechanisms%2Fdef_passive%2Fpassive.eqn/raw?ref=cf4162a9527a467028afd9c8d828b9459cc410a9"
+    },
+    {
+      "path": "def_passive/passive.spc",
+      "repository_path": "packages/chemistry/kpp4palm/mechanisms/def_passive/passive.spc",
+      "bytes": 412,
+      "sha256": "1cbc33bbde345e94991fde196b370f684e50e04974739e309dd61359b8428698",
+      "git_blob_sha1": "65ee6331f44a8c9acdce81c06061c15442c3bec0",
+      "git_blob_matches_tree": true,
+      "raw_url": "https://gitlab.palm-model.org/api/v4/projects/releases%2Fpalm_model_system/repository/files/packages%2Fchemistry%2Fkpp4palm%2Fmechanisms%2Fdef_passive%2Fpassive.spc/raw?ref=cf4162a9527a467028afd9c8d828b9459cc410a9"
+    },
+    {
+      "path": "def_passive1/UserRateLaws.f90",
+      "repository_path": "packages/chemistry/kpp4palm/mechanisms/def_passive1/UserRateLaws.f90",
+      "bytes": 1446,
+      "sha256": "0dc22c03e427e2457137bbe2a264c973eece4d46cdef446626222e43249e4cff",
+      "git_blob_sha1": "632fd4d8cbcc4c3e1321ce146d05f0c2757e8df6",
+      "git_blob_matches_tree": true,
+      "raw_url": "https://gitlab.palm-model.org/api/v4/projects/releases%2Fpalm_model_system/repository/files/packages%2Fchemistry%2Fkpp4palm%2Fmechanisms%2Fdef_passive1%2FUserRateLaws.f90/raw?ref=cf4162a9527a467028afd9c8d828b9459cc410a9"
+    },
+    {
+      "path": "def_passive1/chem_gasphase_mod.f90",
+      "repository_path": "packages/chemistry/kpp4palm/mechanisms/def_passive1/chem_gasphase_mod.f90",
+      "bytes": 80163,
+      "sha256": "7a5966d5667d7fb14d749ca41c7aaf8df1fa16d331a0d9b18fb85573326eb5a5",
+      "git_blob_sha1": "195d0cf5c1187587ca4923143b6ad888ad0829c9",
+      "git_blob_matches_tree": true,
+      "raw_url": "https://gitlab.palm-model.org/api/v4/projects/releases%2Fpalm_model_system/repository/files/packages%2Fchemistry%2Fkpp4palm%2Fmechanisms%2Fdef_passive1%2Fchem_gasphase_mod.f90/raw?ref=cf4162a9527a467028afd9c8d828b9459cc410a9"
+    },
+    {
+      "path": "def_passive1/chem_gasphase_mod.kpp",
+      "repository_path": "packages/chemistry/kpp4palm/mechanisms/def_passive1/chem_gasphase_mod.kpp",
+      "bytes": 1340,
+      "sha256": "ae5fff65d225aeebaa3c8a9476a8e7a03e1bea5fb563f153f6a9527be94f52f6",
+      "git_blob_sha1": "feaa687dbbecba027332b342260d4d12806528ef",
+      "git_blob_matches_tree": true,
+      "raw_url": "https://gitlab.palm-model.org/api/v4/projects/releases%2Fpalm_model_system/repository/files/packages%2Fchemistry%2Fkpp4palm%2Fmechanisms%2Fdef_passive1%2Fchem_gasphase_mod.kpp/raw?ref=cf4162a9527a467028afd9c8d828b9459cc410a9"
+    },
+    {
+      "path": "def_passive1/passive1.eqn",
+      "repository_path": "packages/chemistry/kpp4palm/mechanisms/def_passive1/passive1.eqn",
+      "bytes": 147,
+      "sha256": "51b29213f673223a775da02b4b738b7e5244d4d296368134945cbfbb4fa15542",
+      "git_blob_sha1": "f0c1d77588212510e1a552559bdc2b7f1f4aa140",
+      "git_blob_matches_tree": true,
+      "raw_url": "https://gitlab.palm-model.org/api/v4/projects/releases%2Fpalm_model_system/repository/files/packages%2Fchemistry%2Fkpp4palm%2Fmechanisms%2Fdef_passive1%2Fpassive1.eqn/raw?ref=cf4162a9527a467028afd9c8d828b9459cc410a9"
+    },
+    {
+      "path": "def_passive1/passive1.spc",
+      "repository_path": "packages/chemistry/kpp4palm/mechanisms/def_passive1/passive1.spc",
+      "bytes": 391,
+      "sha256": "c0e9c87167b5391bc05524cf76644144e25e4f7a8919256b26b93810fb6888ad",
+      "git_blob_sha1": "b0efb273cd282f080c2cc95c926ab98af76a6208",
+      "git_blob_matches_tree": true,
+      "raw_url": "https://gitlab.palm-model.org/api/v4/projects/releases%2Fpalm_model_system/repository/files/packages%2Fchemistry%2Fkpp4palm%2Fmechanisms%2Fdef_passive1%2Fpassive1.spc/raw?ref=cf4162a9527a467028afd9c8d828b9459cc410a9"
+    },
+    {
+      "path": "def_phstat/UserRateLaws.f90",
+      "repository_path": "packages/chemistry/kpp4palm/mechanisms/def_phstat/UserRateLaws.f90",
+      "bytes": 1446,
+      "sha256": "0dc22c03e427e2457137bbe2a264c973eece4d46cdef446626222e43249e4cff",
+      "git_blob_sha1": "632fd4d8cbcc4c3e1321ce146d05f0c2757e8df6",
+      "git_blob_matches_tree": true,
+      "raw_url": "https://gitlab.palm-model.org/api/v4/projects/releases%2Fpalm_model_system/repository/files/packages%2Fchemistry%2Fkpp4palm%2Fmechanisms%2Fdef_phstat%2FUserRateLaws.f90/raw?ref=cf4162a9527a467028afd9c8d828b9459cc410a9"
+    },
+    {
+      "path": "def_phstat/chem_gasphase_mod.f90",
+      "repository_path": "packages/chemistry/kpp4palm/mechanisms/def_phstat/chem_gasphase_mod.f90",
+      "bytes": 81480,
+      "sha256": "e7ce5c3383de96b74ebb5f86d88269203140e19a16a460b5bb83958991e5d1af",
+      "git_blob_sha1": "81bee8eba365df08e34b573cf1efad7e34485827",
+      "git_blob_matches_tree": true,
+      "raw_url": "https://gitlab.palm-model.org/api/v4/projects/releases%2Fpalm_model_system/repository/files/packages%2Fchemistry%2Fkpp4palm%2Fmechanisms%2Fdef_phstat%2Fchem_gasphase_mod.f90/raw?ref=cf4162a9527a467028afd9c8d828b9459cc410a9"
+    },
+    {
+      "path": "def_phstat/chem_gasphase_mod.kpp",
+      "repository_path": "packages/chemistry/kpp4palm/mechanisms/def_phstat/chem_gasphase_mod.kpp",
+      "bytes": 1338,
+      "sha256": "b970a4ba445ed69e06193f4b09aa0903aee6448c676e237759ff3a96adf4d79e",
+      "git_blob_sha1": "d1f4c548d7ba817f88a3a00c1e0df155c93e77c4",
+      "git_blob_matches_tree": true,
+      "raw_url": "https://gitlab.palm-model.org/api/v4/projects/releases%2Fpalm_model_system/repository/files/packages%2Fchemistry%2Fkpp4palm%2Fmechanisms%2Fdef_phstat%2Fchem_gasphase_mod.kpp/raw?ref=cf4162a9527a467028afd9c8d828b9459cc410a9"
+    },
+    {
+      "path": "def_phstat/phstat.eqn",
+      "repository_path": "packages/chemistry/kpp4palm/mechanisms/def_phstat/phstat.eqn",
+      "bytes": 259,
+      "sha256": "7f2ff64ee584b2bf35aa1a1ca34d8703111652f50b0a9cee87c713d973da8c56",
+      "git_blob_sha1": "8ef736ffb9c6842454e76cfcb5a6029a782198ff",
+      "git_blob_matches_tree": true,
+      "raw_url": "https://gitlab.palm-model.org/api/v4/projects/releases%2Fpalm_model_system/repository/files/packages%2Fchemistry%2Fkpp4palm%2Fmechanisms%2Fdef_phstat%2Fphstat.eqn/raw?ref=cf4162a9527a467028afd9c8d828b9459cc410a9"
+    },
+    {
+      "path": "def_phstat/phstat.spc",
+      "repository_path": "packages/chemistry/kpp4palm/mechanisms/def_phstat/phstat.spc",
+      "bytes": 516,
+      "sha256": "a4ce4c57db4bd7ee16f1f14b732f108c59608876b97d858ada4048f54e0c144a",
+      "git_blob_sha1": "8c51a7b7a481a60b13437cc8940c0faa11e21c10",
+      "git_blob_matches_tree": true,
+      "raw_url": "https://gitlab.palm-model.org/api/v4/projects/releases%2Fpalm_model_system/repository/files/packages%2Fchemistry%2Fkpp4palm%2Fmechanisms%2Fdef_phstat%2Fphstat.spc/raw?ref=cf4162a9527a467028afd9c8d828b9459cc410a9"
+    },
+    {
+      "path": "def_phstatp/UserRateLaws.f90",
+      "repository_path": "packages/chemistry/kpp4palm/mechanisms/def_phstatp/UserRateLaws.f90",
+      "bytes": 1390,
+      "sha256": "b0b7a07e1ae5910157a55d328ac3a3ef797dd8cfeb21301709030d1c441a127d",
+      "git_blob_sha1": "a944b80d6f3c5afa12968061233e848d5583e4d7",
+      "git_blob_matches_tree": true,
+      "raw_url": "https://gitlab.palm-model.org/api/v4/projects/releases%2Fpalm_model_system/repository/files/packages%2Fchemistry%2Fkpp4palm%2Fmechanisms%2Fdef_phstatp%2FUserRateLaws.f90/raw?ref=cf4162a9527a467028afd9c8d828b9459cc410a9"
+    },
+    {
+      "path": "def_phstatp/chem_gasphase_mod.f90",
+      "repository_path": "packages/chemistry/kpp4palm/mechanisms/def_phstatp/chem_gasphase_mod.f90",
+      "bytes": 81830,
+      "sha256": "1be31fff73b1a7bef35e026542e9b2ed7608fcd0890c85bc7f7b0439fa4ce7b7",
+      "git_blob_sha1": "b2c9a8077f8f111427bd46ef3cedd693eb0a2614",
+      "git_blob_matches_tree": true,
+      "raw_url": "https://gitlab.palm-model.org/api/v4/projects/releases%2Fpalm_model_system/repository/files/packages%2Fchemistry%2Fkpp4palm%2Fmechanisms%2Fdef_phstatp%2Fchem_gasphase_mod.f90/raw?ref=cf4162a9527a467028afd9c8d828b9459cc410a9"
+    },
+    {
+      "path": "def_phstatp/chem_gasphase_mod.kpp",
+      "repository_path": "packages/chemistry/kpp4palm/mechanisms/def_phstatp/chem_gasphase_mod.kpp",
+      "bytes": 1340,
+      "sha256": "c2cf1d3a6388148461d4b1328ad5c7a3816baf7498d836bdf5ab89df72968b14",
+      "git_blob_sha1": "11903732707eddf6d01a0a628f4cf55f672e7bcd",
+      "git_blob_matches_tree": true,
+      "raw_url": "https://gitlab.palm-model.org/api/v4/projects/releases%2Fpalm_model_system/repository/files/packages%2Fchemistry%2Fkpp4palm%2Fmechanisms%2Fdef_phstatp%2Fchem_gasphase_mod.kpp/raw?ref=cf4162a9527a467028afd9c8d828b9459cc410a9"
+    },
+    {
+      "path": "def_phstatp/phstatp.eqn",
+      "repository_path": "packages/chemistry/kpp4palm/mechanisms/def_phstatp/phstatp.eqn",
+      "bytes": 318,
+      "sha256": "1c4033ec5a7ff57f6c6cf6e29527ca165dfafff1668b43e90c1d02f9c7a4246e",
+      "git_blob_sha1": "2740c77bdd53651e2fa368e5f9ae4f3f0ec29355",
+      "git_blob_matches_tree": true,
+      "raw_url": "https://gitlab.palm-model.org/api/v4/projects/releases%2Fpalm_model_system/repository/files/packages%2Fchemistry%2Fkpp4palm%2Fmechanisms%2Fdef_phstatp%2Fphstatp.eqn/raw?ref=cf4162a9527a467028afd9c8d828b9459cc410a9"
+    },
+    {
+      "path": "def_phstatp/phstatp.spc",
+      "repository_path": "packages/chemistry/kpp4palm/mechanisms/def_phstatp/phstatp.spc",
+      "bytes": 551,
+      "sha256": "7afac04d7ee732e518b71a0432b8ae46e357fb33e70b1e8d5dd4e486d20498ad",
+      "git_blob_sha1": "eec4405770da960aa8b65277ae3bdc232aaa6548",
+      "git_blob_matches_tree": true,
+      "raw_url": "https://gitlab.palm-model.org/api/v4/projects/releases%2Fpalm_model_system/repository/files/packages%2Fchemistry%2Fkpp4palm%2Fmechanisms%2Fdef_phstatp%2Fphstatp.spc/raw?ref=cf4162a9527a467028afd9c8d828b9459cc410a9"
+    },
+    {
+      "path": "def_salsa+phstat/UserRateLaws.f90",
+      "repository_path": "packages/chemistry/kpp4palm/mechanisms/def_salsa+phstat/UserRateLaws.f90",
+      "bytes": 1390,
+      "sha256": "b0b7a07e1ae5910157a55d328ac3a3ef797dd8cfeb21301709030d1c441a127d",
+      "git_blob_sha1": "a944b80d6f3c5afa12968061233e848d5583e4d7",
+      "git_blob_matches_tree": true,
+      "raw_url": "https://gitlab.palm-model.org/api/v4/projects/releases%2Fpalm_model_system/repository/files/packages%2Fchemistry%2Fkpp4palm%2Fmechanisms%2Fdef_salsa%2Bphstat%2FUserRateLaws.f90/raw?ref=cf4162a9527a467028afd9c8d828b9459cc410a9"
+    },
+    {
+      "path": "def_salsa+phstat/chem_gasphase_mod.f90",
+      "repository_path": "packages/chemistry/kpp4palm/mechanisms/def_salsa+phstat/chem_gasphase_mod.f90",
+      "bytes": 83216,
+      "sha256": "46885c3b175d8d2ee8d20746b67aa8124187cb69a8b8d2d768393870f034fe8a",
+      "git_blob_sha1": "55d6a7f0e289fcca74163e685690a6efc1f25029",
+      "git_blob_matches_tree": true,
+      "raw_url": "https://gitlab.palm-model.org/api/v4/projects/releases%2Fpalm_model_system/repository/files/packages%2Fchemistry%2Fkpp4palm%2Fmechanisms%2Fdef_salsa%2Bphstat%2Fchem_gasphase_mod.f90/raw?ref=cf4162a9527a467028afd9c8d828b9459cc410a9"
+    },
+    {
+      "path": "def_salsa+phstat/chem_gasphase_mod.kpp",
+      "repository_path": "packages/chemistry/kpp4palm/mechanisms/def_salsa+phstat/chem_gasphase_mod.kpp",
+      "bytes": 1445,
+      "sha256": "4600e107ec3330f2fbafab93e8b77be0397c0418ad15508a2756bc2275bb3890",
+      "git_blob_sha1": "996115302eb804a1f279023d4fac7291045d05ef",
+      "git_blob_matches_tree": true,
+      "raw_url": "https://gitlab.palm-model.org/api/v4/projects/releases%2Fpalm_model_system/repository/files/packages%2Fchemistry%2Fkpp4palm%2Fmechanisms%2Fdef_salsa%2Bphstat%2Fchem_gasphase_mod.kpp/raw?ref=cf4162a9527a467028afd9c8d828b9459cc410a9"
+    },
+    {
+      "path": "def_salsa+phstat/salsa+phstat.eqn",
+      "repository_path": "packages/chemistry/kpp4palm/mechanisms/def_salsa+phstat/salsa+phstat.eqn",
+      "bytes": 538,
+      "sha256": "7c850d2b886db173e04e56fb35ef6d9ebf371354cc05aebcf44fa749695c121b",
+      "git_blob_sha1": "1d8c3cc92e07a3a5a02e7df6da64aa1f3587ba34",
+      "git_blob_matches_tree": true,
+      "raw_url": "https://gitlab.palm-model.org/api/v4/projects/releases%2Fpalm_model_system/repository/files/packages%2Fchemistry%2Fkpp4palm%2Fmechanisms%2Fdef_salsa%2Bphstat%2Fsalsa%2Bphstat.eqn/raw?ref=cf4162a9527a467028afd9c8d828b9459cc410a9"
+    },
+    {
+      "path": "def_salsa+phstat/salsa+phstat.spc",
+      "repository_path": "packages/chemistry/kpp4palm/mechanisms/def_salsa+phstat/salsa+phstat.spc",
+      "bytes": 744,
+      "sha256": "ddd3029b6da0de1a8e52fda2e7a38bf9b2962f2996982bf50f3525550a1de712",
+      "git_blob_sha1": "9bc99012b169e2e8b9cd38366154551f41af6b79",
+      "git_blob_matches_tree": true,
+      "raw_url": "https://gitlab.palm-model.org/api/v4/projects/releases%2Fpalm_model_system/repository/files/packages%2Fchemistry%2Fkpp4palm%2Fmechanisms%2Fdef_salsa%2Bphstat%2Fsalsa%2Bphstat.spc/raw?ref=cf4162a9527a467028afd9c8d828b9459cc410a9"
+    },
+    {
+      "path": "def_salsa+simple/UserRateLaws.f90",
+      "repository_path": "packages/chemistry/kpp4palm/mechanisms/def_salsa+simple/UserRateLaws.f90",
+      "bytes": 1390,
+      "sha256": "b0b7a07e1ae5910157a55d328ac3a3ef797dd8cfeb21301709030d1c441a127d",
+      "git_blob_sha1": "a944b80d6f3c5afa12968061233e848d5583e4d7",
+      "git_blob_matches_tree": true,
+      "raw_url": "https://gitlab.palm-model.org/api/v4/projects/releases%2Fpalm_model_system/repository/files/packages%2Fchemistry%2Fkpp4palm%2Fmechanisms%2Fdef_salsa%2Bsimple%2FUserRateLaws.f90/raw?ref=cf4162a9527a467028afd9c8d828b9459cc410a9"
+    },
+    {
+      "path": "def_salsa+simple/chem_gasphase_mod.f90",
+      "repository_path": "packages/chemistry/kpp4palm/mechanisms/def_salsa+simple/chem_gasphase_mod.f90",
+      "bytes": 89045,
+      "sha256": "d8d380d8fd0b91cf7fc68bd7dd29cfc720a1422dd1e0ee6f6aee046eda694e52",
+      "git_blob_sha1": "d913094953abf9d0e75137b92efc64b72d267611",
+      "git_blob_matches_tree": true,
+      "raw_url": "https://gitlab.palm-model.org/api/v4/projects/releases%2Fpalm_model_system/repository/files/packages%2Fchemistry%2Fkpp4palm%2Fmechanisms%2Fdef_salsa%2Bsimple%2Fchem_gasphase_mod.f90/raw?ref=cf4162a9527a467028afd9c8d828b9459cc410a9"
+    },
+    {
+      "path": "def_salsa+simple/chem_gasphase_mod.kpp",
+      "repository_path": "packages/chemistry/kpp4palm/mechanisms/def_salsa+simple/chem_gasphase_mod.kpp",
+      "bytes": 1568,
+      "sha256": "e0b2fae958b770c39c75ae80a99b446d7c41e0ee955e6f65bb57423703f5c605",
+      "git_blob_sha1": "12003bb19d364ba8b8dc06c84cf43b4beec3818a",
+      "git_blob_matches_tree": true,
+      "raw_url": "https://gitlab.palm-model.org/api/v4/projects/releases%2Fpalm_model_system/repository/files/packages%2Fchemistry%2Fkpp4palm%2Fmechanisms%2Fdef_salsa%2Bsimple%2Fchem_gasphase_mod.kpp/raw?ref=cf4162a9527a467028afd9c8d828b9459cc410a9"
+    },
+    {
+      "path": "def_salsa+simple/salsa+simple.eqn",
+      "repository_path": "packages/chemistry/kpp4palm/mechanisms/def_salsa+simple/salsa+simple.eqn",
+      "bytes": 1207,
+      "sha256": "12352aad9d7b5f1ca4397fd510195c451558ef54523c21723df4dd1f3ced2db1",
+      "git_blob_sha1": "f731a552eba65abb67b14dcbbd133a06d4cffabd",
+      "git_blob_matches_tree": true,
+      "raw_url": "https://gitlab.palm-model.org/api/v4/projects/releases%2Fpalm_model_system/repository/files/packages%2Fchemistry%2Fkpp4palm%2Fmechanisms%2Fdef_salsa%2Bsimple%2Fsalsa%2Bsimple.eqn/raw?ref=cf4162a9527a467028afd9c8d828b9459cc410a9"
+    },
+    {
+      "path": "def_salsa+simple/salsa+simple.spc",
+      "repository_path": "packages/chemistry/kpp4palm/mechanisms/def_salsa+simple/salsa+simple.spc",
+      "bytes": 1827,
+      "sha256": "16a6b7cb6703dd7609cd9c6a0469a44a8846e6d13cf00c440a433056aa8c0f07",
+      "git_blob_sha1": "58c3c4a553027eafd9f45e0a5938051d2d33aafd",
+      "git_blob_matches_tree": true,
+      "raw_url": "https://gitlab.palm-model.org/api/v4/projects/releases%2Fpalm_model_system/repository/files/packages%2Fchemistry%2Fkpp4palm%2Fmechanisms%2Fdef_salsa%2Bsimple%2Fsalsa%2Bsimple.spc/raw?ref=cf4162a9527a467028afd9c8d828b9459cc410a9"
+    },
+    {
+      "path": "def_salsagas/UserRateLaws.f90",
+      "repository_path": "packages/chemistry/kpp4palm/mechanisms/def_salsagas/UserRateLaws.f90",
+      "bytes": 1390,
+      "sha256": "b0b7a07e1ae5910157a55d328ac3a3ef797dd8cfeb21301709030d1c441a127d",
+      "git_blob_sha1": "a944b80d6f3c5afa12968061233e848d5583e4d7",
+      "git_blob_matches_tree": true,
+      "raw_url": "https://gitlab.palm-model.org/api/v4/projects/releases%2Fpalm_model_system/repository/files/packages%2Fchemistry%2Fkpp4palm%2Fmechanisms%2Fdef_salsagas%2FUserRateLaws.f90/raw?ref=cf4162a9527a467028afd9c8d828b9459cc410a9"
+    },
+    {
+      "path": "def_salsagas/chem_gasphase_mod.f90",
+      "repository_path": "packages/chemistry/kpp4palm/mechanisms/def_salsagas/chem_gasphase_mod.f90",
+      "bytes": 81576,
+      "sha256": "550edec3e15c40c45b0efbbde46fd0c987c1ee698b46674138944f05e3ff975f",
+      "git_blob_sha1": "41d277b0af24c8e401ec688a33d4af8f9a35e566",
+      "git_blob_matches_tree": true,
+      "raw_url": "https://gitlab.palm-model.org/api/v4/projects/releases%2Fpalm_model_system/repository/files/packages%2Fchemistry%2Fkpp4palm%2Fmechanisms%2Fdef_salsagas%2Fchem_gasphase_mod.f90/raw?ref=cf4162a9527a467028afd9c8d828b9459cc410a9"
+    },
+    {
+      "path": "def_salsagas/chem_gasphase_mod.kpp",
+      "repository_path": "packages/chemistry/kpp4palm/mechanisms/def_salsagas/chem_gasphase_mod.kpp",
+      "bytes": 1473,
+      "sha256": "7f1e0796f75b5c45545e777e329bbd068cbbd4b0348eac7a3c2eacea9cf789b3",
+      "git_blob_sha1": "2cbe121622874562377a5a9b0971d19c3386b3eb",
+      "git_blob_matches_tree": true,
+      "raw_url": "https://gitlab.palm-model.org/api/v4/projects/releases%2Fpalm_model_system/repository/files/packages%2Fchemistry%2Fkpp4palm%2Fmechanisms%2Fdef_salsagas%2Fchem_gasphase_mod.kpp/raw?ref=cf4162a9527a467028afd9c8d828b9459cc410a9"
+    },
+    {
+      "path": "def_salsagas/salsagas.eqn",
+      "repository_path": "packages/chemistry/kpp4palm/mechanisms/def_salsagas/salsagas.eqn",
+      "bytes": 349,
+      "sha256": "7b0f4c3621c35310517cb3253b828dc334217aa7075547377abb215738dc8ea1",
+      "git_blob_sha1": "1635805890f2971616f434d28d18d32887d017ff",
+      "git_blob_matches_tree": true,
+      "raw_url": "https://gitlab.palm-model.org/api/v4/projects/releases%2Fpalm_model_system/repository/files/packages%2Fchemistry%2Fkpp4palm%2Fmechanisms%2Fdef_salsagas%2Fsalsagas.eqn/raw?ref=cf4162a9527a467028afd9c8d828b9459cc410a9"
+    },
+    {
+      "path": "def_salsagas/salsagas.spc",
+      "repository_path": "packages/chemistry/kpp4palm/mechanisms/def_salsagas/salsagas.spc",
+      "bytes": 586,
+      "sha256": "f88dc8735489c06020f68ed3924d62af8bf28a7ed11632f481f472a31d76b444",
+      "git_blob_sha1": "54eb517da31f93e0cc76470288b2165f51712d0f",
+      "git_blob_matches_tree": true,
+      "raw_url": "https://gitlab.palm-model.org/api/v4/projects/releases%2Fpalm_model_system/repository/files/packages%2Fchemistry%2Fkpp4palm%2Fmechanisms%2Fdef_salsagas%2Fsalsagas.spc/raw?ref=cf4162a9527a467028afd9c8d828b9459cc410a9"
+    },
+    {
+      "path": "def_simple/UserRateLaws.f90",
+      "repository_path": "packages/chemistry/kpp4palm/mechanisms/def_simple/UserRateLaws.f90",
+      "bytes": 1390,
+      "sha256": "b0b7a07e1ae5910157a55d328ac3a3ef797dd8cfeb21301709030d1c441a127d",
+      "git_blob_sha1": "a944b80d6f3c5afa12968061233e848d5583e4d7",
+      "git_blob_matches_tree": true,
+      "raw_url": "https://gitlab.palm-model.org/api/v4/projects/releases%2Fpalm_model_system/repository/files/packages%2Fchemistry%2Fkpp4palm%2Fmechanisms%2Fdef_simple%2FUserRateLaws.f90/raw?ref=cf4162a9527a467028afd9c8d828b9459cc410a9"
+    },
+    {
+      "path": "def_simple/chem_gasphase_mod.f90",
+      "repository_path": "packages/chemistry/kpp4palm/mechanisms/def_simple/chem_gasphase_mod.f90",
+      "bytes": 86910,
+      "sha256": "fc1296d2f5d0b3c4abad9d6d40902ab29463d1dc877a17efd5b45fb9476dd134",
+      "git_blob_sha1": "0434e1c88e53ac8f05928817c23fe38b58919893",
+      "git_blob_matches_tree": true,
+      "raw_url": "https://gitlab.palm-model.org/api/v4/projects/releases%2Fpalm_model_system/repository/files/packages%2Fchemistry%2Fkpp4palm%2Fmechanisms%2Fdef_simple%2Fchem_gasphase_mod.f90/raw?ref=cf4162a9527a467028afd9c8d828b9459cc410a9"
+    },
+    {
+      "path": "def_simple/chem_gasphase_mod.kpp",
+      "repository_path": "packages/chemistry/kpp4palm/mechanisms/def_simple/chem_gasphase_mod.kpp",
+      "bytes": 1432,
+      "sha256": "01be8465583b97da068adb8ccf170303c6dfb155a9b49089c845d88ea32f8b12",
+      "git_blob_sha1": "cb6b97da25565220b066a2df9d1579267395f9ea",
+      "git_blob_matches_tree": true,
+      "raw_url": "https://gitlab.palm-model.org/api/v4/projects/releases%2Fpalm_model_system/repository/files/packages%2Fchemistry%2Fkpp4palm%2Fmechanisms%2Fdef_simple%2Fchem_gasphase_mod.kpp/raw?ref=cf4162a9527a467028afd9c8d828b9459cc410a9"
+    },
+    {
+      "path": "def_simple/simple.eqn",
+      "repository_path": "packages/chemistry/kpp4palm/mechanisms/def_simple/simple.eqn",
+      "bytes": 984,
+      "sha256": "20495221c03001400006222069f9a308850ce6f2170fc0ba9e5a9cce37544f74",
+      "git_blob_sha1": "6d5992878dce0b412787c0714c6c77b187f3910e",
+      "git_blob_matches_tree": true,
+      "raw_url": "https://gitlab.palm-model.org/api/v4/projects/releases%2Fpalm_model_system/repository/files/packages%2Fchemistry%2Fkpp4palm%2Fmechanisms%2Fdef_simple%2Fsimple.eqn/raw?ref=cf4162a9527a467028afd9c8d828b9459cc410a9"
+    },
+    {
+      "path": "def_simple/simple.spc",
+      "repository_path": "packages/chemistry/kpp4palm/mechanisms/def_simple/simple.spc",
+      "bytes": 1486,
+      "sha256": "836ad15cfe33cdd1bc8336e837e934d194fdc8a6c52816eedd4ce358712d3c5b",
+      "git_blob_sha1": "9bc8876441b53da12e4ca393ee456053c9c7cdb8",
+      "git_blob_matches_tree": true,
+      "raw_url": "https://gitlab.palm-model.org/api/v4/projects/releases%2Fpalm_model_system/repository/files/packages%2Fchemistry%2Fkpp4palm%2Fmechanisms%2Fdef_simple%2Fsimple.spc/raw?ref=cf4162a9527a467028afd9c8d828b9459cc410a9"
+    },
+    {
+      "path": "def_simplep/UserRateLaws.f90",
+      "repository_path": "packages/chemistry/kpp4palm/mechanisms/def_simplep/UserRateLaws.f90",
+      "bytes": 1390,
+      "sha256": "b0b7a07e1ae5910157a55d328ac3a3ef797dd8cfeb21301709030d1c441a127d",
+      "git_blob_sha1": "a944b80d6f3c5afa12968061233e848d5583e4d7",
+      "git_blob_matches_tree": true,
+      "raw_url": "https://gitlab.palm-model.org/api/v4/projects/releases%2Fpalm_model_system/repository/files/packages%2Fchemistry%2Fkpp4palm%2Fmechanisms%2Fdef_simplep%2FUserRateLaws.f90/raw?ref=cf4162a9527a467028afd9c8d828b9459cc410a9"
+    },
+    {
+      "path": "def_simplep/chem_gasphase_mod.f90",
+      "repository_path": "packages/chemistry/kpp4palm/mechanisms/def_simplep/chem_gasphase_mod.f90",
+      "bytes": 87371,
+      "sha256": "df769eab0400e88ff1cff09ad728f2dd01a3c37314967defe0ef083347cf2951",
+      "git_blob_sha1": "4d397d71f426d32f5aece66f640f3bf969214c81",
+      "git_blob_matches_tree": true,
+      "raw_url": "https://gitlab.palm-model.org/api/v4/projects/releases%2Fpalm_model_system/repository/files/packages%2Fchemistry%2Fkpp4palm%2Fmechanisms%2Fdef_simplep%2Fchem_gasphase_mod.f90/raw?ref=cf4162a9527a467028afd9c8d828b9459cc410a9"
+    },
+    {
+      "path": "def_simplep/chem_gasphase_mod.kpp",
+      "repository_path": "packages/chemistry/kpp4palm/mechanisms/def_simplep/chem_gasphase_mod.kpp",
+      "bytes": 1496,
+      "sha256": "a5fc5ed07e368ba0663f6a8df834a02e4ac37843c3359cfef9ce8fccb0f222b5",
+      "git_blob_sha1": "79fa020f423c3560d7b65ef17736842433abbf04",
+      "git_blob_matches_tree": true,
+      "raw_url": "https://gitlab.palm-model.org/api/v4/projects/releases%2Fpalm_model_system/repository/files/packages%2Fchemistry%2Fkpp4palm%2Fmechanisms%2Fdef_simplep%2Fchem_gasphase_mod.kpp/raw?ref=cf4162a9527a467028afd9c8d828b9459cc410a9"
+    },
+    {
+      "path": "def_simplep/simplep.eqn",
+      "repository_path": "packages/chemistry/kpp4palm/mechanisms/def_simplep/simplep.eqn",
+      "bytes": 1097,
+      "sha256": "3c4b78ba30ab2dd6af08632c13e7486bb62ec0edbadfa548560a44646761ec16",
+      "git_blob_sha1": "c05c0594df1537ce5aad874a5378a5810954aa92",
+      "git_blob_matches_tree": true,
+      "raw_url": "https://gitlab.palm-model.org/api/v4/projects/releases%2Fpalm_model_system/repository/files/packages%2Fchemistry%2Fkpp4palm%2Fmechanisms%2Fdef_simplep%2Fsimplep.eqn/raw?ref=cf4162a9527a467028afd9c8d828b9459cc410a9"
+    },
+    {
+      "path": "def_simplep/simplep.spc",
+      "repository_path": "packages/chemistry/kpp4palm/mechanisms/def_simplep/simplep.spc",
+      "bytes": 1530,
+      "sha256": "f63779983c5682a16130ab8fd9363d621c27882c9c0ab908f5589b00827ff736",
+      "git_blob_sha1": "d2d7b4265112b7906a6eac4220d5ac55ddabe29b",
+      "git_blob_matches_tree": true,
+      "raw_url": "https://gitlab.palm-model.org/api/v4/projects/releases%2Fpalm_model_system/repository/files/packages%2Fchemistry%2Fkpp4palm%2Fmechanisms%2Fdef_simplep%2Fsimplep.spc/raw?ref=cf4162a9527a467028afd9c8d828b9459cc410a9"
+    },
+    {
+      "path": "def_smog/UserRateLaws.f90",
+      "repository_path": "packages/chemistry/kpp4palm/mechanisms/def_smog/UserRateLaws.f90",
+      "bytes": 1390,
+      "sha256": "b0b7a07e1ae5910157a55d328ac3a3ef797dd8cfeb21301709030d1c441a127d",
+      "git_blob_sha1": "a944b80d6f3c5afa12968061233e848d5583e4d7",
+      "git_blob_matches_tree": true,
+      "raw_url": "https://gitlab.palm-model.org/api/v4/projects/releases%2Fpalm_model_system/repository/files/packages%2Fchemistry%2Fkpp4palm%2Fmechanisms%2Fdef_smog%2FUserRateLaws.f90/raw?ref=cf4162a9527a467028afd9c8d828b9459cc410a9"
+    },
+    {
+      "path": "def_smog/chem_gasphase_mod.f90",
+      "repository_path": "packages/chemistry/kpp4palm/mechanisms/def_smog/chem_gasphase_mod.f90",
+      "bytes": 92794,
+      "sha256": "93a423c8f68d9f67d2271e9422bbc823262abe21426acb9c21846ba3b113a099",
+      "git_blob_sha1": "ad35aa03c0af5503558e259722ae7effd34c3e21",
+      "git_blob_matches_tree": true,
+      "raw_url": "https://gitlab.palm-model.org/api/v4/projects/releases%2Fpalm_model_system/repository/files/packages%2Fchemistry%2Fkpp4palm%2Fmechanisms%2Fdef_smog%2Fchem_gasphase_mod.f90/raw?ref=cf4162a9527a467028afd9c8d828b9459cc410a9"
+    },
+    {
+      "path": "def_smog/chem_gasphase_mod.kpp",
+      "repository_path": "packages/chemistry/kpp4palm/mechanisms/def_smog/chem_gasphase_mod.kpp",
+      "bytes": 1499,
+      "sha256": "e240caa59c18e89c28064b3c4bc38b77e3b6d886367f58073cb0b58458f8e456",
+      "git_blob_sha1": "69c7d945d33ba9a52b1ea1d0d9d10a37c637dfb8",
+      "git_blob_matches_tree": true,
+      "raw_url": "https://gitlab.palm-model.org/api/v4/projects/releases%2Fpalm_model_system/repository/files/packages%2Fchemistry%2Fkpp4palm%2Fmechanisms%2Fdef_smog%2Fchem_gasphase_mod.kpp/raw?ref=cf4162a9527a467028afd9c8d828b9459cc410a9"
+    },
+    {
+      "path": "def_smog/smog.eqn",
+      "repository_path": "packages/chemistry/kpp4palm/mechanisms/def_smog/smog.eqn",
+      "bytes": 1078,
+      "sha256": "ad1c54c6ed68285c2cb4f6f1eadfc52589072eff13333f7e6e173fbf64396395",
+      "git_blob_sha1": "1983ab2d51751194c0cc7df1aac629d1ca24b230",
+      "git_blob_matches_tree": true,
+      "raw_url": "https://gitlab.palm-model.org/api/v4/projects/releases%2Fpalm_model_system/repository/files/packages%2Fchemistry%2Fkpp4palm%2Fmechanisms%2Fdef_smog%2Fsmog.eqn/raw?ref=cf4162a9527a467028afd9c8d828b9459cc410a9"
+    },
+    {
+      "path": "def_smog/smog.spc",
+      "repository_path": "packages/chemistry/kpp4palm/mechanisms/def_smog/smog.spc",
+      "bytes": 1484,
+      "sha256": "721441184dde06cdebb868aff4526852105298c5b0eff8f99676d598b2cfd53b",
+      "git_blob_sha1": "d7bb52f8aef6dd3a1d18a763dd86c9a240349be6",
+      "git_blob_matches_tree": true,
+      "raw_url": "https://gitlab.palm-model.org/api/v4/projects/releases%2Fpalm_model_system/repository/files/packages%2Fchemistry%2Fkpp4palm%2Fmechanisms%2Fdef_smog%2Fsmog.spc/raw?ref=cf4162a9527a467028afd9c8d828b9459cc410a9"
+    }
+  ],
+  "reference_files": [
+    {
+      "file_path": "packages/palm/model/src/chem_photolysis_mod.f90",
+      "size": 13331,
+      "blob_id": "c692e35130fe9604968631ce8304e8bbe69720cb",
+      "content_sha256": "152b527f3817ef9779f083ba71c46ee92531753d3089ebbbc49508a8931cb92d",
+      "commit_id": "cf4162a9527a467028afd9c8d828b9459cc410a9",
+      "path": "reference/chem_photolysis_mod.f90",
+      "source_url": "https://gitlab.palm-model.org/api/v4/projects/releases%2Fpalm_model_system/repository/files/packages%2Fpalm%2Fmodel%2Fsrc%2Fchem_photolysis_mod.f90?ref=cf4162a9527a467028afd9c8d828b9459cc410a9"
+    }
+  ],
+  "verification_scope": "All 60 mechanism files and the unmodified photolysis template verified against official commit Git blob IDs; no new PALM solver run."
+}

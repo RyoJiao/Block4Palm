@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'"
+    />
+    <title>Block4Palm三维城市环境建模软件</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main id="app"></main>
+    <div
+      id="launch-intro"
+      class="intro-overlay hidden"
+      role="dialog"
+      aria-label="Block4Palm"
+      aria-modal="true"
+    ></div>
+    <dialog id="dialog"></dialog>
+    <div id="toast" class="toast hidden" role="status"></div>
+    <script src="bundle.js"></script>
+  </body>
+</html>

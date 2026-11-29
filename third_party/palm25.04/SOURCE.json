@@ -1,0 +1,91 @@
+{
+  "repository": "https://gitlab.palm-model.org/releases/palm_model_system",
+  "tag": "v25.04",
+  "commit": "cf4162a9527a467028afd9c8d828b9459cc410a9",
+  "mechanism": "phstatp",
+  "files": [
+    {
+      "file": "LICENSE-GPL-2.0.txt",
+      "bytes": 17337,
+      "sha256": "aaf135472f81c5b4a0dca9367e5bb5e9750032b5bebe5442b36e4c0a47430df3",
+      "upstream_path": null,
+      "source_url": "https://raw.githubusercontent.com/spdx/license-list-data/main/text/GPL-2.0-or-later.txt",
+      "license": "GNU General Public License version 2, complete license text",
+      "modified": false
+    },
+    {
+      "file": "LICENSE-GPL-3.0.txt",
+      "bytes": 35082,
+      "sha256": "d65fb9e1be98b1c6799c8d4c3dd702828a0b8e895473c1e5e0f92b206acb50f0",
+      "upstream_path": "LICENSE",
+      "source_url": "https://gitlab.palm-model.org/releases/palm_model_system/-/blob/v25.04/LICENSE",
+      "license": "GNU General Public License version 3, complete license text",
+      "modified": false
+    },
+    {
+      "file": "phstatp/chem_gasphase_mod.f90",
+      "bytes": 81830,
+      "sha256": "1be31fff73b1a7bef35e026542e9b2ed7608fcd0890c85bc7f7b0439fa4ce7b7",
+      "upstream_path": "packages/chemistry/kpp4palm/mechanisms/def_phstatp/chem_gasphase_mod.f90",
+      "source_url": "https://gitlab.palm-model.org/releases/palm_model_system/-/blob/v25.04/packages/chemistry/kpp4palm/mechanisms/def_phstatp/chem_gasphase_mod.f90",
+      "license": "GPL-3.0-or-later (PALM portions); embedded KPP GPL-2.0-or-later notices retained",
+      "modified": false
+    },
+    {
+      "file": "phstatp/chem_gasphase_mod.kpp",
+      "bytes": 1340,
+      "sha256": "c2cf1d3a6388148461d4b1328ad5c7a3816baf7498d836bdf5ab89df72968b14",
+      "upstream_path": "packages/chemistry/kpp4palm/mechanisms/def_phstatp/chem_gasphase_mod.kpp",
+      "source_url": "https://gitlab.palm-model.org/releases/palm_model_system/-/blob/v25.04/packages/chemistry/kpp4palm/mechanisms/def_phstatp/chem_gasphase_mod.kpp",
+      "license": "PALM repository GPLv3; no file-specific licensing notice",
+      "modified": false
+    },
+    {
+      "file": "phstatp/phstatp.eqn",
+      "bytes": 318,
+      "sha256": "1c4033ec5a7ff57f6c6cf6e29527ca165dfafff1668b43e90c1d02f9c7a4246e",
+      "upstream_path": "packages/chemistry/kpp4palm/mechanisms/def_phstatp/phstatp.eqn",
+      "source_url": "https://gitlab.palm-model.org/releases/palm_model_system/-/blob/v25.04/packages/chemistry/kpp4palm/mechanisms/def_phstatp/phstatp.eqn",
+      "license": "PALM repository GPLv3; no file-specific licensing notice",
+      "modified": false
+    },
+    {
+      "file": "phstatp/phstatp.spc",
+      "bytes": 551,
+      "sha256": "7afac04d7ee732e518b71a0432b8ae46e357fb33e70b1e8d5dd4e486d20498ad",
+      "upstream_path": "packages/chemistry/kpp4palm/mechanisms/def_phstatp/phstatp.spc",
+      "source_url": "https://gitlab.palm-model.org/releases/palm_model_system/-/blob/v25.04/packages/chemistry/kpp4palm/mechanisms/def_phstatp/phstatp.spc",
+      "license": "PALM repository GPLv3; no file-specific licensing notice",
+      "modified": false
+    },
+    {
+      "file": "phstatp/UserRateLaws.f90",
+      "bytes": 1390,
+      "sha256": "b0b7a07e1ae5910157a55d328ac3a3ef797dd8cfeb21301709030d1c441a127d",
+      "upstream_path": "packages/chemistry/kpp4palm/mechanisms/def_phstatp/UserRateLaws.f90",
+      "source_url": "https://gitlab.palm-model.org/releases/palm_model_system/-/blob/v25.04/packages/chemistry/kpp4palm/mechanisms/def_phstatp/UserRateLaws.f90",
+      "license": "PALM repository GPLv3; no file-specific licensing notice",
+      "modified": false
+    }
+  ],
+  "verification": {
+    "downloaded_sources_match_original_recorded_sha256": true,
+    "generated_fortran_matches_previously_validated_source_snapshot": true,
+    "upstream_server_hash_independently_verified": false,
+    "scope": "Verbatim selected third-party source files, not a complete KPP or PALM installation."
+  },
+  "support_files": [
+    {
+      "file": "LICENSE.txt",
+      "bytes": 52770,
+      "sha256": "bc02068d86bf5b04859b5dc1b725ffabcb54d02ae841d18e0bdc58f3545605f2",
+      "generated_for_attribution": true
+    },
+    {
+      "file": "PROVENANCE.md",
+      "bytes": 4684,
+      "sha256": "0db7ff6477b84817c093b274ee4132139c1c00cfa4518433810b18666aaf0615",
+      "generated_for_attribution": true
+    }
+  ]
+}

@@ -1,0 +1,1078 @@
+{
+  "commit": "cf4162a9527a467028afd9c8d828b9459cc410a9",
+  "source_manifest": "SOURCE_MANIFEST.json",
+  "mechanisms": [
+    {
+      "id": "cbm4",
+      "directory": "def_cbm4",
+      "generated_fortran": true,
+      "nspec": 33,
+      "nvar": 32,
+      "nreact_including_identity_reactions": 81,
+      "nphot_declared": 9,
+      "species": [
+        {
+          "name": "O1D_CB4",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "H2O2",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "PAN",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "CRO",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "TOL",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "N2O5",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "XYL",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "XO2N",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "HONO",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "PNA",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "TO2",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "HNO3",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "ROR",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "CRES",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "MGLY",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "CO",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "ETH",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "XO2",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "OPEN",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "PAR",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "HCHO",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "ISOP",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "OLE",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "ALD2",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "O3",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "NO2",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "HO",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "HO2",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "O",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "NO3",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "NO",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "C2O3",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "H2O",
+          "prognostic": false,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": null
+        }
+      ],
+      "photolysis_names": [
+        "J_NO2",
+        "J_O33P",
+        "J_O31D",
+        "J_NO3O",
+        "J_NO3O2",
+        "J_HONO",
+        "J_H2O2",
+        "J_HCHO_B",
+        "J_HCHO_A"
+      ],
+      "constant_photolysis_missing": [
+        "J_NO3O",
+        "J_NO3O2",
+        "J_HONO",
+        "J_H2O2",
+        "J_HCHO_B",
+        "J_HCHO_A"
+      ],
+      "simple_photolysis_missing": [
+        "J_NO3O",
+        "J_NO3O2"
+      ],
+      "source_files": [
+        "cbm4.eqn",
+        "cbm4.spc",
+        "chem_gasphase_mod.f90",
+        "chem_gasphase_mod.kpp",
+        "UserRateLaws.f90"
+      ],
+      "identity_reactions": 0,
+      "nonidentity_reactions": 81,
+      "salsa_precursors": false,
+      "pollen_species": false,
+      "fixed_initialization_code": [
+        "  fix(indf_h2o) = qvap "
+      ],
+      "available": true,
+      "unavailable_reason": null,
+      "input_unit_classification": "See per-species concentration and emission units"
+    },
+    {
+      "id": "empol1.0",
+      "directory": "def_empol1.0",
+      "generated_fortran": true,
+      "nspec": 4,
+      "nvar": 4,
+      "nreact_including_identity_reactions": 4,
+      "nphot_declared": 1,
+      "species": [
+        {
+          "name": "POL_BETU",
+          "prognostic": true,
+          "initial_concentration_unit": "nConc m-3",
+          "generic_volume_emission_unit": "nConc m-3 s-1"
+        },
+        {
+          "name": "POL_AMBR",
+          "prognostic": true,
+          "initial_concentration_unit": "nConc m-3",
+          "generic_volume_emission_unit": "nConc m-3 s-1"
+        },
+        {
+          "name": "POL_POAC",
+          "prognostic": true,
+          "initial_concentration_unit": "nConc m-3",
+          "generic_volume_emission_unit": "nConc m-3 s-1"
+        },
+        {
+          "name": "POL_ALNU",
+          "prognostic": true,
+          "initial_concentration_unit": "nConc m-3",
+          "generic_volume_emission_unit": "nConc m-3 s-1"
+        }
+      ],
+      "photolysis_names": [
+        "J_NO2"
+      ],
+      "constant_photolysis_missing": [],
+      "simple_photolysis_missing": [],
+      "source_files": [
+        "chem_gasphase_mod.f90",
+        "chem_gasphase_mod.kpp",
+        "empol1.0.eqn",
+        "empol1.0.spc",
+        "UserRateLaws.f90"
+      ],
+      "identity_reactions": 4,
+      "nonidentity_reactions": 0,
+      "salsa_precursors": false,
+      "pollen_species": true,
+      "fixed_initialization_code": [],
+      "available": false,
+      "unavailable_reason": "PALM pollen module/configuration not integrated",
+      "input_unit_classification": "Pollen uses number concentration, not gas ppb or particle mass"
+    },
+    {
+      "id": "passive",
+      "directory": "def_passive",
+      "generated_fortran": true,
+      "nspec": 2,
+      "nvar": 2,
+      "nreact_including_identity_reactions": 2,
+      "nphot_declared": 1,
+      "species": [
+        {
+          "name": "PM10",
+          "prognostic": true,
+          "initial_concentration_unit": "kg m-3",
+          "generic_volume_emission_unit": "kg m-3 s-1"
+        },
+        {
+          "name": "PM25",
+          "prognostic": true,
+          "initial_concentration_unit": "kg m-3",
+          "generic_volume_emission_unit": "kg m-3 s-1"
+        }
+      ],
+      "photolysis_names": [
+        "J_NO2"
+      ],
+      "constant_photolysis_missing": [],
+      "simple_photolysis_missing": [],
+      "source_files": [
+        "chem_gasphase_mod.f90",
+        "chem_gasphase_mod.kpp",
+        "passive.eqn",
+        "passive.spc",
+        "UserRateLaws.f90"
+      ],
+      "identity_reactions": 2,
+      "nonidentity_reactions": 0,
+      "salsa_precursors": false,
+      "pollen_species": false,
+      "fixed_initialization_code": [],
+      "available": true,
+      "unavailable_reason": null,
+      "input_unit_classification": "See per-species concentration and emission units"
+    },
+    {
+      "id": "passive1",
+      "directory": "def_passive1",
+      "generated_fortran": true,
+      "nspec": 1,
+      "nvar": 1,
+      "nreact_including_identity_reactions": 1,
+      "nphot_declared": 1,
+      "species": [
+        {
+          "name": "PM10",
+          "prognostic": true,
+          "initial_concentration_unit": "kg m-3",
+          "generic_volume_emission_unit": "kg m-3 s-1"
+        }
+      ],
+      "photolysis_names": [
+        "J_NO2"
+      ],
+      "constant_photolysis_missing": [],
+      "simple_photolysis_missing": [],
+      "source_files": [
+        "chem_gasphase_mod.f90",
+        "chem_gasphase_mod.kpp",
+        "passive1.eqn",
+        "passive1.spc",
+        "UserRateLaws.f90"
+      ],
+      "identity_reactions": 1,
+      "nonidentity_reactions": 0,
+      "salsa_precursors": false,
+      "pollen_species": false,
+      "fixed_initialization_code": [],
+      "available": true,
+      "unavailable_reason": null,
+      "input_unit_classification": "See per-species concentration and emission units"
+    },
+    {
+      "id": "phstat",
+      "directory": "def_phstat",
+      "generated_fortran": true,
+      "nspec": 3,
+      "nvar": 3,
+      "nreact_including_identity_reactions": 2,
+      "nphot_declared": 1,
+      "species": [
+        {
+          "name": "O3",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "NO",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "NO2",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        }
+      ],
+      "photolysis_names": [
+        "J_NO2"
+      ],
+      "constant_photolysis_missing": [],
+      "simple_photolysis_missing": [],
+      "source_files": [
+        "chem_gasphase_mod.f90",
+        "chem_gasphase_mod.kpp",
+        "phstat.eqn",
+        "phstat.spc",
+        "UserRateLaws.f90"
+      ],
+      "identity_reactions": 0,
+      "nonidentity_reactions": 2,
+      "salsa_precursors": false,
+      "pollen_species": false,
+      "fixed_initialization_code": [],
+      "available": true,
+      "unavailable_reason": null,
+      "input_unit_classification": "See per-species concentration and emission units"
+    },
+    {
+      "id": "phstatp",
+      "directory": "def_phstatp",
+      "generated_fortran": true,
+      "nspec": 4,
+      "nvar": 4,
+      "nreact_including_identity_reactions": 3,
+      "nphot_declared": 1,
+      "species": [
+        {
+          "name": "PM10",
+          "prognostic": true,
+          "initial_concentration_unit": "kg m-3",
+          "generic_volume_emission_unit": "kg m-3 s-1"
+        },
+        {
+          "name": "NO",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "NO2",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "O3",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        }
+      ],
+      "photolysis_names": [
+        "J_NO2"
+      ],
+      "constant_photolysis_missing": [],
+      "simple_photolysis_missing": [],
+      "source_files": [
+        "chem_gasphase_mod.f90",
+        "chem_gasphase_mod.kpp",
+        "phstatp.eqn",
+        "phstatp.spc",
+        "UserRateLaws.f90"
+      ],
+      "identity_reactions": 1,
+      "nonidentity_reactions": 2,
+      "salsa_precursors": false,
+      "pollen_species": false,
+      "fixed_initialization_code": [],
+      "available": true,
+      "unavailable_reason": null,
+      "input_unit_classification": "See per-species concentration and emission units"
+    },
+    {
+      "id": "salsa+phstat",
+      "directory": "def_salsa+phstat",
+      "generated_fortran": true,
+      "nspec": 8,
+      "nvar": 8,
+      "nreact_including_identity_reactions": 7,
+      "nphot_declared": 1,
+      "species": [
+        {
+          "name": "HNO3",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "H2SO4",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "NH3",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "OCNV",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "OCSV",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "NO2",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "O3",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "NO",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        }
+      ],
+      "photolysis_names": [
+        "J_NO2"
+      ],
+      "constant_photolysis_missing": [],
+      "simple_photolysis_missing": [],
+      "source_files": [
+        "chem_gasphase_mod.f90",
+        "chem_gasphase_mod.kpp",
+        "salsa+phstat.eqn",
+        "salsa+phstat.spc",
+        "UserRateLaws.f90"
+      ],
+      "identity_reactions": 5,
+      "nonidentity_reactions": 2,
+      "salsa_precursors": true,
+      "pollen_species": false,
+      "fixed_initialization_code": [],
+      "available": false,
+      "unavailable_reason": "PALM SALSA aerosol module/configuration not integrated",
+      "input_unit_classification": "See per-species concentration and emission units"
+    },
+    {
+      "id": "salsa+simple",
+      "directory": "def_salsa+simple",
+      "generated_fortran": true,
+      "nspec": 14,
+      "nvar": 13,
+      "nreact_including_identity_reactions": 11,
+      "nphot_declared": 2,
+      "species": [
+        {
+          "name": "H2SO4",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "NH3",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "OCNV",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "OCSV",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "HNO3",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "RCHO",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "RH",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "O3",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "OH",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "NO2",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "NO",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "HO2",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "RO2",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "H2O",
+          "prognostic": false,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": null
+        }
+      ],
+      "photolysis_names": [
+        "J_NO2",
+        "J_O31D"
+      ],
+      "constant_photolysis_missing": [],
+      "simple_photolysis_missing": [],
+      "source_files": [
+        "chem_gasphase_mod.f90",
+        "chem_gasphase_mod.kpp",
+        "salsa+simple.eqn",
+        "salsa+simple.spc",
+        "UserRateLaws.f90"
+      ],
+      "identity_reactions": 4,
+      "nonidentity_reactions": 7,
+      "salsa_precursors": true,
+      "pollen_species": false,
+      "fixed_initialization_code": [
+        "  fix(indf_h2o) = qvap"
+      ],
+      "available": false,
+      "unavailable_reason": "PALM SALSA aerosol module/configuration not integrated",
+      "input_unit_classification": "See per-species concentration and emission units"
+    },
+    {
+      "id": "salsagas",
+      "directory": "def_salsagas",
+      "generated_fortran": true,
+      "nspec": 5,
+      "nvar": 5,
+      "nreact_including_identity_reactions": 5,
+      "nphot_declared": 1,
+      "species": [
+        {
+          "name": "HNO3",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "H2SO4",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "NH3",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "OCNV",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "OCSV",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        }
+      ],
+      "photolysis_names": [
+        "J_NO2"
+      ],
+      "constant_photolysis_missing": [],
+      "simple_photolysis_missing": [],
+      "source_files": [
+        "chem_gasphase_mod.f90",
+        "chem_gasphase_mod.kpp",
+        "salsagas.eqn",
+        "salsagas.spc",
+        "UserRateLaws.f90"
+      ],
+      "identity_reactions": 5,
+      "nonidentity_reactions": 0,
+      "salsa_precursors": true,
+      "pollen_species": false,
+      "fixed_initialization_code": [],
+      "available": false,
+      "unavailable_reason": "PALM SALSA aerosol module/configuration not integrated",
+      "input_unit_classification": "See per-species concentration and emission units"
+    },
+    {
+      "id": "simple",
+      "directory": "def_simple",
+      "generated_fortran": true,
+      "nspec": 10,
+      "nvar": 9,
+      "nreact_including_identity_reactions": 7,
+      "nphot_declared": 2,
+      "species": [
+        {
+          "name": "HNO3",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "RCHO",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "RH",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "HO2",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "RO2",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "OH",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "NO2",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "O3",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "NO",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "H2O",
+          "prognostic": false,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": null
+        }
+      ],
+      "photolysis_names": [
+        "J_NO2",
+        "J_O31D"
+      ],
+      "constant_photolysis_missing": [],
+      "simple_photolysis_missing": [],
+      "source_files": [
+        "chem_gasphase_mod.f90",
+        "chem_gasphase_mod.kpp",
+        "simple.eqn",
+        "simple.spc",
+        "UserRateLaws.f90"
+      ],
+      "identity_reactions": 0,
+      "nonidentity_reactions": 7,
+      "salsa_precursors": false,
+      "pollen_species": false,
+      "fixed_initialization_code": [
+        "  fix(indf_h2o) = qvap"
+      ],
+      "available": true,
+      "unavailable_reason": null,
+      "input_unit_classification": "See per-species concentration and emission units"
+    },
+    {
+      "id": "simplep",
+      "directory": "def_simplep",
+      "generated_fortran": true,
+      "nspec": 11,
+      "nvar": 10,
+      "nreact_including_identity_reactions": 8,
+      "nphot_declared": 2,
+      "species": [
+        {
+          "name": "PM10",
+          "prognostic": true,
+          "initial_concentration_unit": "kg m-3",
+          "generic_volume_emission_unit": "kg m-3 s-1"
+        },
+        {
+          "name": "HNO3",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "RCHO",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "RH",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "HO2",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "O3",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "OH",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "RO2",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "NO",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "NO2",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "H2O",
+          "prognostic": false,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": null
+        }
+      ],
+      "photolysis_names": [
+        "J_NO2",
+        "J_O31D"
+      ],
+      "constant_photolysis_missing": [],
+      "simple_photolysis_missing": [],
+      "source_files": [
+        "chem_gasphase_mod.f90",
+        "chem_gasphase_mod.kpp",
+        "simplep.eqn",
+        "simplep.spc",
+        "UserRateLaws.f90"
+      ],
+      "identity_reactions": 1,
+      "nonidentity_reactions": 7,
+      "salsa_precursors": false,
+      "pollen_species": false,
+      "fixed_initialization_code": [
+        "  fix(indf_h2o) = qvap"
+      ],
+      "available": true,
+      "unavailable_reason": null,
+      "input_unit_classification": "See per-species concentration and emission units"
+    },
+    {
+      "id": "smog",
+      "directory": "def_smog",
+      "generated_fortran": true,
+      "nspec": 16,
+      "nvar": 13,
+      "nreact_including_identity_reactions": 12,
+      "nphot_declared": 2,
+      "species": [
+        {
+          "name": "HNO3",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "CO",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "O",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "RH",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "RCOO2NO2",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "O3",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "HO2",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "RCOO2",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "RCHO",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "RO2",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "OH",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "NO",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "NO2",
+          "prognostic": true,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": "mol m-3 s-1"
+        },
+        {
+          "name": "H2O",
+          "prognostic": false,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": null
+        },
+        {
+          "name": "O2",
+          "prognostic": false,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": null
+        },
+        {
+          "name": "CO2",
+          "prognostic": false,
+          "initial_concentration_unit": "ppm",
+          "generic_volume_emission_unit": null
+        }
+      ],
+      "photolysis_names": [
+        "J_NO2",
+        "J_RCHO"
+      ],
+      "constant_photolysis_missing": [],
+      "simple_photolysis_missing": [],
+      "source_files": [
+        "chem_gasphase_mod.f90",
+        "chem_gasphase_mod.kpp",
+        "smog.eqn",
+        "smog.spc",
+        "UserRateLaws.f90"
+      ],
+      "identity_reactions": 0,
+      "nonidentity_reactions": 12,
+      "salsa_precursors": false,
+      "pollen_species": false,
+      "fixed_initialization_code": [
+        "  fix(indf_h2o) = qvap",
+        "  fix(indf_o2)  = 0.2e+6_dp *  fakt",
+        "  fix(indf_co2) = 400.0_dp *  fakt"
+      ],
+      "available": true,
+      "unavailable_reason": null,
+      "input_unit_classification": "See per-species concentration and emission units"
+    }
+  ]
+}

@@ -1,0 +1,2851 @@
+{
+  "version": 6,
+  "name": "Terraced urban boulevard",
+  "caseName": "showcase_terraces",
+  "domain": {
+    "lx": 120,
+    "ly": 96,
+    "dx": 1,
+    "dy": 1,
+    "dz": 1,
+    "nz": 96,
+    "origin_lat": 52.50965,
+    "origin_lon": 13.3139,
+    "origin_x": 3455249,
+    "origin_y": 5424815,
+    "origin_z": 0,
+    "rotation_angle": 0,
+    "origin_time": "2019-03-06 10:00:00 +00"
+  },
+  "species": "CO",
+  "run": {
+    "end_time": 4800,
+    "dt_data_output": 6,
+    "dt_run_control": 6,
+    "dt_dots": 6,
+    "roughness_length": 0.1,
+    "omega": 0,
+    "neutral": false,
+    "psolver": "multigrid",
+    "mg_cycles": 2,
+    "bc_lr": "dirichlet/radiation",
+    "bc_ns": "cyclic",
+    "bc_uv_t": "neumann",
+    "bc_uv_b": "dirichlet",
+    "inflow": true,
+    "recycling_width": 119,
+    "inflow_damping_height": 70,
+    "canopy_drag_coeff": 0.15,
+    "cthf": 0.005,
+    "surface_mode": "energy",
+    "surface_heatflux": 0,
+    "wall_heatflux_0": 0,
+    "wall_heatflux_1": 0,
+    "wall_heatflux_2": 0,
+    "wall_heatflux_3": 0,
+    "wall_heatflux_4": 0,
+    "wall_heatflux_5": 0,
+    "pt_surface": 300,
+    "q_surface": 0.008,
+    "soil_temperature": 300,
+    "soil_moisture": 0.2
+  },
+  "objects": [
+    {
+      "id": 1,
+      "type": "building",
+      "name": "Stepped urban block",
+      "x": 8,
+      "y": 56,
+      "w": 23,
+      "d": 15,
+      "h": 12,
+      "base": 0,
+      "lad": 0.8,
+      "group": 1,
+      "building_type": 1,
+      "z0_wall": 0.01,
+      "z0_roof": 0.01,
+      "z0h_wall": 0.001,
+      "z0h_roof": 0.001,
+      "emissivity_wall": 0.9,
+      "emissivity_roof": 0.9,
+      "envelope": {
+        "window_fraction_wall": 0.22,
+        "window_fraction_roof": 0,
+        "window_transmissivity_wall": 0.6,
+        "window_transmissivity_roof": 0.6,
+        "window_emissivity": 0.9,
+        "wall_thickness": [
+          0.05,
+          0.1,
+          0.1,
+          0.05
+        ],
+        "roof_thickness": [
+          0.05,
+          0.1,
+          0.1,
+          0.05
+        ],
+        "wall_conductivity": [
+          1.4,
+          1.4,
+          1.4,
+          1.4
+        ],
+        "roof_conductivity": [
+          1.4,
+          1.4,
+          1.4,
+          1.4
+        ],
+        "wall_heat_capacity": [
+          2000000,
+          2000000,
+          2000000,
+          2000000
+        ],
+        "roof_heat_capacity": [
+          2000000,
+          2000000,
+          2000000,
+          2000000
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "type": "building",
+      "name": "Stepped urban block upper level",
+      "x": 12,
+      "y": 59,
+      "w": 15,
+      "d": 10,
+      "h": 22,
+      "base": 12,
+      "lad": 0.8,
+      "group": 1,
+      "building_type": 1,
+      "z0_wall": 0.01,
+      "z0_roof": 0.01,
+      "z0h_wall": 0.001,
+      "z0h_roof": 0.001,
+      "emissivity_wall": 0.9,
+      "emissivity_roof": 0.9,
+      "envelope": {
+        "window_fraction_wall": 0.22,
+        "window_fraction_roof": 0,
+        "window_transmissivity_wall": 0.6,
+        "window_transmissivity_roof": 0.6,
+        "window_emissivity": 0.9,
+        "wall_thickness": [
+          0.05,
+          0.1,
+          0.1,
+          0.05
+        ],
+        "roof_thickness": [
+          0.05,
+          0.1,
+          0.1,
+          0.05
+        ],
+        "wall_conductivity": [
+          1.4,
+          1.4,
+          1.4,
+          1.4
+        ],
+        "roof_conductivity": [
+          1.4,
+          1.4,
+          1.4,
+          1.4
+        ],
+        "wall_heat_capacity": [
+          2000000,
+          2000000,
+          2000000,
+          2000000
+        ],
+        "roof_heat_capacity": [
+          2000000,
+          2000000,
+          2000000,
+          2000000
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "type": "building",
+      "name": "Stepped urban block",
+      "x": 41,
+      "y": 57,
+      "w": 19,
+      "d": 17,
+      "h": 18,
+      "base": 0,
+      "lad": 0.8,
+      "group": 3,
+      "building_type": 2,
+      "z0_wall": 0.01,
+      "z0_roof": 0.01,
+      "z0h_wall": 0.001,
+      "z0h_roof": 0.001,
+      "emissivity_wall": 0.9,
+      "emissivity_roof": 0.9,
+      "envelope": {
+        "window_fraction_wall": 0.48,
+        "window_fraction_roof": 0,
+        "window_transmissivity_wall": 0.6,
+        "window_transmissivity_roof": 0.6,
+        "window_emissivity": 0.9,
+        "wall_thickness": [
+          0.05,
+          0.1,
+          0.1,
+          0.05
+        ],
+        "roof_thickness": [
+          0.05,
+          0.1,
+          0.1,
+          0.05
+        ],
+        "wall_conductivity": [
+          1.4,
+          0.04,
+          1.4,
+          1.4
+        ],
+        "roof_conductivity": [
+          1.4,
+          1.4,
+          1.4,
+          1.4
+        ],
+        "wall_heat_capacity": [
+          2000000,
+          2000000,
+          2000000,
+          2000000
+        ],
+        "roof_heat_capacity": [
+          2000000,
+          2000000,
+          2000000,
+          2000000
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "type": "building",
+      "name": "Stepped urban block upper level",
+      "x": 45,
+      "y": 60,
+      "w": 11,
+      "d": 12,
+      "h": 28,
+      "base": 18,
+      "lad": 0.8,
+      "group": 3,
+      "building_type": 2,
+      "z0_wall": 0.01,
+      "z0_roof": 0.01,
+      "z0h_wall": 0.001,
+      "z0h_roof": 0.001,
+      "emissivity_wall": 0.9,
+      "emissivity_roof": 0.9,
+      "envelope": {
+        "window_fraction_wall": 0.48,
+        "window_fraction_roof": 0,
+        "window_transmissivity_wall": 0.6,
+        "window_transmissivity_roof": 0.6,
+        "window_emissivity": 0.9,
+        "wall_thickness": [
+          0.05,
+          0.1,
+          0.1,
+          0.05
+        ],
+        "roof_thickness": [
+          0.05,
+          0.1,
+          0.1,
+          0.05
+        ],
+        "wall_conductivity": [
+          1.4,
+          0.04,
+          1.4,
+          1.4
+        ],
+        "roof_conductivity": [
+          1.4,
+          1.4,
+          1.4,
+          1.4
+        ],
+        "wall_heat_capacity": [
+          2000000,
+          2000000,
+          2000000,
+          2000000
+        ],
+        "roof_heat_capacity": [
+          2000000,
+          2000000,
+          2000000,
+          2000000
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "type": "building",
+      "name": "Stepped urban block",
+      "x": 82,
+      "y": 57,
+      "w": 22,
+      "d": 16,
+      "h": 15,
+      "base": 0,
+      "lad": 0.8,
+      "group": 5,
+      "building_type": 3,
+      "z0_wall": 0.01,
+      "z0_roof": 0.01,
+      "z0h_wall": 0.001,
+      "z0h_roof": 0.001,
+      "emissivity_wall": 0.9,
+      "emissivity_roof": 0.9,
+      "envelope": {
+        "window_fraction_wall": 0.12,
+        "window_fraction_roof": 0,
+        "window_transmissivity_wall": 0.6,
+        "window_transmissivity_roof": 0.6,
+        "window_emissivity": 0.9,
+        "wall_thickness": [
+          0.05,
+          0.1,
+          0.1,
+          0.05
+        ],
+        "roof_thickness": [
+          0.05,
+          0.1,
+          0.1,
+          0.05
+        ],
+        "wall_conductivity": [
+          1.4,
+          1.4,
+          1.4,
+          1.4
+        ],
+        "roof_conductivity": [
+          1.4,
+          1.4,
+          1.4,
+          1.4
+        ],
+        "wall_heat_capacity": [
+          2000000,
+          2000000,
+          2000000,
+          2000000
+        ],
+        "roof_heat_capacity": [
+          2000000,
+          2000000,
+          2000000,
+          2000000
+        ]
+      }
+    },
+    {
+      "id": 6,
+      "type": "building",
+      "name": "Stepped urban block upper level",
+      "x": 86,
+      "y": 60,
+      "w": 14,
+      "d": 11,
+      "h": 25,
+      "base": 15,
+      "lad": 0.8,
+      "group": 5,
+      "building_type": 3,
+      "z0_wall": 0.01,
+      "z0_roof": 0.01,
+      "z0h_wall": 0.001,
+      "z0h_roof": 0.001,
+      "emissivity_wall": 0.9,
+      "emissivity_roof": 0.9,
+      "envelope": {
+        "window_fraction_wall": 0.12,
+        "window_fraction_roof": 0,
+        "window_transmissivity_wall": 0.6,
+        "window_transmissivity_roof": 0.6,
+        "window_emissivity": 0.9,
+        "wall_thickness": [
+          0.05,
+          0.1,
+          0.1,
+          0.05
+        ],
+        "roof_thickness": [
+          0.05,
+          0.1,
+          0.1,
+          0.05
+        ],
+        "wall_conductivity": [
+          1.4,
+          1.4,
+          1.4,
+          1.4
+        ],
+        "roof_conductivity": [
+          1.4,
+          1.4,
+          1.4,
+          1.4
+        ],
+        "wall_heat_capacity": [
+          2000000,
+          2000000,
+          2000000,
+          2000000
+        ],
+        "roof_heat_capacity": [
+          2000000,
+          2000000,
+          2000000,
+          2000000
+        ]
+      }
+    },
+    {
+      "id": 7,
+      "type": "building",
+      "name": "Stepped urban block",
+      "x": 8,
+      "y": 80,
+      "w": 18,
+      "d": 12,
+      "h": 19,
+      "base": 0,
+      "lad": 0.8,
+      "group": 7,
+      "building_type": 3,
+      "z0_wall": 0.01,
+      "z0_roof": 0.01,
+      "z0h_wall": 0.001,
+      "z0h_roof": 0.001,
+      "emissivity_wall": 0.9,
+      "emissivity_roof": 0.9,
+      "envelope": {
+        "window_fraction_wall": 0.12,
+        "window_fraction_roof": 0,
+        "window_transmissivity_wall": 0.6,
+        "window_transmissivity_roof": 0.6,
+        "window_emissivity": 0.9,
+        "wall_thickness": [
+          0.05,
+          0.1,
+          0.1,
+          0.05
+        ],
+        "roof_thickness": [
+          0.05,
+          0.1,
+          0.1,
+          0.05
+        ],
+        "wall_conductivity": [
+          1.4,
+          1.4,
+          1.4,
+          1.4
+        ],
+        "roof_conductivity": [
+          1.4,
+          1.4,
+          1.4,
+          1.4
+        ],
+        "wall_heat_capacity": [
+          2000000,
+          2000000,
+          2000000,
+          2000000
+        ],
+        "roof_heat_capacity": [
+          2000000,
+          2000000,
+          2000000,
+          2000000
+        ]
+      }
+    },
+    {
+      "id": 8,
+      "type": "building",
+      "name": "Stepped urban block upper level",
+      "x": 12,
+      "y": 83,
+      "w": 10,
+      "d": 7,
+      "h": 29,
+      "base": 19,
+      "lad": 0.8,
+      "group": 7,
+      "building_type": 3,
+      "z0_wall": 0.01,
+      "z0_roof": 0.01,
+      "z0h_wall": 0.001,
+      "z0h_roof": 0.001,
+      "emissivity_wall": 0.9,
+      "emissivity_roof": 0.9,
+      "envelope": {
+        "window_fraction_wall": 0.12,
+        "window_fraction_roof": 0,
+        "window_transmissivity_wall": 0.6,
+        "window_transmissivity_roof": 0.6,
+        "window_emissivity": 0.9,
+        "wall_thickness": [
+          0.05,
+          0.1,
+          0.1,
+          0.05
+        ],
+        "roof_thickness": [
+          0.05,
+          0.1,
+          0.1,
+          0.05
+        ],
+        "wall_conductivity": [
+          1.4,
+          1.4,
+          1.4,
+          1.4
+        ],
+        "roof_conductivity": [
+          1.4,
+          1.4,
+          1.4,
+          1.4
+        ],
+        "wall_heat_capacity": [
+          2000000,
+          2000000,
+          2000000,
+          2000000
+        ],
+        "roof_heat_capacity": [
+          2000000,
+          2000000,
+          2000000,
+          2000000
+        ]
+      }
+    },
+    {
+      "id": 9,
+      "type": "building",
+      "name": "Stepped urban block",
+      "x": 40,
+      "y": 81,
+      "w": 21,
+      "d": 11,
+      "h": 25,
+      "base": 0,
+      "lad": 0.8,
+      "group": 9,
+      "building_type": 1,
+      "z0_wall": 0.01,
+      "z0_roof": 0.01,
+      "z0h_wall": 0.001,
+      "z0h_roof": 0.001,
+      "emissivity_wall": 0.9,
+      "emissivity_roof": 0.9,
+      "envelope": {
+        "window_fraction_wall": 0.22,
+        "window_fraction_roof": 0,
+        "window_transmissivity_wall": 0.6,
+        "window_transmissivity_roof": 0.6,
+        "window_emissivity": 0.9,
+        "wall_thickness": [
+          0.05,
+          0.1,
+          0.1,
+          0.05
+        ],
+        "roof_thickness": [
+          0.05,
+          0.1,
+          0.1,
+          0.05
+        ],
+        "wall_conductivity": [
+          1.4,
+          1.4,
+          1.4,
+          1.4
+        ],
+        "roof_conductivity": [
+          1.4,
+          1.4,
+          1.4,
+          1.4
+        ],
+        "wall_heat_capacity": [
+          2000000,
+          2000000,
+          2000000,
+          2000000
+        ],
+        "roof_heat_capacity": [
+          2000000,
+          2000000,
+          2000000,
+          2000000
+        ]
+      }
+    },
+    {
+      "id": 10,
+      "type": "building",
+      "name": "Stepped urban block upper level",
+      "x": 44,
+      "y": 84,
+      "w": 13,
+      "d": 6,
+      "h": 35,
+      "base": 25,
+      "lad": 0.8,
+      "group": 9,
+      "building_type": 1,
+      "z0_wall": 0.01,
+      "z0_roof": 0.01,
+      "z0h_wall": 0.001,
+      "z0h_roof": 0.001,
+      "emissivity_wall": 0.9,
+      "emissivity_roof": 0.9,
+      "envelope": {
+        "window_fraction_wall": 0.22,
+        "window_fraction_roof": 0,
+        "window_transmissivity_wall": 0.6,
+        "window_transmissivity_roof": 0.6,
+        "window_emissivity": 0.9,
+        "wall_thickness": [
+          0.05,
+          0.1,
+          0.1,
+          0.05
+        ],
+        "roof_thickness": [
+          0.05,
+          0.1,
+          0.1,
+          0.05
+        ],
+        "wall_conductivity": [
+          1.4,
+          1.4,
+          1.4,
+          1.4
+        ],
+        "roof_conductivity": [
+          1.4,
+          1.4,
+          1.4,
+          1.4
+        ],
+        "wall_heat_capacity": [
+          2000000,
+          2000000,
+          2000000,
+          2000000
+        ],
+        "roof_heat_capacity": [
+          2000000,
+          2000000,
+          2000000,
+          2000000
+        ]
+      }
+    },
+    {
+      "id": 11,
+      "type": "building",
+      "name": "Stepped urban block",
+      "x": 83,
+      "y": 80,
+      "w": 24,
+      "d": 12,
+      "h": 21,
+      "base": 0,
+      "lad": 0.8,
+      "group": 11,
+      "building_type": 2,
+      "z0_wall": 0.01,
+      "z0_roof": 0.01,
+      "z0h_wall": 0.001,
+      "z0h_roof": 0.001,
+      "emissivity_wall": 0.9,
+      "emissivity_roof": 0.9,
+      "envelope": {
+        "window_fraction_wall": 0.48,
+        "window_fraction_roof": 0,
+        "window_transmissivity_wall": 0.6,
+        "window_transmissivity_roof": 0.6,
+        "window_emissivity": 0.9,
+        "wall_thickness": [
+          0.05,
+          0.1,
+          0.1,
+          0.05
+        ],
+        "roof_thickness": [
+          0.05,
+          0.1,
+          0.1,
+          0.05
+        ],
+        "wall_conductivity": [
+          1.4,
+          0.04,
+          1.4,
+          1.4
+        ],
+        "roof_conductivity": [
+          1.4,
+          1.4,
+          1.4,
+          1.4
+        ],
+        "wall_heat_capacity": [
+          2000000,
+          2000000,
+          2000000,
+          2000000
+        ],
+        "roof_heat_capacity": [
+          2000000,
+          2000000,
+          2000000,
+          2000000
+        ]
+      }
+    },
+    {
+      "id": 12,
+      "type": "building",
+      "name": "Stepped urban block upper level",
+      "x": 87,
+      "y": 83,
+      "w": 16,
+      "d": 7,
+      "h": 31,
+      "base": 21,
+      "lad": 0.8,
+      "group": 11,
+      "building_type": 2,
+      "z0_wall": 0.01,
+      "z0_roof": 0.01,
+      "z0h_wall": 0.001,
+      "z0h_roof": 0.001,
+      "emissivity_wall": 0.9,
+      "emissivity_roof": 0.9,
+      "envelope": {
+        "window_fraction_wall": 0.48,
+        "window_fraction_roof": 0,
+        "window_transmissivity_wall": 0.6,
+        "window_transmissivity_roof": 0.6,
+        "window_emissivity": 0.9,
+        "wall_thickness": [
+          0.05,
+          0.1,
+          0.1,
+          0.05
+        ],
+        "roof_thickness": [
+          0.05,
+          0.1,
+          0.1,
+          0.05
+        ],
+        "wall_conductivity": [
+          1.4,
+          0.04,
+          1.4,
+          1.4
+        ],
+        "roof_conductivity": [
+          1.4,
+          1.4,
+          1.4,
+          1.4
+        ],
+        "wall_heat_capacity": [
+          2000000,
+          2000000,
+          2000000,
+          2000000
+        ],
+        "roof_heat_capacity": [
+          2000000,
+          2000000,
+          2000000,
+          2000000
+        ]
+      }
+    },
+    {
+      "id": 13,
+      "type": "building",
+      "name": "Mixed use frontage",
+      "x": 9,
+      "y": 31,
+      "w": 22,
+      "d": 13,
+      "h": 13,
+      "base": 0,
+      "lad": 0.8,
+      "group": 13,
+      "building_type": 2,
+      "z0_wall": 0.01,
+      "z0_roof": 0.01,
+      "z0h_wall": 0.001,
+      "z0h_roof": 0.001,
+      "emissivity_wall": 0.9,
+      "emissivity_roof": 0.9,
+      "envelope": {
+        "window_fraction_wall": 0.48,
+        "window_fraction_roof": 0,
+        "window_transmissivity_wall": 0.6,
+        "window_transmissivity_roof": 0.6,
+        "window_emissivity": 0.9,
+        "wall_thickness": [
+          0.05,
+          0.1,
+          0.1,
+          0.05
+        ],
+        "roof_thickness": [
+          0.05,
+          0.1,
+          0.1,
+          0.05
+        ],
+        "wall_conductivity": [
+          1.4,
+          0.04,
+          1.4,
+          1.4
+        ],
+        "roof_conductivity": [
+          1.4,
+          1.4,
+          1.4,
+          1.4
+        ],
+        "wall_heat_capacity": [
+          2000000,
+          2000000,
+          2000000,
+          2000000
+        ],
+        "roof_heat_capacity": [
+          2000000,
+          2000000,
+          2000000,
+          2000000
+        ]
+      }
+    },
+    {
+      "id": 14,
+      "type": "building",
+      "name": "Mixed use frontage upper level",
+      "x": 13,
+      "y": 34,
+      "w": 14,
+      "d": 8,
+      "h": 23,
+      "base": 13,
+      "lad": 0.8,
+      "group": 13,
+      "building_type": 2,
+      "z0_wall": 0.01,
+      "z0_roof": 0.01,
+      "z0h_wall": 0.001,
+      "z0h_roof": 0.001,
+      "emissivity_wall": 0.9,
+      "emissivity_roof": 0.9,
+      "envelope": {
+        "window_fraction_wall": 0.48,
+        "window_fraction_roof": 0,
+        "window_transmissivity_wall": 0.6,
+        "window_transmissivity_roof": 0.6,
+        "window_emissivity": 0.9,
+        "wall_thickness": [
+          0.05,
+          0.1,
+          0.1,
+          0.05
+        ],
+        "roof_thickness": [
+          0.05,
+          0.1,
+          0.1,
+          0.05
+        ],
+        "wall_conductivity": [
+          1.4,
+          0.04,
+          1.4,
+          1.4
+        ],
+        "roof_conductivity": [
+          1.4,
+          1.4,
+          1.4,
+          1.4
+        ],
+        "wall_heat_capacity": [
+          2000000,
+          2000000,
+          2000000,
+          2000000
+        ],
+        "roof_heat_capacity": [
+          2000000,
+          2000000,
+          2000000,
+          2000000
+        ]
+      }
+    },
+    {
+      "id": 15,
+      "type": "building",
+      "name": "Community hall",
+      "x": 42,
+      "y": 33,
+      "w": 16,
+      "d": 10,
+      "h": 9,
+      "base": 0,
+      "lad": 0.8,
+      "group": 15,
+      "building_type": 3,
+      "z0_wall": 0.01,
+      "z0_roof": 0.01,
+      "z0h_wall": 0.001,
+      "z0h_roof": 0.001,
+      "emissivity_wall": 0.9,
+      "emissivity_roof": 0.9,
+      "envelope": {
+        "window_fraction_wall": 0.12,
+        "window_fraction_roof": 0,
+        "window_transmissivity_wall": 0.6,
+        "window_transmissivity_roof": 0.6,
+        "window_emissivity": 0.9,
+        "wall_thickness": [
+          0.05,
+          0.1,
+          0.1,
+          0.05
+        ],
+        "roof_thickness": [
+          0.05,
+          0.1,
+          0.1,
+          0.05
+        ],
+        "wall_conductivity": [
+          1.4,
+          1.4,
+          1.4,
+          1.4
+        ],
+        "roof_conductivity": [
+          1.4,
+          1.4,
+          1.4,
+          1.4
+        ],
+        "wall_heat_capacity": [
+          2000000,
+          2000000,
+          2000000,
+          2000000
+        ],
+        "roof_heat_capacity": [
+          2000000,
+          2000000,
+          2000000,
+          2000000
+        ]
+      }
+    },
+    {
+      "id": 16,
+      "type": "building",
+      "name": "Market arcade",
+      "x": 85,
+      "y": 31,
+      "w": 24,
+      "d": 13,
+      "h": 12,
+      "base": 0,
+      "lad": 0.8,
+      "group": 16,
+      "building_type": 1,
+      "z0_wall": 0.01,
+      "z0_roof": 0.01,
+      "z0h_wall": 0.001,
+      "z0h_roof": 0.001,
+      "emissivity_wall": 0.9,
+      "emissivity_roof": 0.9,
+      "envelope": {
+        "window_fraction_wall": 0.22,
+        "window_fraction_roof": 0,
+        "window_transmissivity_wall": 0.6,
+        "window_transmissivity_roof": 0.6,
+        "window_emissivity": 0.9,
+        "wall_thickness": [
+          0.05,
+          0.1,
+          0.1,
+          0.05
+        ],
+        "roof_thickness": [
+          0.05,
+          0.1,
+          0.1,
+          0.05
+        ],
+        "wall_conductivity": [
+          1.4,
+          1.4,
+          1.4,
+          1.4
+        ],
+        "roof_conductivity": [
+          1.4,
+          1.4,
+          1.4,
+          1.4
+        ],
+        "wall_heat_capacity": [
+          2000000,
+          2000000,
+          2000000,
+          2000000
+        ],
+        "roof_heat_capacity": [
+          2000000,
+          2000000,
+          2000000,
+          2000000
+        ]
+      }
+    },
+    {
+      "id": 17,
+      "type": "hedge",
+      "name": "Boulevard hedge",
+      "x": 5,
+      "y": 47,
+      "w": 6,
+      "d": 2,
+      "h": 3,
+      "base": 0,
+      "lad": 0.65,
+      "group": 17,
+      "profile": [
+        [
+          0,
+          0
+        ],
+        [
+          0.75,
+          0.29250000000000004
+        ],
+        [
+          1.9500000000000002,
+          0.65
+        ],
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    {
+      "id": 18,
+      "type": "hedge",
+      "name": "Boulevard hedge",
+      "x": 18,
+      "y": 47,
+      "w": 6,
+      "d": 2,
+      "h": 3,
+      "base": 0,
+      "lad": 0.65,
+      "group": 18,
+      "profile": [
+        [
+          0,
+          0
+        ],
+        [
+          0.75,
+          0.29250000000000004
+        ],
+        [
+          1.9500000000000002,
+          0.65
+        ],
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    {
+      "id": 19,
+      "type": "hedge",
+      "name": "Boulevard hedge",
+      "x": 31,
+      "y": 47,
+      "w": 6,
+      "d": 2,
+      "h": 3,
+      "base": 0,
+      "lad": 0.65,
+      "group": 19,
+      "profile": [
+        [
+          0,
+          0
+        ],
+        [
+          0.75,
+          0.29250000000000004
+        ],
+        [
+          1.9500000000000002,
+          0.65
+        ],
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    {
+      "id": 20,
+      "type": "hedge",
+      "name": "Boulevard hedge",
+      "x": 44,
+      "y": 47,
+      "w": 6,
+      "d": 2,
+      "h": 3,
+      "base": 0,
+      "lad": 0.65,
+      "group": 20,
+      "profile": [
+        [
+          0,
+          0
+        ],
+        [
+          0.75,
+          0.29250000000000004
+        ],
+        [
+          1.9500000000000002,
+          0.65
+        ],
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    {
+      "id": 21,
+      "type": "hedge",
+      "name": "Boulevard hedge",
+      "x": 57,
+      "y": 47,
+      "w": 6,
+      "d": 2,
+      "h": 3,
+      "base": 0,
+      "lad": 0.65,
+      "group": 21,
+      "profile": [
+        [
+          0,
+          0
+        ],
+        [
+          0.75,
+          0.29250000000000004
+        ],
+        [
+          1.9500000000000002,
+          0.65
+        ],
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    {
+      "id": 22,
+      "type": "hedge",
+      "name": "Boulevard hedge",
+      "x": 70,
+      "y": 47,
+      "w": 6,
+      "d": 2,
+      "h": 3,
+      "base": 0,
+      "lad": 0.65,
+      "group": 22,
+      "profile": [
+        [
+          0,
+          0
+        ],
+        [
+          0.75,
+          0.29250000000000004
+        ],
+        [
+          1.9500000000000002,
+          0.65
+        ],
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    {
+      "id": 23,
+      "type": "hedge",
+      "name": "Boulevard hedge",
+      "x": 83,
+      "y": 47,
+      "w": 6,
+      "d": 2,
+      "h": 3,
+      "base": 0,
+      "lad": 0.65,
+      "group": 23,
+      "profile": [
+        [
+          0,
+          0
+        ],
+        [
+          0.75,
+          0.29250000000000004
+        ],
+        [
+          1.9500000000000002,
+          0.65
+        ],
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    {
+      "id": 24,
+      "type": "hedge",
+      "name": "Boulevard hedge",
+      "x": 96,
+      "y": 47,
+      "w": 6,
+      "d": 2,
+      "h": 3,
+      "base": 0,
+      "lad": 0.65,
+      "group": 24,
+      "profile": [
+        [
+          0,
+          0
+        ],
+        [
+          0.75,
+          0.29250000000000004
+        ],
+        [
+          1.9500000000000002,
+          0.65
+        ],
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    {
+      "id": 25,
+      "type": "hedge",
+      "name": "Boulevard hedge",
+      "x": 109,
+      "y": 47,
+      "w": 6,
+      "d": 2,
+      "h": 3,
+      "base": 0,
+      "lad": 0.65,
+      "group": 25,
+      "profile": [
+        [
+          0,
+          0
+        ],
+        [
+          0.75,
+          0.29250000000000004
+        ],
+        [
+          1.9500000000000002,
+          0.65
+        ],
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    {
+      "id": 26,
+      "type": "hedge",
+      "name": "Plant canyon canopy",
+      "x": 35,
+      "y": 58,
+      "w": 4,
+      "d": 7,
+      "h": 6,
+      "base": 0,
+      "lad": 1.1,
+      "group": 26,
+      "profile": [
+        [
+          0,
+          0
+        ],
+        [
+          1.5,
+          0.49500000000000005
+        ],
+        [
+          3.9000000000000004,
+          1.1
+        ],
+        [
+          6,
+          0
+        ]
+      ]
+    },
+    {
+      "id": 27,
+      "type": "hedge",
+      "name": "Plant canyon canopy",
+      "x": 66,
+      "y": 60,
+      "w": 4,
+      "d": 7,
+      "h": 6,
+      "base": 0,
+      "lad": 1.1,
+      "group": 27,
+      "profile": [
+        [
+          0,
+          0
+        ],
+        [
+          1.5,
+          0.49500000000000005
+        ],
+        [
+          3.9000000000000004,
+          1.1
+        ],
+        [
+          6,
+          0
+        ]
+      ]
+    },
+    {
+      "id": 28,
+      "type": "hedge",
+      "name": "Plant canyon canopy",
+      "x": 73,
+      "y": 77,
+      "w": 4,
+      "d": 7,
+      "h": 6,
+      "base": 0,
+      "lad": 1.1,
+      "group": 28,
+      "profile": [
+        [
+          0,
+          0
+        ],
+        [
+          1.5,
+          0.49500000000000005
+        ],
+        [
+          3.9000000000000004,
+          1.1
+        ],
+        [
+          6,
+          0
+        ]
+      ]
+    },
+    {
+      "id": 29,
+      "type": "hedge",
+      "name": "Plant canyon canopy",
+      "x": 33,
+      "y": 81,
+      "w": 4,
+      "d": 7,
+      "h": 6,
+      "base": 0,
+      "lad": 1.1,
+      "group": 29,
+      "profile": [
+        [
+          0,
+          0
+        ],
+        [
+          1.5,
+          0.49500000000000005
+        ],
+        [
+          3.9000000000000004,
+          1.1
+        ],
+        [
+          6,
+          0
+        ]
+      ]
+    },
+    {
+      "id": 30,
+      "type": "hedge",
+      "name": "Plant canyon canopy",
+      "x": 64,
+      "y": 34,
+      "w": 4,
+      "d": 7,
+      "h": 6,
+      "base": 0,
+      "lad": 1.1,
+      "group": 30,
+      "profile": [
+        [
+          0,
+          0
+        ],
+        [
+          1.5,
+          0.49500000000000005
+        ],
+        [
+          3.9000000000000004,
+          1.1
+        ],
+        [
+          6,
+          0
+        ]
+      ]
+    },
+    {
+      "id": 31,
+      "type": "hedge",
+      "name": "Plant canyon canopy",
+      "x": 76,
+      "y": 34,
+      "w": 4,
+      "d": 7,
+      "h": 6,
+      "base": 0,
+      "lad": 1.1,
+      "group": 31,
+      "profile": [
+        [
+          0,
+          0
+        ],
+        [
+          1.5,
+          0.49500000000000005
+        ],
+        [
+          3.9000000000000004,
+          1.1
+        ],
+        [
+          6,
+          0
+        ]
+      ]
+    },
+    {
+      "id": 32,
+      "type": "hedge",
+      "name": "Plant canyon canopy",
+      "x": 9,
+      "y": 18,
+      "w": 4,
+      "d": 7,
+      "h": 6,
+      "base": 0,
+      "lad": 1.1,
+      "group": 32,
+      "profile": [
+        [
+          0,
+          0
+        ],
+        [
+          1.5,
+          0.49500000000000005
+        ],
+        [
+          3.9000000000000004,
+          1.1
+        ],
+        [
+          6,
+          0
+        ]
+      ]
+    },
+    {
+      "id": 33,
+      "type": "hedge",
+      "name": "Plant canyon canopy",
+      "x": 45,
+      "y": 19,
+      "w": 4,
+      "d": 7,
+      "h": 6,
+      "base": 0,
+      "lad": 1.1,
+      "group": 33,
+      "profile": [
+        [
+          0,
+          0
+        ],
+        [
+          1.5,
+          0.49500000000000005
+        ],
+        [
+          3.9000000000000004,
+          1.1
+        ],
+        [
+          6,
+          0
+        ]
+      ]
+    },
+    {
+      "id": 34,
+      "type": "hedge",
+      "name": "Plant canyon canopy",
+      "x": 81,
+      "y": 18,
+      "w": 4,
+      "d": 7,
+      "h": 6,
+      "base": 0,
+      "lad": 1.1,
+      "group": 34,
+      "profile": [
+        [
+          0,
+          0
+        ],
+        [
+          1.5,
+          0.49500000000000005
+        ],
+        [
+          3.9000000000000004,
+          1.1
+        ],
+        [
+          6,
+          0
+        ]
+      ]
+    },
+    {
+      "id": 35,
+      "type": "source",
+      "name": "Urban canyon CO",
+      "x": 1.5,
+      "y": 51.5,
+      "axis": "x",
+      "x2": 117.5,
+      "y2": 51.5,
+      "width": 1,
+      "flux": 11.456
+    },
+    {
+      "id": 36,
+      "type": "source",
+      "name": "Local street south CO",
+      "x": 69.5,
+      "y": 29.5,
+      "axis": "y",
+      "x2": 69.5,
+      "y2": 49.5,
+      "width": 1,
+      "flux": 6
+    },
+    {
+      "id": 37,
+      "type": "source",
+      "name": "Local street north CO",
+      "x": 69.5,
+      "y": 56.5,
+      "axis": "y",
+      "x2": 69.5,
+      "y2": 91.5,
+      "width": 1,
+      "flux": 6
+    },
+    {
+      "id": 38,
+      "type": "pavement",
+      "name": "Urban boulevard",
+      "x": 0,
+      "y": 50,
+      "w": 120,
+      "d": 6,
+      "h": 1,
+      "base": 0,
+      "lad": 0.8,
+      "group": 38,
+      "surface_type": 2,
+      "soil_type": 3,
+      "water_temperature": 283,
+      "pattern": "auto"
+    },
+    {
+      "id": 39,
+      "type": "pavement",
+      "name": "Cross street",
+      "x": 67,
+      "y": 26,
+      "w": 6,
+      "d": 24,
+      "h": 1,
+      "base": 0,
+      "lad": 0.8,
+      "group": 39,
+      "surface_type": 2,
+      "soil_type": 3,
+      "water_temperature": 283,
+      "pattern": "auto"
+    },
+    {
+      "id": 40,
+      "type": "pavement",
+      "name": "Cross street",
+      "x": 67,
+      "y": 56,
+      "w": 6,
+      "d": 40,
+      "h": 1,
+      "base": 0,
+      "lad": 0.8,
+      "group": 40,
+      "surface_type": 2,
+      "soil_type": 3,
+      "water_temperature": 283,
+      "pattern": "auto"
+    },
+    {
+      "id": 41,
+      "type": "water",
+      "name": "Linear water garden",
+      "x": 4,
+      "y": 4,
+      "w": 110,
+      "d": 7,
+      "h": 1,
+      "base": 0,
+      "lad": 0.8,
+      "group": 41,
+      "surface_type": 2,
+      "soil_type": 3,
+      "water_temperature": 289,
+      "pattern": "auto"
+    },
+    {
+      "id": 42,
+      "type": "pavement",
+      "name": "Waterfront walk",
+      "x": 3,
+      "y": 12,
+      "w": 114,
+      "d": 3,
+      "h": 1,
+      "base": 0,
+      "lad": 0.8,
+      "group": 42,
+      "surface_type": 5,
+      "soil_type": 3,
+      "water_temperature": 283,
+      "pattern": "auto"
+    },
+    {
+      "id": 43,
+      "type": "pavement",
+      "name": "Community sports pitch",
+      "x": 5,
+      "y": 19,
+      "w": 28,
+      "d": 9,
+      "h": 1,
+      "base": 0,
+      "lad": 0.8,
+      "group": 43,
+      "surface_type": 14,
+      "soil_type": 3,
+      "water_temperature": 283,
+      "pattern": "auto"
+    },
+    {
+      "id": 44,
+      "type": "pavement",
+      "name": "Timber plaza",
+      "x": 39,
+      "y": 18,
+      "w": 23,
+      "d": 12,
+      "h": 1,
+      "base": 0,
+      "lad": 0.8,
+      "group": 44,
+      "surface_type": 6,
+      "soil_type": 3,
+      "water_temperature": 283,
+      "pattern": "auto"
+    },
+    {
+      "id": 45,
+      "type": "pavement",
+      "name": "Market square",
+      "x": 77,
+      "y": 18,
+      "w": 35,
+      "d": 10,
+      "h": 1,
+      "base": 0,
+      "lad": 0.8,
+      "group": 45,
+      "surface_type": 5,
+      "soil_type": 3,
+      "water_temperature": 283,
+      "pattern": "auto"
+    },
+    {
+      "id": 46,
+      "type": "soil",
+      "name": "Community garden beds",
+      "x": 75,
+      "y": 76,
+      "w": 5,
+      "d": 17,
+      "h": 1,
+      "base": 0,
+      "lad": 0.8,
+      "group": 46,
+      "surface_type": 1,
+      "soil_type": 4,
+      "water_temperature": 283,
+      "pattern": "auto"
+    },
+    {
+      "id": 47,
+      "type": "pavement",
+      "name": "North sidewalk",
+      "x": 3,
+      "y": 75,
+      "w": 64,
+      "d": 3,
+      "h": 1,
+      "base": 0,
+      "lad": 0.8,
+      "group": 47,
+      "surface_type": 5,
+      "soil_type": 3,
+      "water_temperature": 283,
+      "pattern": "auto"
+    },
+    {
+      "id": 48,
+      "type": "pavement",
+      "name": "North sidewalk",
+      "x": 73,
+      "y": 75,
+      "w": 42,
+      "d": 1,
+      "h": 1,
+      "base": 0,
+      "lad": 0.8,
+      "group": 48,
+      "surface_type": 5,
+      "soil_type": 3,
+      "water_temperature": 283,
+      "pattern": "auto"
+    },
+    {
+      "id": 49,
+      "type": "pavement",
+      "name": "North sidewalk",
+      "x": 73,
+      "y": 76,
+      "w": 2,
+      "d": 2,
+      "h": 1,
+      "base": 0,
+      "lad": 0.8,
+      "group": 49,
+      "surface_type": 5,
+      "soil_type": 3,
+      "water_temperature": 283,
+      "pattern": "auto"
+    },
+    {
+      "id": 50,
+      "type": "pavement",
+      "name": "North sidewalk",
+      "x": 80,
+      "y": 76,
+      "w": 35,
+      "d": 2,
+      "h": 1,
+      "base": 0,
+      "lad": 0.8,
+      "group": 50,
+      "surface_type": 5,
+      "soil_type": 3,
+      "water_temperature": 283,
+      "pattern": "auto"
+    },
+    {
+      "id": 51,
+      "type": "pavement",
+      "name": "South sidewalk",
+      "x": 3,
+      "y": 45,
+      "w": 64,
+      "d": 2,
+      "h": 1,
+      "base": 0,
+      "lad": 0.8,
+      "group": 51,
+      "surface_type": 5,
+      "soil_type": 3,
+      "water_temperature": 283,
+      "pattern": "auto"
+    },
+    {
+      "id": 52,
+      "type": "pavement",
+      "name": "South sidewalk",
+      "x": 73,
+      "y": 45,
+      "w": 44,
+      "d": 2,
+      "h": 1,
+      "base": 0,
+      "lad": 0.8,
+      "group": 52,
+      "surface_type": 5,
+      "soil_type": 3,
+      "water_temperature": 283,
+      "pattern": "auto"
+    },
+    {
+      "id": 53,
+      "type": "vegetation",
+      "name": "Urban lawns",
+      "x": 0,
+      "y": 0,
+      "w": 120,
+      "d": 4,
+      "h": 1,
+      "base": 0,
+      "lad": 0.8,
+      "group": 53,
+      "surface_type": 3,
+      "soil_type": 3,
+      "water_temperature": 283,
+      "pattern": "auto"
+    },
+    {
+      "id": 54,
+      "type": "vegetation",
+      "name": "Urban lawns",
+      "x": 0,
+      "y": 4,
+      "w": 4,
+      "d": 7,
+      "h": 1,
+      "base": 0,
+      "lad": 0.8,
+      "group": 54,
+      "surface_type": 3,
+      "soil_type": 3,
+      "water_temperature": 283,
+      "pattern": "auto"
+    },
+    {
+      "id": 55,
+      "type": "vegetation",
+      "name": "Urban lawns",
+      "x": 114,
+      "y": 4,
+      "w": 6,
+      "d": 7,
+      "h": 1,
+      "base": 0,
+      "lad": 0.8,
+      "group": 55,
+      "surface_type": 3,
+      "soil_type": 3,
+      "water_temperature": 283,
+      "pattern": "auto"
+    },
+    {
+      "id": 56,
+      "type": "vegetation",
+      "name": "Urban lawns",
+      "x": 0,
+      "y": 11,
+      "w": 120,
+      "d": 1,
+      "h": 1,
+      "base": 0,
+      "lad": 0.8,
+      "group": 56,
+      "surface_type": 3,
+      "soil_type": 3,
+      "water_temperature": 283,
+      "pattern": "auto"
+    },
+    {
+      "id": 57,
+      "type": "vegetation",
+      "name": "Urban lawns",
+      "x": 0,
+      "y": 12,
+      "w": 3,
+      "d": 3,
+      "h": 1,
+      "base": 0,
+      "lad": 0.8,
+      "group": 57,
+      "surface_type": 3,
+      "soil_type": 3,
+      "water_temperature": 283,
+      "pattern": "auto"
+    },
+    {
+      "id": 58,
+      "type": "vegetation",
+      "name": "Urban lawns",
+      "x": 117,
+      "y": 12,
+      "w": 3,
+      "d": 3,
+      "h": 1,
+      "base": 0,
+      "lad": 0.8,
+      "group": 58,
+      "surface_type": 3,
+      "soil_type": 3,
+      "water_temperature": 283,
+      "pattern": "auto"
+    },
+    {
+      "id": 59,
+      "type": "vegetation",
+      "name": "Urban lawns",
+      "x": 0,
+      "y": 15,
+      "w": 120,
+      "d": 3,
+      "h": 1,
+      "base": 0,
+      "lad": 0.8,
+      "group": 59,
+      "surface_type": 3,
+      "soil_type": 3,
+      "water_temperature": 283,
+      "pattern": "auto"
+    },
+    {
+      "id": 60,
+      "type": "vegetation",
+      "name": "Urban lawns",
+      "x": 0,
+      "y": 18,
+      "w": 39,
+      "d": 1,
+      "h": 1,
+      "base": 0,
+      "lad": 0.8,
+      "group": 60,
+      "surface_type": 3,
+      "soil_type": 3,
+      "water_temperature": 283,
+      "pattern": "auto"
+    },
+    {
+      "id": 61,
+      "type": "vegetation",
+      "name": "Urban lawns",
+      "x": 62,
+      "y": 18,
+      "w": 15,
+      "d": 8,
+      "h": 1,
+      "base": 0,
+      "lad": 0.8,
+      "group": 61,
+      "surface_type": 3,
+      "soil_type": 3,
+      "water_temperature": 283,
+      "pattern": "auto"
+    },
+    {
+      "id": 62,
+      "type": "vegetation",
+      "name": "Urban lawns",
+      "x": 112,
+      "y": 18,
+      "w": 8,
+      "d": 10,
+      "h": 1,
+      "base": 0,
+      "lad": 0.8,
+      "group": 62,
+      "surface_type": 3,
+      "soil_type": 3,
+      "water_temperature": 283,
+      "pattern": "auto"
+    },
+    {
+      "id": 63,
+      "type": "vegetation",
+      "name": "Urban lawns",
+      "x": 0,
+      "y": 19,
+      "w": 5,
+      "d": 9,
+      "h": 1,
+      "base": 0,
+      "lad": 0.8,
+      "group": 63,
+      "surface_type": 3,
+      "soil_type": 3,
+      "water_temperature": 283,
+      "pattern": "auto"
+    },
+    {
+      "id": 64,
+      "type": "vegetation",
+      "name": "Urban lawns",
+      "x": 33,
+      "y": 19,
+      "w": 6,
+      "d": 9,
+      "h": 1,
+      "base": 0,
+      "lad": 0.8,
+      "group": 64,
+      "surface_type": 3,
+      "soil_type": 3,
+      "water_temperature": 283,
+      "pattern": "auto"
+    },
+    {
+      "id": 65,
+      "type": "vegetation",
+      "name": "Urban lawns",
+      "x": 62,
+      "y": 26,
+      "w": 5,
+      "d": 4,
+      "h": 1,
+      "base": 0,
+      "lad": 0.8,
+      "group": 65,
+      "surface_type": 3,
+      "soil_type": 3,
+      "water_temperature": 283,
+      "pattern": "auto"
+    },
+    {
+      "id": 66,
+      "type": "vegetation",
+      "name": "Urban lawns",
+      "x": 73,
+      "y": 26,
+      "w": 4,
+      "d": 2,
+      "h": 1,
+      "base": 0,
+      "lad": 0.8,
+      "group": 66,
+      "surface_type": 3,
+      "soil_type": 3,
+      "water_temperature": 283,
+      "pattern": "auto"
+    },
+    {
+      "id": 67,
+      "type": "vegetation",
+      "name": "Urban lawns",
+      "x": 0,
+      "y": 28,
+      "w": 39,
+      "d": 2,
+      "h": 1,
+      "base": 0,
+      "lad": 0.8,
+      "group": 67,
+      "surface_type": 3,
+      "soil_type": 3,
+      "water_temperature": 283,
+      "pattern": "auto"
+    },
+    {
+      "id": 68,
+      "type": "vegetation",
+      "name": "Urban lawns",
+      "x": 73,
+      "y": 28,
+      "w": 47,
+      "d": 3,
+      "h": 1,
+      "base": 0,
+      "lad": 0.8,
+      "group": 68,
+      "surface_type": 3,
+      "soil_type": 3,
+      "water_temperature": 283,
+      "pattern": "auto"
+    },
+    {
+      "id": 69,
+      "type": "vegetation",
+      "name": "Urban lawns",
+      "x": 0,
+      "y": 30,
+      "w": 67,
+      "d": 1,
+      "h": 1,
+      "base": 0,
+      "lad": 0.8,
+      "group": 69,
+      "surface_type": 3,
+      "soil_type": 3,
+      "water_temperature": 283,
+      "pattern": "auto"
+    },
+    {
+      "id": 70,
+      "type": "vegetation",
+      "name": "Urban lawns",
+      "x": 0,
+      "y": 31,
+      "w": 9,
+      "d": 13,
+      "h": 1,
+      "base": 0,
+      "lad": 0.8,
+      "group": 70,
+      "surface_type": 3,
+      "soil_type": 3,
+      "water_temperature": 283,
+      "pattern": "auto"
+    },
+    {
+      "id": 71,
+      "type": "vegetation",
+      "name": "Urban lawns",
+      "x": 31,
+      "y": 31,
+      "w": 36,
+      "d": 2,
+      "h": 1,
+      "base": 0,
+      "lad": 0.8,
+      "group": 71,
+      "surface_type": 3,
+      "soil_type": 3,
+      "water_temperature": 283,
+      "pattern": "auto"
+    },
+    {
+      "id": 72,
+      "type": "vegetation",
+      "name": "Urban lawns",
+      "x": 73,
+      "y": 31,
+      "w": 12,
+      "d": 13,
+      "h": 1,
+      "base": 0,
+      "lad": 0.8,
+      "group": 72,
+      "surface_type": 3,
+      "soil_type": 3,
+      "water_temperature": 283,
+      "pattern": "auto"
+    },
+    {
+      "id": 73,
+      "type": "vegetation",
+      "name": "Urban lawns",
+      "x": 109,
+      "y": 31,
+      "w": 11,
+      "d": 13,
+      "h": 1,
+      "base": 0,
+      "lad": 0.8,
+      "group": 73,
+      "surface_type": 3,
+      "soil_type": 3,
+      "water_temperature": 283,
+      "pattern": "auto"
+    },
+    {
+      "id": 74,
+      "type": "vegetation",
+      "name": "Urban lawns",
+      "x": 31,
+      "y": 33,
+      "w": 11,
+      "d": 10,
+      "h": 1,
+      "base": 0,
+      "lad": 0.8,
+      "group": 74,
+      "surface_type": 3,
+      "soil_type": 3,
+      "water_temperature": 283,
+      "pattern": "auto"
+    },
+    {
+      "id": 75,
+      "type": "vegetation",
+      "name": "Urban lawns",
+      "x": 58,
+      "y": 33,
+      "w": 9,
+      "d": 10,
+      "h": 1,
+      "base": 0,
+      "lad": 0.8,
+      "group": 75,
+      "surface_type": 3,
+      "soil_type": 3,
+      "water_temperature": 283,
+      "pattern": "auto"
+    },
+    {
+      "id": 76,
+      "type": "vegetation",
+      "name": "Urban lawns",
+      "x": 31,
+      "y": 43,
+      "w": 36,
+      "d": 1,
+      "h": 1,
+      "base": 0,
+      "lad": 0.8,
+      "group": 76,
+      "surface_type": 3,
+      "soil_type": 3,
+      "water_temperature": 283,
+      "pattern": "auto"
+    },
+    {
+      "id": 77,
+      "type": "vegetation",
+      "name": "Urban lawns",
+      "x": 0,
+      "y": 44,
+      "w": 67,
+      "d": 1,
+      "h": 1,
+      "base": 0,
+      "lad": 0.8,
+      "group": 77,
+      "surface_type": 3,
+      "soil_type": 3,
+      "water_temperature": 283,
+      "pattern": "auto"
+    },
+    {
+      "id": 78,
+      "type": "vegetation",
+      "name": "Urban lawns",
+      "x": 73,
+      "y": 44,
+      "w": 47,
+      "d": 1,
+      "h": 1,
+      "base": 0,
+      "lad": 0.8,
+      "group": 78,
+      "surface_type": 3,
+      "soil_type": 3,
+      "water_temperature": 283,
+      "pattern": "auto"
+    },
+    {
+      "id": 79,
+      "type": "vegetation",
+      "name": "Urban lawns",
+      "x": 0,
+      "y": 45,
+      "w": 3,
+      "d": 2,
+      "h": 1,
+      "base": 0,
+      "lad": 0.8,
+      "group": 79,
+      "surface_type": 3,
+      "soil_type": 3,
+      "water_temperature": 283,
+      "pattern": "auto"
+    },
+    {
+      "id": 80,
+      "type": "vegetation",
+      "name": "Urban lawns",
+      "x": 117,
+      "y": 45,
+      "w": 3,
+      "d": 2,
+      "h": 1,
+      "base": 0,
+      "lad": 0.8,
+      "group": 80,
+      "surface_type": 3,
+      "soil_type": 3,
+      "water_temperature": 283,
+      "pattern": "auto"
+    },
+    {
+      "id": 81,
+      "type": "vegetation",
+      "name": "Urban lawns",
+      "x": 0,
+      "y": 47,
+      "w": 67,
+      "d": 3,
+      "h": 1,
+      "base": 0,
+      "lad": 0.8,
+      "group": 81,
+      "surface_type": 3,
+      "soil_type": 3,
+      "water_temperature": 283,
+      "pattern": "auto"
+    },
+    {
+      "id": 82,
+      "type": "vegetation",
+      "name": "Urban lawns",
+      "x": 73,
+      "y": 47,
+      "w": 47,
+      "d": 3,
+      "h": 1,
+      "base": 0,
+      "lad": 0.8,
+      "group": 82,
+      "surface_type": 3,
+      "soil_type": 3,
+      "water_temperature": 283,
+      "pattern": "auto"
+    },
+    {
+      "id": 83,
+      "type": "vegetation",
+      "name": "Urban lawns",
+      "x": 0,
+      "y": 56,
+      "w": 8,
+      "d": 15,
+      "h": 1,
+      "base": 0,
+      "lad": 0.8,
+      "group": 83,
+      "surface_type": 3,
+      "soil_type": 3,
+      "water_temperature": 283,
+      "pattern": "auto"
+    },
+    {
+      "id": 84,
+      "type": "vegetation",
+      "name": "Urban lawns",
+      "x": 31,
+      "y": 56,
+      "w": 36,
+      "d": 1,
+      "h": 1,
+      "base": 0,
+      "lad": 0.8,
+      "group": 84,
+      "surface_type": 3,
+      "soil_type": 3,
+      "water_temperature": 283,
+      "pattern": "auto"
+    },
+    {
+      "id": 85,
+      "type": "vegetation",
+      "name": "Urban lawns",
+      "x": 73,
+      "y": 56,
+      "w": 47,
+      "d": 1,
+      "h": 1,
+      "base": 0,
+      "lad": 0.8,
+      "group": 85,
+      "surface_type": 3,
+      "soil_type": 3,
+      "water_temperature": 283,
+      "pattern": "auto"
+    },
+    {
+      "id": 86,
+      "type": "vegetation",
+      "name": "Urban lawns",
+      "x": 31,
+      "y": 57,
+      "w": 10,
+      "d": 14,
+      "h": 1,
+      "base": 0,
+      "lad": 0.8,
+      "group": 86,
+      "surface_type": 3,
+      "soil_type": 3,
+      "water_temperature": 283,
+      "pattern": "auto"
+    },
+    {
+      "id": 87,
+      "type": "vegetation",
+      "name": "Urban lawns",
+      "x": 60,
+      "y": 57,
+      "w": 7,
+      "d": 17,
+      "h": 1,
+      "base": 0,
+      "lad": 0.8,
+      "group": 87,
+      "surface_type": 3,
+      "soil_type": 3,
+      "water_temperature": 283,
+      "pattern": "auto"
+    },
+    {
+      "id": 88,
+      "type": "vegetation",
+      "name": "Urban lawns",
+      "x": 73,
+      "y": 57,
+      "w": 9,
+      "d": 16,
+      "h": 1,
+      "base": 0,
+      "lad": 0.8,
+      "group": 88,
+      "surface_type": 3,
+      "soil_type": 3,
+      "water_temperature": 283,
+      "pattern": "auto"
+    },
+    {
+      "id": 89,
+      "type": "vegetation",
+      "name": "Urban lawns",
+      "x": 104,
+      "y": 57,
+      "w": 16,
+      "d": 16,
+      "h": 1,
+      "base": 0,
+      "lad": 0.8,
+      "group": 89,
+      "surface_type": 3,
+      "soil_type": 3,
+      "water_temperature": 283,
+      "pattern": "auto"
+    },
+    {
+      "id": 90,
+      "type": "vegetation",
+      "name": "Urban lawns",
+      "x": 0,
+      "y": 71,
+      "w": 41,
+      "d": 3,
+      "h": 1,
+      "base": 0,
+      "lad": 0.8,
+      "group": 90,
+      "surface_type": 3,
+      "soil_type": 3,
+      "water_temperature": 283,
+      "pattern": "auto"
+    },
+    {
+      "id": 91,
+      "type": "vegetation",
+      "name": "Urban lawns",
+      "x": 73,
+      "y": 73,
+      "w": 47,
+      "d": 2,
+      "h": 1,
+      "base": 0,
+      "lad": 0.8,
+      "group": 91,
+      "surface_type": 3,
+      "soil_type": 3,
+      "water_temperature": 283,
+      "pattern": "auto"
+    },
+    {
+      "id": 92,
+      "type": "vegetation",
+      "name": "Urban lawns",
+      "x": 0,
+      "y": 74,
+      "w": 67,
+      "d": 1,
+      "h": 1,
+      "base": 0,
+      "lad": 0.8,
+      "group": 92,
+      "surface_type": 3,
+      "soil_type": 3,
+      "water_temperature": 283,
+      "pattern": "auto"
+    },
+    {
+      "id": 93,
+      "type": "vegetation",
+      "name": "Urban lawns",
+      "x": 0,
+      "y": 75,
+      "w": 3,
+      "d": 3,
+      "h": 1,
+      "base": 0,
+      "lad": 0.8,
+      "group": 93,
+      "surface_type": 3,
+      "soil_type": 3,
+      "water_temperature": 283,
+      "pattern": "auto"
+    },
+    {
+      "id": 94,
+      "type": "vegetation",
+      "name": "Urban lawns",
+      "x": 115,
+      "y": 75,
+      "w": 5,
+      "d": 3,
+      "h": 1,
+      "base": 0,
+      "lad": 0.8,
+      "group": 94,
+      "surface_type": 3,
+      "soil_type": 3,
+      "water_temperature": 283,
+      "pattern": "auto"
+    },
+    {
+      "id": 95,
+      "type": "vegetation",
+      "name": "Urban lawns",
+      "x": 0,
+      "y": 78,
+      "w": 67,
+      "d": 2,
+      "h": 1,
+      "base": 0,
+      "lad": 0.8,
+      "group": 95,
+      "surface_type": 3,
+      "soil_type": 3,
+      "water_temperature": 283,
+      "pattern": "auto"
+    },
+    {
+      "id": 96,
+      "type": "vegetation",
+      "name": "Urban lawns",
+      "x": 73,
+      "y": 78,
+      "w": 2,
+      "d": 15,
+      "h": 1,
+      "base": 0,
+      "lad": 0.8,
+      "group": 96,
+      "surface_type": 3,
+      "soil_type": 3,
+      "water_temperature": 283,
+      "pattern": "auto"
+    },
+    {
+      "id": 97,
+      "type": "vegetation",
+      "name": "Urban lawns",
+      "x": 80,
+      "y": 78,
+      "w": 40,
+      "d": 2,
+      "h": 1,
+      "base": 0,
+      "lad": 0.8,
+      "group": 97,
+      "surface_type": 3,
+      "soil_type": 3,
+      "water_temperature": 283,
+      "pattern": "auto"
+    },
+    {
+      "id": 98,
+      "type": "vegetation",
+      "name": "Urban lawns",
+      "x": 0,
+      "y": 80,
+      "w": 8,
+      "d": 12,
+      "h": 1,
+      "base": 0,
+      "lad": 0.8,
+      "group": 98,
+      "surface_type": 3,
+      "soil_type": 3,
+      "water_temperature": 283,
+      "pattern": "auto"
+    },
+    {
+      "id": 99,
+      "type": "vegetation",
+      "name": "Urban lawns",
+      "x": 26,
+      "y": 80,
+      "w": 41,
+      "d": 1,
+      "h": 1,
+      "base": 0,
+      "lad": 0.8,
+      "group": 99,
+      "surface_type": 3,
+      "soil_type": 3,
+      "water_temperature": 283,
+      "pattern": "auto"
+    },
+    {
+      "id": 100,
+      "type": "vegetation",
+      "name": "Urban lawns",
+      "x": 80,
+      "y": 80,
+      "w": 3,
+      "d": 12,
+      "h": 1,
+      "base": 0,
+      "lad": 0.8,
+      "group": 100,
+      "surface_type": 3,
+      "soil_type": 3,
+      "water_temperature": 283,
+      "pattern": "auto"
+    },
+    {
+      "id": 101,
+      "type": "vegetation",
+      "name": "Urban lawns",
+      "x": 107,
+      "y": 80,
+      "w": 13,
+      "d": 12,
+      "h": 1,
+      "base": 0,
+      "lad": 0.8,
+      "group": 101,
+      "surface_type": 3,
+      "soil_type": 3,
+      "water_temperature": 283,
+      "pattern": "auto"
+    },
+    {
+      "id": 102,
+      "type": "vegetation",
+      "name": "Urban lawns",
+      "x": 26,
+      "y": 81,
+      "w": 14,
+      "d": 11,
+      "h": 1,
+      "base": 0,
+      "lad": 0.8,
+      "group": 102,
+      "surface_type": 3,
+      "soil_type": 3,
+      "water_temperature": 283,
+      "pattern": "auto"
+    },
+    {
+      "id": 103,
+      "type": "vegetation",
+      "name": "Urban lawns",
+      "x": 61,
+      "y": 81,
+      "w": 6,
+      "d": 11,
+      "h": 1,
+      "base": 0,
+      "lad": 0.8,
+      "group": 103,
+      "surface_type": 3,
+      "soil_type": 3,
+      "water_temperature": 283,
+      "pattern": "auto"
+    },
+    {
+      "id": 104,
+      "type": "vegetation",
+      "name": "Urban lawns",
+      "x": 0,
+      "y": 92,
+      "w": 67,
+      "d": 4,
+      "h": 1,
+      "base": 0,
+      "lad": 0.8,
+      "group": 104,
+      "surface_type": 3,
+      "soil_type": 3,
+      "water_temperature": 283,
+      "pattern": "auto"
+    },
+    {
+      "id": 105,
+      "type": "vegetation",
+      "name": "Urban lawns",
+      "x": 80,
+      "y": 92,
+      "w": 40,
+      "d": 1,
+      "h": 1,
+      "base": 0,
+      "lad": 0.8,
+      "group": 105,
+      "surface_type": 3,
+      "soil_type": 3,
+      "water_temperature": 283,
+      "pattern": "auto"
+    },
+    {
+      "id": 106,
+      "type": "vegetation",
+      "name": "Urban lawns",
+      "x": 73,
+      "y": 93,
+      "w": 47,
+      "d": 3,
+      "h": 1,
+      "base": 0,
+      "lad": 0.8,
+      "group": 106,
+      "surface_type": 3,
+      "soil_type": 3,
+      "water_temperature": 283,
+      "pattern": "auto"
+    }
+  ],
+  "chemistry": {
+    "enabled": false,
+    "mechanism": "phstatp",
+    "selectedSpecies": [
+      "NO",
+      "NO2",
+      "O3"
+    ],
+    "initialPpb": {
+      "NO": 40,
+      "NO2": 10,
+      "O3": 50
+    },
+    "initialMassUgM3": {
+      "PM10": 0
+    },
+    "gasphaseOn": true,
+    "photolysisScheme": "constant",
+    "photolysisRates": {}
+  },
+  "p3dExtra": ""
+}

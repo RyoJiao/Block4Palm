@@ -1,0 +1,53 @@
+name: Build and test
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    name: Verify (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: tests/python-requirements.txt
+      - run: python -m pip install --requirement tests/python-requirements.txt
+      - run: npm run test:python
+      - name: Package Windows portable app
+        if: runner.os == 'Windows'
+        run: npm run package:win
+      - name: Upload Windows portable app
+        if: runner.os == 'Windows'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: Block4Palm-windows-x64
+          path: release/Block4Palm-*-win-x64/
+          if-no-files-found: error
+      - name: Archive tracked source
+        if: runner.os == 'Linux'
+        run: git archive --format=zip --prefix=Block4Palm/ --output=Block4Palm-source.zip HEAD
+      - name: Upload source archive
+        if: runner.os == 'Linux'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: Block4Palm-source
+          path: Block4Palm-source.zip
+          if-no-files-found: error

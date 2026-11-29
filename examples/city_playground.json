@@ -1,0 +1,377 @@
+{
+  "version": 6,
+  "name": "City playground",
+  "caseName": "city_playground",
+  "domain": {
+    "lx": 48,
+    "ly": 36,
+    "dx": 0.5,
+    "dy": 0.5,
+    "dz": 0.5,
+    "nz": 80,
+    "origin_lat": 52.50965,
+    "origin_lon": 13.3139,
+    "origin_x": 3455249,
+    "origin_y": 5424815,
+    "origin_z": 0,
+    "rotation_angle": 0,
+    "origin_time": "2019-03-06 10:00:00 +00"
+  },
+  "species": "CO",
+  "run": {
+    "end_time": 4800,
+    "dt_data_output": 6,
+    "dt_run_control": 6,
+    "dt_dots": 6,
+    "roughness_length": 0.1,
+    "omega": 0,
+    "neutral": false,
+    "psolver": "multigrid",
+    "mg_cycles": 2,
+    "bc_lr": "dirichlet/radiation",
+    "bc_ns": "cyclic",
+    "bc_uv_t": "neumann",
+    "bc_uv_b": "dirichlet",
+    "inflow": true,
+    "recycling_width": 47.5,
+    "inflow_damping_height": 25,
+    "canopy_drag_coeff": 0.15,
+    "cthf": 0.005,
+    "surface_mode": "energy",
+    "surface_heatflux": 0,
+    "wall_heatflux_0": 0,
+    "wall_heatflux_1": 0,
+    "wall_heatflux_2": 0,
+    "wall_heatflux_3": 0,
+    "wall_heatflux_4": 0,
+    "wall_heatflux_5": 0,
+    "pt_surface": 300,
+    "q_surface": 0.008,
+    "soil_temperature": 300,
+    "soil_moisture": 0.2
+  },
+  "objects": [
+    {
+      "id": 1,
+      "type": "pavement",
+      "name": "Five lane running track",
+      "x": 2,
+      "y": 2,
+      "w": 20,
+      "d": 10,
+      "h": 0.5,
+      "base": 0,
+      "lad": 0.8,
+      "group": 1,
+      "surface_type": 13,
+      "soil_type": 3,
+      "water_temperature": 283,
+      "pattern": "auto"
+    },
+    {
+      "id": 2,
+      "type": "pavement",
+      "name": "Artificial turf field",
+      "x": 25,
+      "y": 2,
+      "w": 20,
+      "d": 10,
+      "h": 0.5,
+      "base": 0,
+      "lad": 0.8,
+      "group": 2,
+      "surface_type": 14,
+      "soil_type": 3,
+      "water_temperature": 283,
+      "pattern": "auto"
+    },
+    {
+      "id": 3,
+      "type": "pavement",
+      "name": "Clay tennis court",
+      "x": 25,
+      "y": 14,
+      "w": 20,
+      "d": 9,
+      "h": 0.5,
+      "base": 0,
+      "lad": 0.8,
+      "group": 3,
+      "surface_type": 15,
+      "soil_type": 3,
+      "water_temperature": 283,
+      "pattern": "auto"
+    },
+    {
+      "id": 4,
+      "type": "pavement",
+      "name": "Asphalt avenue",
+      "x": 2,
+      "y": 20,
+      "w": 20,
+      "d": 3,
+      "h": 0.5,
+      "base": 0,
+      "lad": 0.8,
+      "group": 4,
+      "surface_type": 2,
+      "soil_type": 3,
+      "water_temperature": 283,
+      "pattern": "auto"
+    },
+    {
+      "id": 5,
+      "type": "vegetation",
+      "name": "Garden lawn",
+      "x": 2,
+      "y": 14,
+      "w": 10,
+      "d": 5,
+      "h": 0.5,
+      "base": 0,
+      "lad": 0.8,
+      "group": 5,
+      "surface_type": 3,
+      "soil_type": 3,
+      "water_temperature": 283,
+      "pattern": "auto"
+    },
+    {
+      "id": 6,
+      "type": "water",
+      "name": "River tiles",
+      "x": 14,
+      "y": 14,
+      "w": 8,
+      "d": 5,
+      "h": 0.5,
+      "base": 0,
+      "lad": 0.8,
+      "group": 6,
+      "surface_type": 2,
+      "soil_type": 3,
+      "water_temperature": 288,
+      "pattern": "auto"
+    },
+    {
+      "id": 7,
+      "type": "building",
+      "name": "Basic solid envelope",
+      "x": 2,
+      "y": 26,
+      "w": 8,
+      "d": 7,
+      "h": 7,
+      "base": 0,
+      "lad": 0.8,
+      "group": 1,
+      "building_type": 1,
+      "z0_wall": 0.01,
+      "z0_roof": 0.01,
+      "z0h_wall": 0.001,
+      "z0h_roof": 0.001,
+      "emissivity_wall": 0.9,
+      "emissivity_roof": 0.9,
+      "envelope": {
+        "window_fraction_wall": 0,
+        "window_fraction_roof": 0,
+        "window_transmissivity_wall": 0.6,
+        "window_transmissivity_roof": 0.6,
+        "window_emissivity": 0.9,
+        "wall_thickness": [
+          0.05,
+          0.1,
+          0.1,
+          0.05
+        ],
+        "roof_thickness": [
+          0.05,
+          0.1,
+          0.1,
+          0.05
+        ],
+        "wall_conductivity": [
+          1.4,
+          1.4,
+          1.4,
+          1.4
+        ],
+        "roof_conductivity": [
+          1.4,
+          1.4,
+          1.4,
+          1.4
+        ],
+        "wall_heat_capacity": [
+          2000000,
+          2000000,
+          2000000,
+          2000000
+        ],
+        "roof_heat_capacity": [
+          2000000,
+          2000000,
+          2000000,
+          2000000
+        ]
+      }
+    },
+    {
+      "id": 8,
+      "type": "building",
+      "name": "Custom layered lab",
+      "x": 15,
+      "y": 26,
+      "w": 7,
+      "d": 7,
+      "h": 12,
+      "base": 0,
+      "lad": 0.8,
+      "group": 2,
+      "building_type": 3,
+      "z0_wall": 0.01,
+      "z0_roof": 0.01,
+      "z0h_wall": 0.001,
+      "z0h_roof": 0.001,
+      "emissivity_wall": 0.9,
+      "emissivity_roof": 0.9,
+      "envelope": {
+        "window_fraction_wall": 0.38,
+        "window_fraction_roof": 0,
+        "window_transmissivity_wall": 0.6,
+        "window_transmissivity_roof": 0.6,
+        "window_emissivity": 0.9,
+        "wall_thickness": [
+          0.025,
+          0.12,
+          0.12,
+          0.035
+        ],
+        "roof_thickness": [
+          0.05,
+          0.1,
+          0.1,
+          0.05
+        ],
+        "wall_conductivity": [
+          0.9,
+          0.04,
+          1.2,
+          1.2
+        ],
+        "roof_conductivity": [
+          1.4,
+          1.4,
+          1.4,
+          1.4
+        ],
+        "wall_heat_capacity": [
+          2000000,
+          2000000,
+          2000000,
+          2000000
+        ],
+        "roof_heat_capacity": [
+          2000000,
+          2000000,
+          2000000,
+          2000000
+        ]
+      }
+    },
+    {
+      "id": 9,
+      "type": "hedge",
+      "name": "Hedge LAD profile",
+      "x": 27,
+      "y": 27,
+      "w": 4,
+      "d": 5,
+      "h": 4,
+      "base": 0,
+      "lad": 0.8,
+      "group": 9,
+      "profile": [
+        [
+          0,
+          0.1
+        ],
+        [
+          1,
+          0.5
+        ],
+        [
+          3,
+          0.8
+        ],
+        [
+          4,
+          0
+        ]
+      ]
+    },
+    {
+      "id": 10,
+      "type": "hedge",
+      "name": "Hedge uniform LAD",
+      "x": 34,
+      "y": 27,
+      "w": 4,
+      "d": 5,
+      "h": 4,
+      "base": 0,
+      "lad": 0.5,
+      "group": 10
+    },
+    {
+      "id": 11,
+      "type": "pavement",
+      "name": "Paving stones",
+      "x": 25,
+      "y": 25,
+      "w": 17,
+      "d": 1,
+      "h": 0.5,
+      "base": 0,
+      "lad": 0.8,
+      "group": 11,
+      "surface_type": 5,
+      "soil_type": 3,
+      "water_temperature": 283,
+      "pattern": "auto"
+    },
+    {
+      "id": 12,
+      "type": "source",
+      "name": "CO line source",
+      "x": 2.25,
+      "y": 21.25,
+      "axis": "x",
+      "x2": 21.75,
+      "y2": 21.25,
+      "width": 0.5,
+      "flux": 11.456
+    }
+  ],
+  "chemistry": {
+    "enabled": false,
+    "mechanism": "phstatp",
+    "selectedSpecies": [
+      "NO",
+      "NO2",
+      "O3"
+    ],
+    "initialPpb": {
+      "NO": 40,
+      "NO2": 10,
+      "O3": 50
+    },
+    "initialMassUgM3": {
+      "PM10": 0
+    },
+    "gasphaseOn": true,
+    "photolysisScheme": "constant",
+    "photolysisRates": {}
+  },
+  "p3dExtra": ""
+}
